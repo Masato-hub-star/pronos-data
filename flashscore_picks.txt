@@ -256,3 +256,23 @@ URL: https://www.flashscore.fr/match/hockey/anglet-t4PXVott/nice-AkAAP4QB/
 URL: https://www.flashscore.fr/match/hockey/amiens-QJ4nU28S/chamonix-mont-blanc-byLLnpOd/
 ---
 
+15:00 | TENNIS | Italie - Espagne
+URL: https://www.flashscore.fr/match/tennis/espagne-dIxGjfn9/italie-d8wpCXJu/
+---
+
+21:00 | FOOTBALL | Juventus - Sassuolo
+URL: https://www.flashscore.fr/match/football/juventus-C06aJvIB/sassuolo-QDdvI0zl/
+---
+
+16:30 | FOOTBALL | France -17 - Ouganda -17
+URL: https://www.flashscore.fr/match/football/france-p0tRv8Kg/uganda-E1R6uoRN/
+---
+
+20:00 | BASKETBALL | Cholet - Paris
+URL: https://www.flashscore.fr/match/basket/cholet-6TSpW3Cb/paris-CdCP6AWf/
+---
+
+20:30 | HOCKEY | Cergy-Pontoise - Girondins de Bordeaux
+URL: https://www.flashscore.fr/match/hockey/bordeaux-n9V6xiyI/cergy-pontoise-CK87QfVF/
+---
+
