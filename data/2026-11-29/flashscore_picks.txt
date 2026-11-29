@@ -232,3 +232,15 @@ URL: https://www.flashscore.fr/match/hockey/angers-2udEPMGq/briancon-p4oJOtWk/
 URL: https://www.flashscore.fr/match/hockey/anglet-t4PXVott/rouen-xYpMeMxS/
 ---
 
+21:00 | FOOTBALL | Barcelone - Celta Vigo
+URL: https://www.flashscore.fr/match/football/barcelone-SKbpVP5K/celta-vigo-8pvUZFhf/
+---
+
+20:00 | BASKETBALL | Hyeres-Toulon - ASVEL Lyon-Villeurbanne
+URL: https://www.flashscore.fr/match/basket/hyeres-toulon-8hsWTMJE/lyon-villeurbanne-KrXB5aC1/
+---
+
+18:45 | HANDBALL | Füchse Berlin - PSG
+URL: https://www.flashscore.fr/match/handball/fuchse-berlin-2JspUjT7/paris-MmvaXAoA/
+---
+
