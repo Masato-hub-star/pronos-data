@@ -244,3 +244,27 @@ URL: https://www.flashscore.fr/match/basket/hyeres-toulon-8hsWTMJE/lyon-villeurb
 URL: https://www.flashscore.fr/match/handball/fuchse-berlin-2JspUjT7/paris-MmvaXAoA/
 ---
 
+21:00 | FOOTBALL | RC Lens - Bodo/Glimt
+URL: https://www.flashscore.fr/match/football/bodo-glimt-S0WZMUNG/lens-IBmris38/
+---
+
+16:15 | FOOTBALL | Ath. Bilbao - Real Madrid
+URL: https://www.flashscore.fr/match/football/ath-bilbao-IP5zl0cJ/real-madrid-W8mj7MDD/
+---
+
+20:30 | HANDBALL | Ukraine F - France F
+URL: https://www.flashscore.fr/match/handball/france-O4dLT2gI/ukraine-zmMDxxL2/
+---
+
+15:00 | FOOTBALL | FC Lorient - LOSC
+URL: https://www.flashscore.fr/match/football/lille-pfDZL71o/lorient-jgNAYRGi/
+---
+
+17:15 | FOOTBALL | Stade Rennais - AS Monaco
+URL: https://www.flashscore.fr/match/football/monaco-2PIvr8o4/rennes-d2nnj1IE/
+---
+
+20:45 | FOOTBALL | Olympique Lyonnais - Olympique de Marseille
+URL: https://www.flashscore.fr/match/football/lyon-2akflumR/marseille-SblU3Hee/
+---
+
