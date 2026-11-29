@@ -1,35 +1,3 @@
-12:00 | TENNIS | Grande Bretagne - Espagne
-URL: https://www.flashscore.fr/match/tennis/espagne-dIxGjfn9/grande-bretagne-lKuqR4Ao/
----
-
-14:00 | FOOTBALL | Belgique -19 F - France -19 F
-URL: https://www.flashscore.fr/match/football/belgique-AJaICLPm/france-dOF3AwPC/
----
-
-17:15 | FOOTBALL | SCO Angers - RC Lens
-Flashscore conclusion:
-La défense plutôt solide de Lens et l’incapacité d’Angers à marquer laissent penser qu'il pourrait y avoir [a href="/match/football/angers-SAlF91iL/lens-IBmris38/cotes/?mid=IyS7qn3F" variant="link"]moins de 2,5 buts ici.Auteur : Aaron MurphyTraduit à l'aide de l'IA
-URL: https://www.flashscore.fr/match/football/angers-SAlF91iL/lens-IBmris38/
----
-
-20:45 | FOOTBALL | Le Mans - LOSC
-Flashscore conclusion:
-Avec un Lille performant à l’extérieur et après les matchs européens, [a href="/match/football/le-mans-ER0NeOOp/lille-pfDZL71o/cotes/?mid=ze7uboI8" variant="link"]une victoire à l’extérieur semble être envisageable ici.Auteur : Chris WilsonTraduit à l'aide de l'IA
-URL: https://www.flashscore.fr/match/football/le-mans-ER0NeOOp/lille-pfDZL71o/
----
-
-20:45 | FOOTBALL | PSG - FC Lorient
-Flashscore conclusion:
-Un [a href="/match/football/lorient-jgNAYRGi/psg-CjhkPw0k/cotes/?mid=WbEQlsue" variant="link"]match nul pourrait être envisageable au vu de l'impressionnant bilan récent de Lorient dans les confrontations et de sa solidité à l'extérieur cette saison.Auteur : Matthew BillonTraduit à l'aide de l'IA
-URL: https://www.flashscore.fr/match/football/lorient-jgNAYRGi/psg-CjhkPw0k/
----
-
-15:00 | FOOTBALL | AJ Auxerre - Olympique de Marseille
-Flashscore conclusion:
-Les visiteurs voudront absolument corriger le tir après leur effondrement du week-end dernier. Un clean sheet les aiderait certainement dans cette quête. On imagine donc [a href="/match/football/auxerre-MTLr36WA/marseille-SblU3Hee/cotes/?mid=4hQFsQXR" variant="link"]Marseille s’imposer sans encaisser de but ici.Auteur : Ben OlawumiTraduit à l'aide de l'IA
-URL: https://www.flashscore.fr/match/football/auxerre-MTLr36WA/marseille-SblU3Hee/
----
-
 20:45 | FOOTBALL | Olympique Lyonnais - AS Monaco
 Flashscore conclusion:
 Lyon affiche une défense solide depuis l’arrivée de Vicens. On pense à [a href="/match/football/lyon-2akflumR/monaco-2PIvr8o4/cotes/?mid=S2PndPnL" variant="link"]moins de 2,5 buts ici.Auteur : Matt JonesTraduit à l'aide de l'IA
@@ -52,22 +20,24 @@ URL: https://www.flashscore.fr/match/football/psg-CjhkPw0k/toulouse-MLmY2yB1/
 URL: https://www.flashscore.fr/match/football/auxerre-MTLr36WA/lille-pfDZL71o/
 ---
 
-16:00 | FOOTBALL | Manchester Utd - Brentford
-Flashscore conclusion:
-United est actuellement un véritable aimant à chaos. On pense donc à [a href="/match/football/brentford-xYe7DwID/manchester-utd-ppjDR086/cotes/?mid=tMZ44Ddn" variant="link"]plus de 3,5 buts ici.Auteur : Ryan FisherTraduit à l'aide de l'IA
-URL: https://www.flashscore.fr/match/football/brentford-xYe7DwID/manchester-utd-ppjDR086/
+20:45 | FOOTBALL | RC Lens - Le Havre
+URL: https://www.flashscore.fr/match/football/le-havre-CIEe04GT/lens-IBmris38/
 ---
 
-21:00 | FOOTBALL | Real Madrid - Alaves
-Flashscore conclusion:
-Malgré la domination récente de Madrid, l’équipe reste susceptible de concéder un but. On pense à une [a href="/match/football/alaves-hxt57t2q/real-madrid-W8mj7MDD/cotes/?mid=KvqfbGTO" variant="link"]victoire de Madrid avec les deux équipes qui marquent.Auteur : Peter StavrinouTraduit à l'aide de l'IA
-URL: https://www.flashscore.fr/match/football/alaves-hxt57t2q/real-madrid-W8mj7MDD/
+21:10 | FOOTBALL | France F - Maroc F
+URL: https://www.flashscore.fr/match/football/france-G0E4tMc9/maroc-IButJ9mf/
 ---
 
-16:15 | FOOTBALL | La Corogne - Barcelone
-Flashscore conclusion:
-La [a href="/match/football/barcelone-SKbpVP5K/la-corogne-Q51ZzMS6/cotes/?mid=OGoFowpJ" variant="link"]victoire de Barcelone avec les deux équipes qui marquent aurait été un pronostic validé lors de sept des neuf derniers matchs de Liga.Auteur : Ryan FisherTraduit à l'aide de l'IA
-URL: https://www.flashscore.fr/match/football/barcelone-SKbpVP5K/la-corogne-Q51ZzMS6/
+15:00 | FOOTBALL | ESTAC - Olympique Lyonnais
+URL: https://www.flashscore.fr/match/football/lyon-2akflumR/troyes-fsfAHubD/
+---
+
+20:45 | FOOTBALL | Olympique de Marseille - OGC Nice
+URL: https://www.flashscore.fr/match/football/marseille-SblU3Hee/nice-YagoQJpq/
+---
+
+21:00 | FOOTBALL | Aston Villa - PSG
+URL: https://www.flashscore.fr/match/football/aston-villa-W00wmLO0/psg-CjhkPw0k/
 ---
 
 17:30 | FOOTBALL | Arsenal - Manchester City
@@ -102,11 +72,19 @@ URL: https://www.flashscore.fr/match/football/manchester-utd-ppjDR086/newcastle-
 URL: https://www.flashscore.fr/match/football/atl-madrid-jaarqpLQ/barcelone-SKbpVP5K/
 ---
 
-15:30 | HANDBALL | Allemagne F - France F
-URL: https://www.flashscore.fr/match/handball/allemagne-2eePSM8O/france-O4dLT2gI/
+21:00 | FOOTBALL | Juventus - Sassuolo
+URL: https://www.flashscore.fr/match/football/juventus-C06aJvIB/sassuolo-QDdvI0zl/
 ---
 
-17:40 | RUGBY | France - Afrique du Sud
+16:00 | FOOTBALL | Manchester Utd - Coventry
+URL: https://www.flashscore.fr/match/football/coventry-GOvB22xg/manchester-utd-ppjDR086/
+---
+
+21:00 | FOOTBALL | Brentford - Manchester City
+URL: https://www.flashscore.fr/match/football/brentford-xYe7DwID/manchester-city-Wtn9Stg0/
+---
+
+17:40 | RUGBY | Afrique du Sud - France
 URL: https://www.flashscore.fr/match/rugby/afrique-du-sud-bHmPcrZk/france-GE9w8L42/
 ---
 
@@ -118,10 +96,6 @@ URL: https://www.flashscore.fr/match/handball/france-O4dLT2gI/pologne-Ysn4Yra4/
 URL: https://www.flashscore.fr/match/handball/faroe-islands-rod7IJwp/france-O4dLT2gI/
 ---
 
-19:00 | FOOTBALL | Montlucon - Clermont Foot
-URL: https://www.flashscore.fr/match/football/clermont-IRuMRua1/montlucon-nq52ZuGL/
----
-
 16:30 | FOOTBALL | Venezuela -17 - Algérie -17
 URL: https://www.flashscore.fr/match/football/algerie-bexgFxPt/venezuela-44k8CqZG/
 ---
@@ -130,38 +104,24 @@ URL: https://www.flashscore.fr/match/football/algerie-bexgFxPt/venezuela-44k8CqZ
 URL: https://www.flashscore.fr/match/football/clermont-IRuMRua1/metz-4v0yqlWc/
 ---
 
-14:30 | RUGBY | Bordeaux Bègles - Montpellier
-URL: https://www.flashscore.fr/match/rugby/bordeaux-begles-hzHredXK/montpellier-SAMejE9G/
+18:30 | TENNIS | Flavio Cobolli - Carlos Alcaraz
+URL: https://www.flashscore.fr/match/tennis/alcaraz-garfia-carlos-UkhgIFEq/cobolli-flavio-zDtaCcPe/
 ---
 
-21:00 | RUGBY | Lyon OU - Stade Toulousain
-URL: https://www.flashscore.fr/match/rugby/lyon-WQFnfGnR/stade-toulousain-2LK4pW1j/
+09:00 | TENNIS | Geoffrey Blancaneaux - Gabriel Ghetu
+URL: https://www.flashscore.fr/match/tennis/blancaneaux-geoffrey-EFwAtztn/ghetu-gabriel-hKlKZQLd/
 ---
 
-17:00 | HANDBALL | Dunkerque - PSG
-URL: https://www.flashscore.fr/match/handball/dunkerque-nTbpx35s/paris-MmvaXAoA/
+10:00 | TENNIS | Calvin Hemery - Kenta Miyoshi
+URL: https://www.flashscore.fr/match/tennis/hemery-calvin-fse58iGB/miyoshi-kenta-CYeI2nKe/
 ---
 
-20:45 | FOOTBALL | Le Havre - Strasbourg
-Flashscore conclusion:
-Les derniers matchs du Havre ont produit beaucoup de buts et Strasbourg encaisse régulièrement à l’extérieur cette saison. On pourrait donc assister à une rencontre avec [a href="/match/football/le-havre-CIEe04GT/strasbourg-nP6UzIU1/cotes/?mid=8lFgzrQ1" variant="link"]plus de 3,5 buts ici.Auteur : John PenningtonTraduit à l'aide de l'IA
-URL: https://www.flashscore.fr/match/football/le-havre-CIEe04GT/strasbourg-nP6UzIU1/
+16:30 | FOOTBALL | France -17 - Ouganda -17
+URL: https://www.flashscore.fr/match/football/france-p0tRv8Kg/uganda-E1R6uoRN/
 ---
 
-20:45 | FOOTBALL | OGC Nice - ESTAC
-Flashscore conclusion:
-Compte tenu de l’incapacité persistante de Troyes à marquer à l’extérieur, sans même parler de gagner, une [a href="/match/football/nice-YagoQJpq/troyes-fsfAHubD/cotes/?mid=OYAIj3Ar" variant="link"]victoire de Nice sans encaisser de but semble être envisageable.Auteur : Tom PennTraduit à l'aide de l'IA
-URL: https://www.flashscore.fr/match/football/nice-YagoQJpq/troyes-fsfAHubD/
----
-
-17:15 | FOOTBALL | Toulouse - Stade Rennais
-Flashscore conclusion:
-Quatre des cinq matchs de championnat de Toulouse à domicile cette saison étaient à égalité à la pause. Ainsi, [a href="/match/football/rennes-d2nnj1IE/toulouse-MLmY2yB1/cotes/?mid=vPHYnL97" variant="link"]un match nul à la mi-temps semble envisageable.Auteur : Sridhar BhamidiTraduit à l'aide de l'IA
-URL: https://www.flashscore.fr/match/football/rennes-d2nnj1IE/toulouse-MLmY2yB1/
----
-
-20:45 | FOOTBALL | RC Lens - Le Havre
-URL: https://www.flashscore.fr/match/football/le-havre-CIEe04GT/lens-IBmris38/
+20:00 | BASKETBALL | Cholet - Paris
+URL: https://www.flashscore.fr/match/basket/cholet-6TSpW3Cb/paris-CdCP6AWf/
 ---
 
 20:45 | FOOTBALL | AS Monaco - SCO Angers
@@ -176,32 +136,40 @@ URL: https://www.flashscore.fr/match/football/le-mans-ER0NeOOp/paris-fc-0OEHEprs
 URL: https://www.flashscore.fr/match/football/lorient-jgNAYRGi/strasbourg-nP6UzIU1/
 ---
 
-15:00 | FOOTBALL | ESTAC - Olympique Lyonnais
-URL: https://www.flashscore.fr/match/football/lyon-2akflumR/troyes-fsfAHubD/
----
-
 17:15 | FOOTBALL | Stade Rennais - Stade Brestois
 URL: https://www.flashscore.fr/match/football/brest-Cr4VGaUl/rennes-d2nnj1IE/
 ---
 
-20:45 | FOOTBALL | Olympique de Marseille - OGC Nice
-URL: https://www.flashscore.fr/match/football/marseille-SblU3Hee/nice-YagoQJpq/
+20:45 | FOOTBALL | AJ Auxerre - Toulouse
+URL: https://www.flashscore.fr/match/football/auxerre-MTLr36WA/toulouse-MLmY2yB1/
 ---
 
-15:00 | HOCKEY | Cergy-Pontoise - Chamonix Mont-Blanc
-URL: https://www.flashscore.fr/match/hockey/cergy-pontoise-CK87QfVF/chamonix-mont-blanc-byLLnpOd/
+17:15 | FOOTBALL | PSG - Paris FC
+URL: https://www.flashscore.fr/match/football/paris-fc-0OEHEprs/psg-CjhkPw0k/
 ---
 
-16:30 | HOCKEY | Briancon - Nice
-URL: https://www.flashscore.fr/match/hockey/briancon-p4oJOtWk/nice-AkAAP4QB/
+20:45 | FOOTBALL | SCO Angers - Strasbourg
+URL: https://www.flashscore.fr/match/football/angers-SAlF91iL/strasbourg-nP6UzIU1/
 ---
 
-18:00 | HOCKEY | Gap - Rouen
-URL: https://www.flashscore.fr/match/hockey/gap-2TtYxh3I/rouen-xYpMeMxS/
+20:45 | FOOTBALL | Stade Brestois - ESTAC
+URL: https://www.flashscore.fr/match/football/brest-Cr4VGaUl/troyes-fsfAHubD/
+---
+
+20:45 | FOOTBALL | Le Havre - Le Mans
+URL: https://www.flashscore.fr/match/football/le-havre-CIEe04GT/le-mans-ER0NeOOp/
+---
+
+20:45 | FOOTBALL | OGC Nice - RC Lens
+URL: https://www.flashscore.fr/match/football/lens-IBmris38/nice-YagoQJpq/
 ---
 
 18:00 | HOCKEY | Amiens - Grenoble
 URL: https://www.flashscore.fr/match/hockey/amiens-QJ4nU28S/grenoble-fas8xYmC/
+---
+
+18:30 | HOCKEY | Gap - Rouen
+URL: https://www.flashscore.fr/match/hockey/gap-2TtYxh3I/rouen-xYpMeMxS/
 ---
 
 18:30 | HOCKEY | Olympique de Marseille - Girondins de Bordeaux
@@ -244,7 +212,7 @@ URL: https://www.flashscore.fr/match/hockey/briancon-p4oJOtWk/marseille-nkohUngl
 URL: https://www.flashscore.fr/match/hockey/grenoble-fas8xYmC/rouen-xYpMeMxS/
 ---
 
-22:20 | HOCKEY | Girondins de Bordeaux - Cergy-Pontoise
+20:30 | HOCKEY | Cergy-Pontoise - Girondins de Bordeaux
 URL: https://www.flashscore.fr/match/hockey/bordeaux-n9V6xiyI/cergy-pontoise-CK87QfVF/
 ---
 
@@ -256,63 +224,11 @@ URL: https://www.flashscore.fr/match/hockey/anglet-t4PXVott/nice-AkAAP4QB/
 URL: https://www.flashscore.fr/match/hockey/amiens-QJ4nU28S/chamonix-mont-blanc-byLLnpOd/
 ---
 
-15:00 | TENNIS | Italie - Espagne
-URL: https://www.flashscore.fr/match/tennis/espagne-dIxGjfn9/italie-d8wpCXJu/
+17:30 | HOCKEY | Briancon - Angers
+URL: https://www.flashscore.fr/match/hockey/angers-2udEPMGq/briancon-p4oJOtWk/
 ---
 
-21:00 | FOOTBALL | Juventus - Sassuolo
-URL: https://www.flashscore.fr/match/football/juventus-C06aJvIB/sassuolo-QDdvI0zl/
----
-
-16:30 | FOOTBALL | France -17 - Ouganda -17
-URL: https://www.flashscore.fr/match/football/france-p0tRv8Kg/uganda-E1R6uoRN/
----
-
-20:00 | BASKETBALL | Cholet - Paris
-URL: https://www.flashscore.fr/match/basket/cholet-6TSpW3Cb/paris-CdCP6AWf/
----
-
-20:30 | HOCKEY | Cergy-Pontoise - Girondins de Bordeaux
-URL: https://www.flashscore.fr/match/hockey/bordeaux-n9V6xiyI/cergy-pontoise-CK87QfVF/
----
-
-21:10 | FOOTBALL | France F - Maroc F
-URL: https://www.flashscore.fr/match/football/france-G0E4tMc9/maroc-IButJ9mf/
----
-
-09:00 | TENNIS | Geoffrey Blancaneaux - Gabriel Ghetu
-URL: https://www.flashscore.fr/match/tennis/blancaneaux-geoffrey-EFwAtztn/ghetu-gabriel-hKlKZQLd/
----
-
-16:00 | FOOTBALL | Manchester Utd - Coventry
-URL: https://www.flashscore.fr/match/football/coventry-GOvB22xg/manchester-utd-ppjDR086/
----
-
-10:00 | TENNIS | Calvin Hemery - Kenta Miyoshi
-URL: https://www.flashscore.fr/match/tennis/hemery-calvin-fse58iGB/miyoshi-kenta-CYeI2nKe/
----
-
-20:45 | FOOTBALL | AJ Auxerre - Toulouse
-URL: https://www.flashscore.fr/match/football/auxerre-MTLr36WA/toulouse-MLmY2yB1/
----
-
-17:15 | FOOTBALL | PSG - Paris FC
-URL: https://www.flashscore.fr/match/football/paris-fc-0OEHEprs/psg-CjhkPw0k/
----
-
-20:45 | FOOTBALL | SCO Angers - Strasbourg
-URL: https://www.flashscore.fr/match/football/angers-SAlF91iL/strasbourg-nP6UzIU1/
----
-
-20:45 | FOOTBALL | Stade Brestois - ESTAC
-URL: https://www.flashscore.fr/match/football/brest-Cr4VGaUl/troyes-fsfAHubD/
----
-
-20:45 | FOOTBALL | Le Havre - Le Mans
-URL: https://www.flashscore.fr/match/football/le-havre-CIEe04GT/le-mans-ER0NeOOp/
----
-
-20:45 | FOOTBALL | OGC Nice - RC Lens
-URL: https://www.flashscore.fr/match/football/lens-IBmris38/nice-YagoQJpq/
+19:00 | HOCKEY | Anglet - Rouen
+URL: https://www.flashscore.fr/match/hockey/anglet-t4PXVott/rouen-xYpMeMxS/
 ---
 
