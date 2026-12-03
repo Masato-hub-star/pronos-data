@@ -44,36 +44,6 @@ URL: https://www.flashscore.fr/match/football/bodo-glimt-S0WZMUNG/lens-IBmris38/
 URL: https://www.flashscore.fr/match/football/lille-pfDZL71o/stuttgart-nJQmYp1B/
 ---
 
-19:00 | FOOTBALL | Real Sociedad - Real Madrid
-Flashscore conclusion:
-Il semble presque certain que ce match sera animé. On pense donc à [a href="/match/football/real-madrid-W8mj7MDD/real-sociedad-jNvak2f3/cotes/?mid=SYXHE5ln" variant="link"]plus de 2,5 buts.Auteur : Matt JonesTraduit à l'aide de l'IA
-URL: https://www.flashscore.fr/match/football/real-madrid-W8mj7MDD/real-sociedad-jNvak2f3/
----
-
-20:30 | FOOTBALL | Manchester City - Leeds
-Flashscore conclusion:
-Leeds est en grande forme récemment en Premier League et c'est pour cela qu'on pense à une [a href="/match/football/leeds-tUxUbLR2/manchester-city-Wtn9Stg0/cotes/?mid=zsEXR7fA" variant="link"]victoire de Leeds ou un match nul ici. Auteur : Nathan Evans Traduit à l'aide de l'IA
-URL: https://www.flashscore.fr/match/football/leeds-tUxUbLR2/manchester-city-Wtn9Stg0/
----
-
-21:15 | FOOTBALL | Brentford - Arsenal
-Flashscore conclusion:
-Après avoir vu Brentford décimer Everton et Manchester United, [a href="/match/football/arsenal-hA1Zm19f/brentford-xYe7DwID/cotes/?mid=vJGhFUA4" variant="link"]une victoire à domicile est audacieuse mais envisageable.Auteur : Chris WilsonTraduit à l'aide de l'IA
-URL: https://www.flashscore.fr/match/football/arsenal-hA1Zm19f/brentford-xYe7DwID/
----
-
-21:15 | FOOTBALL | Newcastle - Manchester Utd
-Flashscore conclusion:
-United doit rapidement adopter une approche plus pragmatique. Dans ce contexte, on pense à [a href="/match/football/manchester-utd-ppjDR086/newcastle-p6ahwuwJ/cotes/?mid=McCuQoPM" variant="link"]moins de 2,5 buts dans cette affiche.Auteur : Ryan FisherTraduit à l'aide de l'IA
-URL: https://www.flashscore.fr/match/football/manchester-utd-ppjDR086/newcastle-p6ahwuwJ/
----
-
-21:30 | FOOTBALL | Barcelone - Atl. Madrid
-Flashscore conclusion:
-Le récent bilan de Barcelone à domicile, comme face à l’Atlético, nous laisse encore penser à une [a href="/match/football/atl-madrid-jaarqpLQ/barcelone-SKbpVP5K/cotes/?mid=4v9a9AC6" variant="link"]victoire à domicile.Auteur : Sridhar BhamidiTraduit à l'aide de l'IA
-URL: https://www.flashscore.fr/match/football/atl-madrid-jaarqpLQ/barcelone-SKbpVP5K/
----
-
 21:00 | FOOTBALL | Juventus - Sassuolo
 URL: https://www.flashscore.fr/match/football/juventus-C06aJvIB/sassuolo-QDdvI0zl/
 ---
@@ -94,6 +64,26 @@ URL: https://www.flashscore.fr/match/football/barcelone-SKbpVP5K/celta-vigo-8pvU
 URL: https://www.flashscore.fr/match/football/ath-bilbao-IP5zl0cJ/real-madrid-W8mj7MDD/
 ---
 
+17:30 | FOOTBALL | Tottenham - Arsenal
+URL: https://www.flashscore.fr/match/football/arsenal-hA1Zm19f/tottenham-UDg08Ohm/
+---
+
+18:00 | FOOTBALL | Juventus - Udinese
+URL: https://www.flashscore.fr/match/football/juventus-C06aJvIB/udinese-rXw8YKDE/
+---
+
+21:00 | FOOTBALL | Barcelone - Manchester City
+URL: https://www.flashscore.fr/match/football/barcelone-SKbpVP5K/manchester-city-Wtn9Stg0/
+---
+
+21:00 | FOOTBALL | Manchester Utd - RB Leipzig
+URL: https://www.flashscore.fr/match/football/manchester-utd-ppjDR086/rb-leipzig-KbS1suSm/
+---
+
+21:00 | FOOTBALL | Arsenal - Real Madrid
+URL: https://www.flashscore.fr/match/football/arsenal-hA1Zm19f/real-madrid-W8mj7MDD/
+---
+
 18:00 | HANDBALL | France F - Pologne F
 URL: https://www.flashscore.fr/match/handball/france-O4dLT2gI/pologne-Ysn4Yra4/
 ---
@@ -110,7 +100,13 @@ URL: https://www.flashscore.fr/match/handball/france-O4dLT2gI/ukraine-zmMDxxL2/
 URL: https://www.flashscore.fr/match/hockey/france-dUzRZitn/hongrie-fBiWomPG/
 ---
 
+15:00 | HOCKEY | France - Pologne
+URL: https://www.flashscore.fr/match/hockey/france-dUzRZitn/pologne-0GWWu5Hj/
+---
+
 20:00 | FOOTBALL | Clermont Foot - FC Metz
+Flashscore conclusion:
+La ligne de buts est fixée à 2,5, avec une probabilité de 51 % pour le dépassement de cette limite. La probabilité que les deux équipes marquent s'élève à 56 %.Buts implicites selon les cotes : 2,7Ces chiffres viennent des cotes proposées par les bookmakers sur ce match, relevées deux jours avant le coup d'envoi.Ce contenu a été généré à l'aide de l'IA.
 URL: https://www.flashscore.fr/match/football/clermont-IRuMRua1/metz-4v0yqlWc/
 ---
 
@@ -122,16 +118,12 @@ URL: https://www.flashscore.fr/match/football/panama-OWKqbCfi/perou-Uend67D3/
 URL: https://www.flashscore.fr/match/football/clermont-IRuMRua1/nancy-dnIrsS0A/
 ---
 
-09:30 | TENNIS | Geoffrey Blancaneaux - Gabriel Ghetu
-URL: https://www.flashscore.fr/match/tennis/blancaneaux-geoffrey-EFwAtztn/ghetu-gabriel-hKlKZQLd/
+18:45 | HANDBALL | Füchse Berlin - PSG
+URL: https://www.flashscore.fr/match/handball/fuchse-berlin-2JspUjT7/paris-MmvaXAoA/
 ---
 
-13:35 | TENNIS | Kasra Rahmani - Robin Bertrand
-URL: https://www.flashscore.fr/match/tennis/bertrand-robin-2mcblDiJ/rahmani-kasra-dlVTglmB/
----
-
-20:00 | BASKETBALL | Hyeres-Toulon - ASVEL Lyon-Villeurbanne
-URL: https://www.flashscore.fr/match/basket/hyeres-toulon-8hsWTMJE/lyon-villeurbanne-KrXB5aC1/
+20:00 | BASKETBALL | Bayern - Paris
+URL: https://www.flashscore.fr/match/basket/bayern-6LstMRPo/paris-CdCP6AWf/
 ---
 
 20:45 | FOOTBALL | AS Monaco - SCO Angers
@@ -141,10 +133,14 @@ URL: https://www.flashscore.fr/match/football/angers-SAlF91iL/monaco-2PIvr8o4/
 ---
 
 20:45 | FOOTBALL | Paris FC - Le Mans
+Flashscore conclusion:
+Au vu des résultats du Mans à l’extérieur, le pari [a href="/match/football/le-mans-ER0NeOOp/paris-fc-0OEHEprs/cotes/?mid=4CWFnCFO" variant="link"]les deux équipes marquent semble attrayant pour ce match.Auteur : Sridhar BhamidiTraduit à l'aide de l'IA
 URL: https://www.flashscore.fr/match/football/le-mans-ER0NeOOp/paris-fc-0OEHEprs/
 ---
 
 20:45 | FOOTBALL | Strasbourg - FC Lorient
+Flashscore conclusion:
+Les deux équipes ont désespérément besoin d’une victoire, mais Lorient est solide à l’extérieur. Le marché du [a href="/match/football/lorient-jgNAYRGi/strasbourg-nP6UzIU1/cotes/?mid=QL9X4gVh" variant="link"]match nul pourrait donc être envisageable ici.  Auteur : Nathan Evans Traduit à l'aide de l'IA
 URL: https://www.flashscore.fr/match/football/lorient-jgNAYRGi/strasbourg-nP6UzIU1/
 ---
 
@@ -218,13 +214,5 @@ URL: https://www.flashscore.fr/match/hockey/angers-2udEPMGq/briancon-p4oJOtWk/
 
 19:00 | HOCKEY | Anglet - Rouen
 URL: https://www.flashscore.fr/match/hockey/anglet-t4PXVott/rouen-xYpMeMxS/
----
-
-09:00 | TENNIS | Geoffrey Blancaneaux - Filip Jeff Planinsek
-URL: https://www.flashscore.fr/match/tennis/blancaneaux-geoffrey-EFwAtztn/filip-jeff-planinsek-O00Eoomb/
----
-
-18:45 | HANDBALL | Füchse Berlin - PSG
-URL: https://www.flashscore.fr/match/handball/fuchse-berlin-2JspUjT7/paris-MmvaXAoA/
 ---
 
