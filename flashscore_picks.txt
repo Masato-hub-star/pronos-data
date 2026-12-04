@@ -1,9 +1,3 @@
-20:45 | FOOTBALL | Toulouse - PSG
-Flashscore conclusion:
-Cette affiche s’était terminée sur le score de 6-3 en faveur du PSG la saison dernière. Comme les matchs du PSG à l’extérieur cette saison donnent souvent lieu à des buts des deux équipes, on pense à une [a href="/match/football/psg-CjhkPw0k/toulouse-MLmY2yB1/cotes/?mid=YoDu3Xa5" variant="link"]victoire du PSG avec les deux équipes qui marquent.Auteur : John PenningtonTraduit à l'aide de l'IA
-URL: https://www.flashscore.fr/match/football/psg-CjhkPw0k/toulouse-MLmY2yB1/
----
-
 17:15 | FOOTBALL | LOSC - AJ Auxerre
 Flashscore conclusion:
 Difficile d’imaginer autre chose qu’une victoire à domicile ici. On voit [a href="/match/football/auxerre-MTLr36WA/lille-pfDZL71o/cotes/?mid=G8RihGom" variant="link"]Lille s’imposer et inscrire plus de 2,5 buts.Auteur : Nathan Evans Traduit à l'aide de l'IA
@@ -46,6 +40,10 @@ URL: https://www.flashscore.fr/match/football/lille-pfDZL71o/stuttgart-nJQmYp1B/
 
 18:45 | FOOTBALL | Olympique de Marseille - Celta Vigo
 URL: https://www.flashscore.fr/match/football/celta-vigo-8pvUZFhf/marseille-SblU3Hee/
+---
+
+21:00 | FOOTBALL | Olympique Lyonnais - Royale Union SG
+URL: https://www.flashscore.fr/match/football/lyon-2akflumR/royale-union-sg-407h8Ird/
 ---
 
 16:00 | FOOTBALL | Manchester Utd - Coventry
@@ -124,12 +122,6 @@ URL: https://www.flashscore.fr/match/hockey/france-dUzRZitn/pologne-0GWWu5Hj/
 URL: https://www.flashscore.fr/match/hockey/france-dUzRZitn/ukraine-IyqN4lfi/
 ---
 
-20:00 | FOOTBALL | Clermont Foot - FC Metz
-Flashscore conclusion:
-La ligne de buts est fixée à 2,5, avec une probabilité de 51 % pour le dépassement de cette limite. La probabilité que les deux équipes marquent s'élève à 56 %.Buts implicites selon les cotes : 2,7Ces chiffres viennent des cotes proposées par les bookmakers sur ce match, relevées deux jours avant le coup d'envoi.Ce contenu a été généré à l'aide de l'IA.
-URL: https://www.flashscore.fr/match/football/clermont-IRuMRua1/metz-4v0yqlWc/
----
-
 00:00 | FOOTBALL | Pérou - Panama
 URL: https://www.flashscore.fr/match/football/panama-OWKqbCfi/perou-Uend67D3/
 ---
@@ -138,8 +130,12 @@ URL: https://www.flashscore.fr/match/football/panama-OWKqbCfi/perou-Uend67D3/
 URL: https://www.flashscore.fr/match/football/clermont-IRuMRua1/nancy-dnIrsS0A/
 ---
 
-20:16 | BASKETBALL | Olympiakos - ASVEL Lyon-Villeurbanne
-URL: https://www.flashscore.fr/match/basket/lyon-villeurbanne-KrXB5aC1/olympiakos-piraeus-ptNXXDf6/
+11:30 | TENNIS | Thomas Faurel - Geoffrey Blancaneaux
+URL: https://www.flashscore.fr/match/tennis/blancaneaux-geoffrey-EFwAtztn/faurel-thomas-vgfc2Q2F/
+---
+
+14:30 | RUGBY | Stade Toulousain - Racing 92
+URL: https://www.flashscore.fr/match/rugby/racing-92-Kb8M6OUo/stade-toulousain-2LK4pW1j/
 ---
 
 20:45 | FOOTBALL | AS Monaco - SCO Angers
@@ -202,30 +198,6 @@ URL: https://www.flashscore.fr/match/football/monaco-2PIvr8o4/rennes-d2nnj1IE/
 URL: https://www.flashscore.fr/match/football/lyon-2akflumR/marseille-SblU3Hee/
 ---
 
-20:00 | HOCKEY | Gap - Angers
-URL: https://www.flashscore.fr/match/hockey/angers-2udEPMGq/gap-2TtYxh3I/
----
-
-20:00 | HOCKEY | Briancon - Olympique de Marseille
-URL: https://www.flashscore.fr/match/hockey/briancon-p4oJOtWk/marseille-nkohUngl/
----
-
-20:15 | HOCKEY | Grenoble - Rouen
-URL: https://www.flashscore.fr/match/hockey/grenoble-fas8xYmC/rouen-xYpMeMxS/
----
-
-20:30 | HOCKEY | Cergy-Pontoise - Girondins de Bordeaux
-URL: https://www.flashscore.fr/match/hockey/bordeaux-n9V6xiyI/cergy-pontoise-CK87QfVF/
----
-
-20:30 | HOCKEY | Anglet - Nice
-URL: https://www.flashscore.fr/match/hockey/anglet-t4PXVott/nice-AkAAP4QB/
----
-
-20:30 | HOCKEY | Amiens - Chamonix Mont-Blanc
-URL: https://www.flashscore.fr/match/hockey/amiens-QJ4nU28S/chamonix-mont-blanc-byLLnpOd/
----
-
 17:30 | HOCKEY | Briancon - Angers
 URL: https://www.flashscore.fr/match/hockey/angers-2udEPMGq/briancon-p4oJOtWk/
 ---
@@ -256,17 +228,5 @@ URL: https://www.flashscore.fr/match/hockey/anglet-t4PXVott/bordeaux-n9V6xiyI/
 
 20:30 | HOCKEY | Angers - Grenoble
 URL: https://www.flashscore.fr/match/hockey/angers-2udEPMGq/grenoble-fas8xYmC/
----
-
-21:00 | FOOTBALL | Olympique Lyonnais - Royale Union SG
-URL: https://www.flashscore.fr/match/football/lyon-2akflumR/royale-union-sg-407h8Ird/
----
-
-11:30 | TENNIS | Thomas Faurel - Geoffrey Blancaneaux
-URL: https://www.flashscore.fr/match/tennis/blancaneaux-geoffrey-EFwAtztn/faurel-thomas-vgfc2Q2F/
----
-
-14:30 | RUGBY | Stade Toulousain - Racing 92
-URL: https://www.flashscore.fr/match/rugby/racing-92-Kb8M6OUo/stade-toulousain-2LK4pW1j/
 ---
 
