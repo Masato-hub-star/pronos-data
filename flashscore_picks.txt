@@ -1,7 +1,3 @@
-11:00 | FOOTBALL | France -19 F - Islande -19 F
-URL: https://www.flashscore.fr/match/football/france-dOF3AwPC/islande-ALOKNBx7/
----
-
 20:45 | FOOTBALL | Toulouse - PSG
 Flashscore conclusion:
 Cette affiche s’était terminée sur le score de 6-3 en faveur du PSG la saison dernière. Comme les matchs du PSG à l’extérieur cette saison donnent souvent lieu à des buts des deux équipes, on pense à une [a href="/match/football/psg-CjhkPw0k/toulouse-MLmY2yB1/cotes/?mid=YoDu3Xa5" variant="link"]victoire du PSG avec les deux équipes qui marquent.Auteur : John PenningtonTraduit à l'aide de l'IA
@@ -25,10 +21,14 @@ URL: https://www.flashscore.fr/match/football/france-G0E4tMc9/maroc-IButJ9mf/
 ---
 
 15:00 | FOOTBALL | ESTAC - Olympique Lyonnais
+Flashscore conclusion:
+Compte tenu de la domination des visiteurs dans les affrontements, on voit bien [a href="/match/football/lyon-2akflumR/troyes-fsfAHubD/cotes/?mid=tCGm1BUH" variant="link"]Lyon ouvrir le score et s’imposer dans l'Aube. Auteur : Alex BowmerTraduit à l'aide de l'IA
 URL: https://www.flashscore.fr/match/football/lyon-2akflumR/troyes-fsfAHubD/
 ---
 
 20:45 | FOOTBALL | Olympique de Marseille - OGC Nice
+Flashscore conclusion:
+Cette rencontre entre deux équipes en forme pourrait déboucher sur un duel fermé, les deux formations étant capables de se neutraliser. Dans ce contexte, on imagine [a href="/match/football/marseille-SblU3Hee/nice-YagoQJpq/cotes/?mid=OYUajfGa" variant="link"]un match nul.Auteur : Chris WilsonTraduit à l'aide de l'IA
 URL: https://www.flashscore.fr/match/football/marseille-SblU3Hee/nice-YagoQJpq/
 ---
 
@@ -44,8 +44,8 @@ URL: https://www.flashscore.fr/match/football/bodo-glimt-S0WZMUNG/lens-IBmris38/
 URL: https://www.flashscore.fr/match/football/lille-pfDZL71o/stuttgart-nJQmYp1B/
 ---
 
-21:00 | FOOTBALL | Juventus - Sassuolo
-URL: https://www.flashscore.fr/match/football/juventus-C06aJvIB/sassuolo-QDdvI0zl/
+18:45 | FOOTBALL | Olympique de Marseille - Celta Vigo
+URL: https://www.flashscore.fr/match/football/celta-vigo-8pvUZFhf/marseille-SblU3Hee/
 ---
 
 16:00 | FOOTBALL | Manchester Utd - Coventry
@@ -67,14 +67,20 @@ URL: https://www.flashscore.fr/match/football/barcelone-SKbpVP5K/celta-vigo-8pvU
 ---
 
 16:15 | FOOTBALL | Ath. Bilbao - Real Madrid
+Flashscore conclusion:
+Le pronostic sur [a href="/match/football/ath-bilbao-IP5zl0cJ/real-madrid-W8mj7MDD/cotes/?mid=xbORCFrI" variant="link"]les deux équipes qui marquent aurait été validé lors de huit des 11 derniers matchs de Madrid. On pense de nouveau à ce pronostic ici.Auteur : Ryan FisherTraduit à l'aide de l'IA
 URL: https://www.flashscore.fr/match/football/ath-bilbao-IP5zl0cJ/real-madrid-W8mj7MDD/
 ---
 
 17:30 | FOOTBALL | Tottenham - Arsenal
+Flashscore conclusion:
+Les deux équipes sont souvent impliquées dans des matchs peu prolifiques. On pense donc à [a href="/match/football/arsenal-hA1Zm19f/tottenham-UDg08Ohm/cotes/?mid=GK1VG236" variant="link"]moins de 2,5 buts ici.Auteur : Aaron MurphyTraduit à l'aide de l'IA
 URL: https://www.flashscore.fr/match/football/arsenal-hA1Zm19f/tottenham-UDg08Ohm/
 ---
 
 18:00 | FOOTBALL | Juventus - Udinese
+Flashscore conclusion:
+Compte tenu des fréquents relâchements de la Juventus, on voit bien [a href="/match/football/juventus-C06aJvIB/udinese-rXw8YKDE/cotes/?mid=lQe995fm" variant="link"]l’Udinese ouvrir le score ici.Auteur : Tomáš VlasákTraduit à l'aide de l'IA
 URL: https://www.flashscore.fr/match/football/juventus-C06aJvIB/udinese-rXw8YKDE/
 ---
 
@@ -88,6 +94,10 @@ URL: https://www.flashscore.fr/match/football/manchester-utd-ppjDR086/rb-leipzig
 
 21:00 | FOOTBALL | Arsenal - Real Madrid
 URL: https://www.flashscore.fr/match/football/arsenal-hA1Zm19f/real-madrid-W8mj7MDD/
+---
+
+18:45 | FOOTBALL | H. Beer Sheva - Juventus
+URL: https://www.flashscore.fr/match/football/h-beer-sheva-EXAD1YZP/juventus-C06aJvIB/
 ---
 
 18:00 | HANDBALL | France F - Pologne F
@@ -110,6 +120,10 @@ URL: https://www.flashscore.fr/match/hockey/france-dUzRZitn/hongrie-fBiWomPG/
 URL: https://www.flashscore.fr/match/hockey/france-dUzRZitn/pologne-0GWWu5Hj/
 ---
 
+12:00 | HOCKEY | Ukraine - France
+URL: https://www.flashscore.fr/match/hockey/france-dUzRZitn/ukraine-IyqN4lfi/
+---
+
 20:00 | FOOTBALL | Clermont Foot - FC Metz
 Flashscore conclusion:
 La ligne de buts est fixée à 2,5, avec une probabilité de 51 % pour le dépassement de cette limite. La probabilité que les deux équipes marquent s'élève à 56 %.Buts implicites selon les cotes : 2,7Ces chiffres viennent des cotes proposées par les bookmakers sur ce match, relevées deux jours avant le coup d'envoi.Ce contenu a été généré à l'aide de l'IA.
@@ -124,12 +138,8 @@ URL: https://www.flashscore.fr/match/football/panama-OWKqbCfi/perou-Uend67D3/
 URL: https://www.flashscore.fr/match/football/clermont-IRuMRua1/nancy-dnIrsS0A/
 ---
 
-18:45 | HANDBALL | Füchse Berlin - PSG
-URL: https://www.flashscore.fr/match/handball/fuchse-berlin-2JspUjT7/paris-MmvaXAoA/
----
-
-20:00 | BASKETBALL | Bayern - Paris
-URL: https://www.flashscore.fr/match/basket/bayern-6LstMRPo/paris-CdCP6AWf/
+20:15 | BASKETBALL | Olympiakos - ASVEL Lyon-Villeurbanne
+URL: https://www.flashscore.fr/match/basket/lyon-villeurbanne-KrXB5aC1/olympiakos-piraeus-ptNXXDf6/
 ---
 
 20:45 | FOOTBALL | AS Monaco - SCO Angers
@@ -151,6 +161,8 @@ URL: https://www.flashscore.fr/match/football/lorient-jgNAYRGi/strasbourg-nP6UzI
 ---
 
 17:15 | FOOTBALL | Stade Rennais - Stade Brestois
+Flashscore conclusion:
+L’historique suggère que Rennes s’épanouit généralement dans cette affiche, mais l’excellente forme des visiteurs rend  [a href="/match/football/brest-Cr4VGaUl/rennes-d2nnj1IE/cotes/?mid=h8BP6F0t" variant="link"]le succès de Brest envisageable au regard de la forme récente respective des deux équipes.Auteur : Matt JonesTraduit à l'aide de l'IA
 URL: https://www.flashscore.fr/match/football/brest-Cr4VGaUl/rennes-d2nnj1IE/
 ---
 
@@ -222,7 +234,27 @@ URL: https://www.flashscore.fr/match/hockey/angers-2udEPMGq/briancon-p4oJOtWk/
 URL: https://www.flashscore.fr/match/hockey/anglet-t4PXVott/rouen-xYpMeMxS/
 ---
 
-12:00 | HOCKEY | Ukraine - France
-URL: https://www.flashscore.fr/match/hockey/france-dUzRZitn/ukraine-IyqN4lfi/
+20:00 | HOCKEY | Rouen - Briancon
+URL: https://www.flashscore.fr/match/hockey/briancon-p4oJOtWk/rouen-xYpMeMxS/
+---
+
+20:00 | HOCKEY | Nice - Amiens
+URL: https://www.flashscore.fr/match/hockey/amiens-QJ4nU28S/nice-AkAAP4QB/
+---
+
+21:15 | HOCKEY | Gap - Chamonix Mont-Blanc
+URL: https://www.flashscore.fr/match/hockey/chamonix-mont-blanc-byLLnpOd/gap-2TtYxh3I/
+---
+
+20:15 | HOCKEY | Olympique de Marseille - Cergy-Pontoise
+URL: https://www.flashscore.fr/match/hockey/cergy-pontoise-CK87QfVF/marseille-nkohUngl/
+---
+
+20:15 | HOCKEY | Girondins de Bordeaux - Anglet
+URL: https://www.flashscore.fr/match/hockey/anglet-t4PXVott/bordeaux-n9V6xiyI/
+---
+
+20:30 | HOCKEY | Angers - Grenoble
+URL: https://www.flashscore.fr/match/hockey/angers-2udEPMGq/grenoble-fas8xYmC/
 ---
 
