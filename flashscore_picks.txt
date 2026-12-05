@@ -230,3 +230,15 @@ URL: https://www.flashscore.fr/match/hockey/anglet-t4PXVott/bordeaux-n9V6xiyI/
 URL: https://www.flashscore.fr/match/hockey/angers-2udEPMGq/grenoble-fas8xYmC/
 ---
 
+18:30 | FOOTBALL | Manchester City - Chelsea
+URL: https://www.flashscore.fr/match/football/chelsea-4fGZN2oK/manchester-city-Wtn9Stg0/
+---
+
+16:30 | BASKETBALL | Strasbourg - ASVEL Lyon-Villeurbanne
+URL: https://www.flashscore.fr/match/basket/lyon-villeurbanne-KrXB5aC1/strasbourg-Srews2dH/
+---
+
+17:00 | HANDBALL | PSG - Sélestat
+URL: https://www.flashscore.fr/match/handball/paris-MmvaXAoA/selestat-nRkUXWGc/
+---
+
