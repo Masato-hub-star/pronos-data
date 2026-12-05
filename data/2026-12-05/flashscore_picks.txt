@@ -242,3 +242,23 @@ URL: https://www.flashscore.fr/match/basket/lyon-villeurbanne-KrXB5aC1/strasbour
 URL: https://www.flashscore.fr/match/handball/paris-MmvaXAoA/selestat-nRkUXWGc/
 ---
 
+19:00 | BASKETBALL | Pau-Orthez - Paris
+URL: https://www.flashscore.fr/match/basket/paris-CdCP6AWf/pau-orthez-SbwMrOR4/
+---
+
+18:00 | HOCKEY | Rouen - Cergy-Pontoise
+URL: https://www.flashscore.fr/match/hockey/cergy-pontoise-CK87QfVF/rouen-xYpMeMxS/
+---
+
+22:41 | HOCKEY | Anglet - Nice
+URL: https://www.flashscore.fr/match/hockey/anglet-t4PXVott/nice-AkAAP4QB/
+---
+
+20:07 | HOCKEY | Amiens - Grenoble
+URL: https://www.flashscore.fr/match/hockey/amiens-QJ4nU28S/grenoble-fas8xYmC/
+---
+
+18:30 | HOCKEY | Gap - Olympique de Marseille
+URL: https://www.flashscore.fr/match/hockey/gap-2TtYxh3I/marseille-nkohUngl/
+---
+
