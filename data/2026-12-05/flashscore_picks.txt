@@ -262,3 +262,15 @@ URL: https://www.flashscore.fr/match/hockey/amiens-QJ4nU28S/grenoble-fas8xYmC/
 URL: https://www.flashscore.fr/match/hockey/gap-2TtYxh3I/marseille-nkohUngl/
 ---
 
+18:30 | FOOTBALL | Malaga - Barcelone
+URL: https://www.flashscore.fr/match/football/barcelone-SKbpVP5K/malaga-25tIqYiJ/
+---
+
+15:00 | FOOTBALL | Arsenal - Bournemouth
+URL: https://www.flashscore.fr/match/football/arsenal-hA1Zm19f/bournemouth-OtpNdwrc/
+---
+
+20:05 | HOCKEY | Chamonix Mont-Blanc - Girondins de Bordeaux
+URL: https://www.flashscore.fr/match/hockey/bordeaux-n9V6xiyI/chamonix-mont-blanc-byLLnpOd/
+---
+
