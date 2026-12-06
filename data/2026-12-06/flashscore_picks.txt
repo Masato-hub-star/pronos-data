@@ -122,7 +122,7 @@ URL: https://www.flashscore.fr/match/football/clermont-IRuMRua1/nancy-dnIrsS0A/
 URL: https://www.flashscore.fr/match/handball/paris-MmvaXAoA/selestat-nRkUXWGc/
 ---
 
-19:00 | BASKETBALL | Pau-Orthez - Paris
+19:46 | BASKETBALL | Pau-Orthez - Paris
 URL: https://www.flashscore.fr/match/basket/paris-CdCP6AWf/pau-orthez-SbwMrOR4/
 ---
 
@@ -150,7 +150,7 @@ URL: https://www.flashscore.fr/match/football/le-havre-CIEe04GT/le-mans-ER0NeOOp
 URL: https://www.flashscore.fr/match/football/monaco-2PIvr8o4/rennes-d2nnj1IE/
 ---
 
-17:32 | HOCKEY | Briancon - Angers
+19:16 | HOCKEY | Briancon - Angers
 URL: https://www.flashscore.fr/match/hockey/angers-2udEPMGq/briancon-p4oJOtWk/
 ---
 
@@ -200,5 +200,17 @@ URL: https://www.flashscore.fr/match/hockey/gap-2TtYxh3I/marseille-nkohUngl/
 
 20:05 | HOCKEY | Chamonix Mont-Blanc - Girondins de Bordeaux
 URL: https://www.flashscore.fr/match/hockey/bordeaux-n9V6xiyI/chamonix-mont-blanc-byLLnpOd/
+---
+
+21:00 | FOOTBALL | Real Madrid - Osasuna
+URL: https://www.flashscore.fr/match/football/osasuna-ETdxjU8a/real-madrid-W8mj7MDD/
+---
+
+20:45 | FOOTBALL | Juventus - Monza
+URL: https://www.flashscore.fr/match/football/juventus-C06aJvIB/monza-4YSMlwj7/
+---
+
+14:00 | FOOTBALL | Japon -17 - France -17
+URL: https://www.flashscore.fr/match/football/france-p0tRv8Kg/japon-lvM7LW5K/
 ---
 
