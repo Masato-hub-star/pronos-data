@@ -1,0 +1,258 @@
+{
+  "fetched_at": "2026-12-07T23:01:40.599283+02:00",
+  "date": "2026-12-07",
+  "source_url": "https://ratingbet.com/math-predictions/2026-12-07/",
+  "match_count": 5,
+  "matches": [
+    {
+      "match_id": "",
+      "home_team": "Nacional Potosi",
+      "away_team": "San Antonio Bulo Bulo",
+      "date": "2026-12-07",
+      "time_utc": "",
+      "time_paris": "17:00",
+      "league": "Bolivia: Primera Division Bolivia",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": 1.07,
+            "prob_pct": 100
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": 1.13,
+            "prob_pct": 67
+          },
+          "under": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": 1.61,
+            "prob_pct": 50
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": "Result",
+        "outcome": "W1",
+        "odd": 1.07
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "Blooming",
+      "away_team": "Real Potosi",
+      "date": "2026-12-07",
+      "time_utc": "",
+      "time_paris": "17:00",
+      "league": "Bolivia: Primera Division Bolivia",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": 2.55,
+            "prob_pct": 17
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": 1.64,
+            "prob_pct": 20
+          },
+          "under": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": 1.49,
+            "prob_pct": 47
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": "BTTS",
+        "outcome": "Yes",
+        "odd": 1.49
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "Independiente Petrolero",
+      "away_team": "The Strongest",
+      "date": "2026-12-07",
+      "time_utc": "",
+      "time_paris": "17:00",
+      "league": "Bolivia: Primera Division Bolivia",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": 1.31,
+            "prob_pct": 80
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": 1.31,
+            "prob_pct": 73
+          },
+          "under": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": 1.52,
+            "prob_pct": 67
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": "Result",
+        "outcome": "W1",
+        "odd": 1.31
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "Molynes United",
+      "away_team": "Humble Lions",
+      "date": "2026-12-07",
+      "time_utc": "",
+      "time_paris": "16:05",
+      "league": "Jamaica: Premier League Jamaica",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": 1.33,
+            "prob_pct": 55
+          },
+          "under": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": 1.48,
+            "prob_pct": 35
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": "Total",
+        "outcome": "O2.5",
+        "odd": 1.33
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "Racing United",
+      "away_team": "Cavalier SC",
+      "date": "2026-12-07",
+      "time_utc": "",
+      "time_paris": "19:00",
+      "league": "Jamaica: Premier League Jamaica",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": 2.53,
+            "prob_pct": 33
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": 1.64,
+            "prob_pct": 57
+          },
+          "under": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": 1.53,
+            "prob_pct": 42
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": "Total",
+        "outcome": "O2.5",
+        "odd": 1.64
+      }
+    }
+  ]
+}
