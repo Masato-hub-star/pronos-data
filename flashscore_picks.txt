@@ -1,9 +1,3 @@
-21:00 | FOOTBALL | Aston Villa - PSG
-Flashscore conclusion:
-Le PSG est invaincu toutes compétitions confondues depuis le début du mois de septembre, tandis que Villa reste une menace à domicile. On pense à une [a href="/match/football/aston-villa-W00wmLO0/psg-CjhkPw0k/cotes/?mid=QsgOBBUG" variant="link"]victoire du PSG avec les deux équipes qui marquent ici.Auteur : John PenningtonTraduit à l'aide de l'IA
-URL: https://www.flashscore.fr/match/football/aston-villa-W00wmLO0/psg-CjhkPw0k/
----
-
 21:00 | FOOTBALL | RC Lens - Bodo/Glimt
 Flashscore conclusion:
 Lens traverse peut-être une série de défaites catastrophique en LDC, mais les difficultés persistantes de Bodø/Glimt à l’extérieur dans cette compétition laissent penser qu'[a href="/match/football/bodo-glimt-S0WZMUNG/lens-IBmris38/cotes/?mid=hrpdDht2" variant="link"]une victoire à domicile est envisageable. Auteur : Chris WilsonTraduit à l'aide de l'IA
@@ -48,16 +42,8 @@ URL: https://www.flashscore.fr/match/football/lyon-2akflumR/marseille-SblU3Hee/
 URL: https://www.flashscore.fr/match/football/esperance-tunis-bVINpDMl/hamam-sousse-j1Jcpg7r/
 ---
 
-21:00 | FOOTBALL | Barcelone - Manchester City
-Flashscore conclusion:
-City est en difficulté ces derniers temps et affiche également un bilan peu reluisant sur ce terrain. [a href="/match/football/barcelone-SKbpVP5K/manchester-city-Wtn9Stg0/cotes/?mid=Qmhi7GKs" variant="link"]Une victoire de Barcelone nous semble envisageable. Auteur : Chris WilsonTraduit à l'aide de l'IA
-URL: https://www.flashscore.fr/match/football/barcelone-SKbpVP5K/manchester-city-Wtn9Stg0/
----
-
-21:00 | FOOTBALL | Manchester Utd - RB Leipzig
-Flashscore conclusion:
-La mentalité de siège à Old Trafford pourrait être déterminante pour United. Voici notre pronostic : [a href="/match/football/manchester-utd-ppjDR086/rb-leipzig-KbS1suSm/cotes/?mid=tQRcsIxh" variant="link"]victoire à domicile, les deux équipes marquent et plus de 2,5 buts.Auteur : Ryan FisherTraduit à l'aide de l'IA
-URL: https://www.flashscore.fr/match/football/manchester-utd-ppjDR086/rb-leipzig-KbS1suSm/
+14:00 | FOOTBALL | Etoile Sahel - Club Africain
+URL: https://www.flashscore.fr/match/football/club-africain-C2lt6Igm/etoile-du-sahel-QyX50QIH/
 ---
 
 21:00 | FOOTBALL | Arsenal - Real Madrid
@@ -96,8 +82,20 @@ URL: https://www.flashscore.fr/match/football/osasuna-ETdxjU8a/real-madrid-W8mj7
 URL: https://www.flashscore.fr/match/football/juventus-C06aJvIB/monza-4YSMlwj7/
 ---
 
+21:00 | FOOTBALL | Manchester City - Bradford City
+URL: https://www.flashscore.fr/match/football/bradford-bsc3EJ27/manchester-city-Wtn9Stg0/
+---
+
+21:00 | FOOTBALL | Saragosse - Barcelone
+URL: https://www.flashscore.fr/match/football/barcelone-SKbpVP5K/zaragosse-za7D2lO5/
+---
+
 20:30 | HANDBALL | Ukraine F - France F
 URL: https://www.flashscore.fr/match/handball/france-O4dLT2gI/ukraine-zmMDxxL2/
+---
+
+17:00 | HANDBALL | Pays-Bas F - France F
+URL: https://www.flashscore.fr/match/handball/france-O4dLT2gI/pays-bas-fim0ZOqb/
 ---
 
 19:00 | HOCKEY | Hongrie - France
@@ -112,28 +110,24 @@ URL: https://www.flashscore.fr/match/hockey/france-dUzRZitn/pologne-0GWWu5Hj/
 URL: https://www.flashscore.fr/match/hockey/france-dUzRZitn/ukraine-IyqN4lfi/
 ---
 
+17:00 | HANDBALL | Allemagne F - France F
+URL: https://www.flashscore.fr/match/handball/allemagne-2eePSM8O/france-O4dLT2gI/
+---
+
+17:00 | HANDBALL | France F - Suède F
+URL: https://www.flashscore.fr/match/handball/france-O4dLT2gI/suede-4CsGoOwa/
+---
+
+17:00 | HANDBALL | Croatie F - France F
+URL: https://www.flashscore.fr/match/handball/croatie-QZiFKRpn/france-O4dLT2gI/
+---
+
 00:00 | FOOTBALL | Pérou - Panama
 URL: https://www.flashscore.fr/match/football/panama-OWKqbCfi/perou-Uend67D3/
 ---
 
 20:00 | FOOTBALL | AS Nancy - Clermont Foot
 URL: https://www.flashscore.fr/match/football/clermont-IRuMRua1/nancy-dnIrsS0A/
----
-
-11:30 | TENNIS | Buvaysar Gadamauri - Geoffrey Blancaneaux
-URL: https://www.flashscore.fr/match/tennis/blancaneaux-geoffrey-EFwAtztn/gadamauri-buvaysar-QX3MNSXf/
----
-
-13:15 | TENNIS | Giorgio Tabacco - Robin Bertrand
-URL: https://www.flashscore.fr/match/tennis/bertrand-robin-2mcblDiJ/tabacco-giorgio-OvVukjgr/
----
-
-05:50 | BADMINTON | Christo Popov - Tien Chen Chou
-URL: https://www.flashscore.fr/match/badminton/chou-tien-chen-C0M90JJT/popov-christo-6s0IBZwf/
----
-
-11:00 | TENNIS | Nikolai Barsukov - Calvin Hemery
-URL: https://www.flashscore.fr/match/tennis/barsukov-nikolai-0nmHAnmT/hemery-calvin-fse58iGB/
 ---
 
 20:45 | FOOTBALL | AJ Auxerre - Toulouse
@@ -212,7 +206,7 @@ URL: https://www.flashscore.fr/match/hockey/briancon-p4oJOtWk/nice-AkAAP4QB/
 URL: https://www.flashscore.fr/match/hockey/bordeaux-n9V6xiyI/rouen-xYpMeMxS/
 ---
 
-23:09 | HOCKEY | Angers - Amiens
+20:15 | HOCKEY | Amiens - Angers
 URL: https://www.flashscore.fr/match/hockey/amiens-QJ4nU28S/angers-2udEPMGq/
 ---
 
@@ -220,35 +214,11 @@ URL: https://www.flashscore.fr/match/hockey/amiens-QJ4nU28S/angers-2udEPMGq/
 URL: https://www.flashscore.fr/match/hockey/grenoble-fas8xYmC/marseille-nkohUngl/
 ---
 
-22:07 | HOCKEY | Chamonix Mont-Blanc - Anglet
+20:30 | HOCKEY | Anglet - Chamonix Mont-Blanc
 URL: https://www.flashscore.fr/match/hockey/anglet-t4PXVott/chamonix-mont-blanc-byLLnpOd/
 ---
 
 20:30 | HOCKEY | Cergy-Pontoise - Gap
 URL: https://www.flashscore.fr/match/hockey/cergy-pontoise-CK87QfVF/gap-2TtYxh3I/
----
-
-17:00 | HANDBALL | Allemagne F - France F
-URL: https://www.flashscore.fr/match/handball/allemagne-2eePSM8O/france-O4dLT2gI/
----
-
-11:00 | TENNIS | Robin Bertrand - Tiago Pereira
-URL: https://www.flashscore.fr/match/tennis/bertrand-robin-2mcblDiJ/tiago-pereira-U1XJJHtq/
----
-
-14:00 | FOOTBALL | Etoile Sahel - Club Africain
-URL: https://www.flashscore.fr/match/football/club-africain-C2lt6Igm/etoile-du-sahel-QyX50QIH/
----
-
-21:00 | FOOTBALL | Manchester City - Bradford City
-URL: https://www.flashscore.fr/match/football/bradford-bsc3EJ27/manchester-city-Wtn9Stg0/
----
-
-21:00 | FOOTBALL | Saragosse - Barcelone
-URL: https://www.flashscore.fr/match/football/barcelone-SKbpVP5K/zaragosse-za7D2lO5/
----
-
-20:45 | FOOTBALL | Clermont Foot - Red Star
-URL: https://www.flashscore.fr/match/football/clermont-IRuMRua1/red-star-2kM6ufaS/
 ---
 
