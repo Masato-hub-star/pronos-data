@@ -318,7 +318,7 @@ URL: https://www.flashscore.fr/match/hockey/carolina-hurricanes-Sx0gl0tm/columbu
 URL: https://www.flashscore.fr/match/hockey/boston-bruins-jeans23J/florida-panthers-fc1eq8Pp/
 ---
 
-00:19 | HOCKEY | Tampa Bay Lightning - Pittsburgh Penguins
+00:23 | HOCKEY | Tampa Bay Lightning - Pittsburgh Penguins
 URL: https://www.flashscore.fr/match/hockey/pittsburgh-penguins-AkN0nWU6/tampa-bay-lightning-YVE3zk1c/
 ---
 
@@ -330,7 +330,7 @@ URL: https://www.flashscore.fr/match/hockey/edmonton-oilers-Mg0qoxeI/montreal-ca
 URL: https://www.flashscore.fr/match/hockey/columbus-blue-jackets-0vCzmbQ5/new-york-rangers-O4zxeyWN/
 ---
 
-01:00 | HOCKEY | Detroit Red Wings - Florida Panthers
+02:58 | HOCKEY | Detroit Red Wings - Florida Panthers
 URL: https://www.flashscore.fr/match/hockey/detroit-red-wings-dnJdmCF0/florida-panthers-fc1eq8Pp/
 ---
 
@@ -354,7 +354,7 @@ URL: https://www.flashscore.fr/match/hockey/boston-bruins-jeans23J/new-jersey-de
 URL: https://www.flashscore.fr/match/hockey/new-york-rangers-O4zxeyWN/philadelphia-flyers-QySGG7oT/
 ---
 
-03:00 | HOCKEY | Colorado Avalanche - Washington Capitals
+03:09 | HOCKEY | Colorado Avalanche - Washington Capitals
 URL: https://www.flashscore.fr/match/hockey/colorado-avalanche-hACAnvBa/washington-capitals-UND9nmoG/
 ---
 
@@ -374,7 +374,7 @@ URL: https://www.flashscore.fr/match/hockey/detroit-red-wings-dnJdmCF0/washingto
 URL: https://www.flashscore.fr/match/hockey/dallas-stars-vVAvnIuC/washington-capitals-UND9nmoG/
 ---
 
-01:00 | HOCKEY | Buffalo Sabres - Anaheim Ducks
+02:55 | HOCKEY | Buffalo Sabres - Anaheim Ducks
 URL: https://www.flashscore.fr/match/hockey/anaheim-ducks-4CM4ojpD/buffalo-sabres-UobjtMIP/
 ---
 
