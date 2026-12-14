@@ -50,7 +50,7 @@ URL: https://www.flashscore.fr/match/tennis/bobichon-matisse-AkEPGG1p/hurrion-mi
 URL: https://www.flashscore.fr/match/tennis/bouquier-arthur-CUPnYxhl/papamalamis-theo-tUGhqDwC/
 ---
 
-07:00 | TENNIS | Florent Bax - Thijs Boogaard
+07:20 | TENNIS | Florent Bax - Thijs Boogaard
 URL: https://www.flashscore.fr/match/tennis/bax-florent-bLE16tQq/boogaard-thijs-O02GvXKb/
 ---
 
@@ -350,7 +350,7 @@ URL: https://www.flashscore.fr/match/hockey/minnesota-wild-j9Ck7BHi/toronto-mapl
 URL: https://www.flashscore.fr/match/hockey/detroit-red-wings-dnJdmCF0/philadelphia-flyers-QySGG7oT/
 ---
 
-03:07 | HOCKEY | St. Louis Blues - Tampa Bay Lightning
+04:50 | HOCKEY | St. Louis Blues - Tampa Bay Lightning
 URL: https://www.flashscore.fr/match/hockey/st-louis-blues-KSAayVoi/tampa-bay-lightning-YVE3zk1c/
 ---
 
