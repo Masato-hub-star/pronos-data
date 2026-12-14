@@ -302,7 +302,7 @@ URL: https://www.flashscore.fr/match/hockey/carolina-hurricanes-Sx0gl0tm/colorad
 URL: https://www.flashscore.fr/match/hockey/edmonton-oilers-Mg0qoxeI/montreal-canadiens-nu2G7VWc/
 ---
 
-00:00 | HOCKEY | New York Rangers - Columbus Blue Jackets
+02:48 | HOCKEY | New York Rangers - Columbus Blue Jackets
 URL: https://www.flashscore.fr/match/hockey/columbus-blue-jackets-0vCzmbQ5/new-york-rangers-O4zxeyWN/
 ---
 
@@ -350,7 +350,7 @@ URL: https://www.flashscore.fr/match/hockey/minnesota-wild-j9Ck7BHi/toronto-mapl
 URL: https://www.flashscore.fr/match/hockey/detroit-red-wings-dnJdmCF0/philadelphia-flyers-QySGG7oT/
 ---
 
-02:00 | HOCKEY | St. Louis Blues - Tampa Bay Lightning
+03:07 | HOCKEY | St. Louis Blues - Tampa Bay Lightning
 URL: https://www.flashscore.fr/match/hockey/st-louis-blues-KSAayVoi/tampa-bay-lightning-YVE3zk1c/
 ---
 
