@@ -1,27 +1,8 @@
 [
   {
     "sport": "tennis",
-    "competition": "ATP - SIMPLES - Next Gen Finals - Reggio Calabria - Play Offs, dur - Finale",
-    "date": "2026-12-13",
-    "time_paris": "18:39",
-    "participants": [
-      "Martin Landaluce",
-      "Darwin Blanch"
-    ],
-    "mid": "EeTjaloB",
-    "url": "https://www.flashscore.fr/match/tennis/blanch-darwin-67fP0sJ3/landaluce-martin-AoOnGZEp/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T05:31:00.160251+01:00",
-    "player_1": "Martin Landaluce",
-    "player_2": "Darwin Blanch"
-  },
-  {
-    "sport": "tennis",
     "competition": "CHALLENGER FÉMININ - SIMPLES - Limoges, dur - 1/16 de finale",
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "time_paris": "10:00",
     "participants": [
       "Sara Sorribes Tormo",
@@ -33,7 +14,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-14T07:38:23.860574+01:00",
+    "retrieved_at": "2026-12-15T04:55:31.414226+01:00",
     "player_1": "Sara Sorribes Tormo",
     "player_2": "Elsa Jacquemot"
   },
@@ -41,7 +22,7 @@
     "sport": "tennis",
     "competition": "CHALLENGER FÉMININ - SIMPLES - Limoges, dur - 1/16 de finale",
     "date": "2026-12-15",
-    "time_paris": "10:00",
+    "time_paris": "17:30",
     "participants": [
       "Anna-Lena Friedsam",
       "Tamara Korpatsch"
@@ -52,7 +33,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-14T07:38:27.526320+01:00",
+    "retrieved_at": "2026-12-15T04:55:35.711598+01:00",
     "player_1": "Anna-Lena Friedsam",
     "player_2": "Tamara Korpatsch"
   },
@@ -71,89 +52,13 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-14T07:38:30.433123+01:00",
+    "retrieved_at": "2026-12-15T04:55:39.236112+01:00",
     "player_1": "Frances Tiafoe",
     "player_2": "Tommy Paul"
   },
   {
     "sport": "tennis",
-    "competition": "EXHIBITION - MASCULIN - UTS Championship, terre battue",
-    "date": "2026-12-13",
-    "time_paris": "17:49",
-    "participants": [
-      "Felix Auger-Aliassime",
-      "Ugo Humbert"
-    ],
-    "mid": "Icgnlf2T",
-    "url": "https://www.flashscore.fr/match/tennis/auger-aliassime-felix-CzXh4LAb/humbert-ugo-O4ywE5Ah/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T05:31:13.176065+01:00",
-    "player_1": "Felix Auger-Aliassime",
-    "player_2": "Ugo Humbert"
-  },
-  {
-    "sport": "tennis",
-    "competition": "CHALLENGER MASCULIN - SIMPLES - Copenhagen, dur - Finale",
-    "date": "2026-12-13",
-    "time_paris": "17:44",
-    "participants": [
-      "Arthur Cazaux",
-      "Johannus Monday"
-    ],
-    "mid": "Yytfdxx0",
-    "url": "https://www.flashscore.fr/match/tennis/cazaux-arthur-bJR9AFq5/monday-johannus-AZ8DoX8b/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T05:31:16.068763+01:00",
-    "player_1": "Arthur Cazaux",
-    "player_2": "Johannus Monday"
-  },
-  {
-    "sport": "tennis",
-    "competition": "CHALLENGER MASCULIN - SIMPLES - Monastir 3, dur - Finale",
-    "date": "2026-12-13",
-    "time_paris": "14:02",
-    "participants": [
-      "Felix Balshaw",
-      "Roberto Carballes Baena"
-    ],
-    "mid": "0UxxcFRH",
-    "url": "https://www.flashscore.fr/match/tennis/balshaw-felix-OUFziENR/carballes-baena-roberto-hj8fIZPg/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T05:31:18.908694+01:00",
-    "player_1": "Felix Balshaw",
-    "player_2": "Roberto Carballes Baena"
-  },
-  {
-    "sport": "tennis",
-    "competition": "CHALLENGER MASCULIN - SIMPLES - Guanzate, dur - 1/16 de finale",
-    "date": "2026-12-15",
-    "time_paris": "10:00",
-    "participants": [
-      "Francesco Forti",
-      "Gabriel Debru"
-    ],
-    "mid": "nFrJ2gHM",
-    "url": "https://www.flashscore.fr/match/tennis/debru-gabriel-OQ5qBfOB/forti-francesco-MF7nWtCA/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:38:35.662631+01:00",
-    "player_1": "Francesco Forti",
-    "player_2": "Gabriel Debru"
-  },
-  {
-    "sport": "tennis",
-    "competition": "CHALLENGER MASCULIN - SIMPLES - Guanzate, dur - 1/16 de finale",
+    "competition": "CHALLENGER MASCULIN - SIMPLES - Guanzate, dur",
     "date": "2026-12-15",
     "time_paris": "10:00",
     "participants": [
@@ -166,15 +71,53 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-14T07:38:32.975932+01:00",
+    "retrieved_at": "2026-12-15T04:55:42.896665+01:00",
     "player_1": "Juan Cruz Martin Manzano",
     "player_2": "Arthur Cazaux"
   },
   {
     "sport": "tennis",
+    "competition": "CHALLENGER MASCULIN - SIMPLES - Guanzate, dur",
+    "date": "2026-12-15",
+    "time_paris": "10:00",
+    "participants": [
+      "Francesco Forti",
+      "Gabriel Debru"
+    ],
+    "mid": "nFrJ2gHM",
+    "url": "https://www.flashscore.fr/match/tennis/debru-gabriel-OQ5qBfOB/forti-francesco-MF7nWtCA/",
+    "preview_available": false,
+    "preview_full_text": "",
+    "betting_analysis": "",
+    "odds": [],
+    "retrieved_at": "2026-12-15T04:55:46.493167+01:00",
+    "player_1": "Francesco Forti",
+    "player_2": "Gabriel Debru"
+  },
+  {
+    "sport": "tennis",
     "competition": "CHALLENGER FÉMININ - SIMPLES - Limoges, dur - 1/16 de finale",
     "date": "2026-12-14",
-    "time_paris": "13:00",
+    "time_paris": "16:46",
+    "participants": [
+      "Mariam Bolkvadze",
+      "Liv Boulard"
+    ],
+    "mid": "Cvyz93zJ",
+    "url": "https://www.flashscore.fr/match/tennis/bolkvadze-mariam-vySLbjQG/boulard-liv-bs7eRItT/",
+    "preview_available": false,
+    "preview_full_text": "",
+    "betting_analysis": "",
+    "odds": [],
+    "retrieved_at": "2026-12-15T04:55:50.442353+01:00",
+    "player_1": "Mariam Bolkvadze",
+    "player_2": "Liv Boulard"
+  },
+  {
+    "sport": "tennis",
+    "competition": "CHALLENGER FÉMININ - SIMPLES - Limoges, dur - 1/16 de finale",
+    "date": "2026-12-14",
+    "time_paris": "14:46",
     "participants": [
       "Jenny Lim",
       "Lucrezia Stefanini"
@@ -185,14 +128,14 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-14T07:38:40.257476+01:00",
+    "retrieved_at": "2026-12-15T04:55:53.591890+01:00",
     "player_1": "Jenny Lim",
     "player_2": "Lucrezia Stefanini"
   },
   {
     "sport": "tennis",
     "competition": "CHALLENGER FÉMININ - SIMPLES - Limoges, dur - 1/16 de finale",
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "time_paris": "10:00",
     "participants": [
       "Amandine Monnot",
@@ -204,7 +147,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-14T07:38:43.145608+01:00",
+    "retrieved_at": "2026-12-15T04:55:56.651492+01:00",
     "player_1": "Amandine Monnot",
     "player_2": "Jessika Ponchet"
   },
@@ -212,7 +155,7 @@
     "sport": "tennis",
     "competition": "CHALLENGER MASCULIN - SIMPLES - Guanzate, dur - 1/16 de finale",
     "date": "2026-12-14",
-    "time_paris": "14:30",
+    "time_paris": "17:45",
     "participants": [
       "Matisse Bobichon",
       "Millen Hurrion"
@@ -223,34 +166,15 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-14T07:38:45.558181+01:00",
+    "retrieved_at": "2026-12-15T04:56:00.510900+01:00",
     "player_1": "Matisse Bobichon",
     "player_2": "Millen Hurrion"
   },
   {
     "sport": "tennis",
-    "competition": "CHALLENGER MASCULIN - SIMPLES - Guanzate - Qualifications, dur - Demi-finales",
-    "date": "2026-12-13",
-    "time_paris": "14:58",
-    "participants": [
-      "Théo Papamalamis",
-      "Arthur Bouquier"
-    ],
-    "mid": "27nWix34",
-    "url": "https://www.flashscore.fr/match/tennis/bouquier-arthur-CUPnYxhl/papamalamis-theo-tUGhqDwC/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T05:31:37.017336+01:00",
-    "player_1": "Théo Papamalamis",
-    "player_2": "Arthur Bouquier"
-  },
-  {
-    "sport": "tennis",
     "competition": "CHALLENGER MASCULIN - SIMPLES - Nonthaburi 4, dur - 1/16 de finale",
     "date": "2026-12-14",
-    "time_paris": "08:45",
+    "time_paris": "10:58",
     "participants": [
       "Florent Bax",
       "Thijs Boogaard"
@@ -261,14 +185,14 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-14T07:38:48.432659+01:00",
+    "retrieved_at": "2026-12-15T04:56:04.370052+01:00",
     "player_1": "Florent Bax",
     "player_2": "Thijs Boogaard"
   },
   {
     "sport": "tennis",
     "competition": "CHALLENGER FÉMININ - SIMPLES - Limoges, dur - 1/16 de finale",
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "time_paris": "10:00",
     "participants": [
       "Shuai Zhang",
@@ -280,34 +204,15 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-14T07:38:51.680683+01:00",
+    "retrieved_at": "2026-12-15T04:56:07.996448+01:00",
     "player_1": "Shuai Zhang",
     "player_2": "Julia Avdeeva"
   },
   {
     "sport": "tennis",
-    "competition": "EXHIBITION - MASCULIN - UTS Championship, terre battue",
-    "date": "2026-12-13",
-    "time_paris": "17:54",
-    "participants": [
-      "Andrey Rublev",
-      "Leo Borg"
-    ],
-    "mid": "6ys36yIc",
-    "url": "https://www.flashscore.fr/match/tennis/borg-leo-CrZJzDe5/rublev-andrey-AeAn4gP0/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T05:31:45.254631+01:00",
-    "player_1": "Andrey Rublev",
-    "player_2": "Leo Borg"
-  },
-  {
-    "sport": "tennis",
     "competition": "CHALLENGER FÉMININ - SIMPLES - Limoges, dur - 1/16 de finale",
     "date": "2026-12-15",
-    "time_paris": "10:00",
+    "time_paris": "13:00",
     "participants": [
       "Alice Tubello",
       "Jil Teichmann"
@@ -318,7 +223,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-14T07:38:54.554020+01:00",
+    "retrieved_at": "2026-12-15T04:56:10.949417+01:00",
     "player_1": "Alice Tubello",
     "player_2": "Jil Teichmann"
   },
@@ -326,7 +231,7 @@
     "sport": "tennis",
     "competition": "CHALLENGER FÉMININ - SIMPLES - Limoges, dur - 1/16 de finale",
     "date": "2026-12-15",
-    "time_paris": "10:00",
+    "time_paris": "16:00",
     "participants": [
       "Ekaterina Alexandrova",
       "Weronika Falkowska"
@@ -337,34 +242,15 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-14T07:38:57.381986+01:00",
+    "retrieved_at": "2026-12-15T04:56:14.446323+01:00",
     "player_1": "Ekaterina Alexandrova",
     "player_2": "Weronika Falkowska"
   },
   {
     "sport": "tennis",
-    "competition": "CHALLENGER FÉMININ - SIMPLES - Limoges - Qualifications, dur - Finale",
-    "date": "2026-12-13",
-    "time_paris": "13:39",
-    "participants": [
-      "Mina Hodzic",
-      "Liv Boulard"
-    ],
-    "mid": "r52Eqahf",
-    "url": "https://www.flashscore.fr/match/tennis/boulard-liv-bs7eRItT/hodzic-mina-Wb4Syjg1/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T05:31:53.780315+01:00",
-    "player_1": "Mina Hodzic",
-    "player_2": "Liv Boulard"
-  },
-  {
-    "sport": "tennis",
     "competition": "CHALLENGER MASCULIN - SIMPLES - Guanzate, dur - 1/16 de finale",
     "date": "2026-12-14",
-    "time_paris": "16:00",
+    "time_paris": "21:07",
     "participants": [
       "Leonid Sheyngezikht",
       "Giorgio Tabacco"
@@ -375,1327 +261,14 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-14T07:39:00.409658+01:00",
+    "retrieved_at": "2026-12-15T04:56:17.788076+01:00",
     "player_1": "Leonid Sheyngezikht",
     "player_2": "Giorgio Tabacco"
   },
   {
-    "sport": "football",
-    "competition": "LaLiga - Journée 17",
-    "date": "2026-12-19",
-    "time_paris": "21:00",
-    "participants": [
-      "Barcelone",
-      "Real Sociedad"
-    ],
-    "mid": "lh8eYsSh",
-    "url": "https://www.flashscore.fr/match/football/barcelone-SKbpVP5K/real-sociedad-jNvak2f3/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:43:16.940722+01:00",
-    "home_team": "Barcelone",
-    "away_team": "Real Sociedad"
-  },
-  {
-    "sport": "football",
-    "competition": "FIFA Intercontinental Cup - Finale",
-    "date": "2026-12-16",
-    "time_paris": "17:00",
-    "participants": [
-      "PSG",
-      "Mamelodi"
-    ],
-    "mid": "ryJ8UHOM",
-    "url": "https://www.flashscore.fr/match/football/mamelodi-lxZ6Bzh6/psg-CjhkPw0k/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:43:19.315589+01:00",
-    "home_team": "PSG",
-    "away_team": "Mamelodi"
-  },
-  {
-    "sport": "football",
-    "competition": "LaLiga - Journée 16",
-    "date": "2026-12-13",
-    "time_paris": "22:53",
-    "participants": [
-      "Real Madrid",
-      "Osasuna"
-    ],
-    "mid": "fydcG967",
-    "url": "https://www.flashscore.fr/match/football/osasuna-ETdxjU8a/real-madrid-W8mj7MDD/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T05:35:58.770590+01:00",
-    "home_team": "Real Madrid",
-    "away_team": "Osasuna"
-  },
-  {
-    "sport": "football",
-    "competition": "Coupe du Roi - 1/16 de finale",
-    "date": "2026-12-17",
-    "time_paris": "21:00",
-    "participants": [
-      "Real Avila",
-      "Real Madrid"
-    ],
-    "mid": "xU20ETSP",
-    "url": "https://www.flashscore.fr/match/football/real-avila-Q3CdYV39/real-madrid-W8mj7MDD/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:43:21.683323+01:00",
-    "home_team": "Real Avila",
-    "away_team": "Real Madrid"
-  },
-  {
-    "sport": "football",
-    "competition": "Coupe du Roi - 1/16 de finale",
-    "date": "2026-12-15",
-    "time_paris": "21:00",
-    "participants": [
-      "Saragosse",
-      "Barcelone"
-    ],
-    "mid": "CpKK1jqK",
-    "url": "https://www.flashscore.fr/match/football/barcelone-SKbpVP5K/zaragosse-za7D2lO5/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:43:24.041171+01:00",
-    "home_team": "Saragosse",
-    "away_team": "Barcelone"
-  },
-  {
-    "sport": "football",
-    "competition": "Ligue 1 - Journée 14",
-    "date": "2026-12-13",
-    "time_paris": "22:38",
-    "participants": [
-      "Olympique Lyonnais",
-      "Olympique de Marseille"
-    ],
-    "mid": "n9ab8Syo",
-    "url": "https://www.flashscore.fr/match/football/lyon-2akflumR/marseille-SblU3Hee/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T05:36:05.639083+01:00",
-    "home_team": "Olympique Lyonnais",
-    "away_team": "Olympique de Marseille"
-  },
-  {
-    "sport": "football",
-    "competition": "Premier League - Journée 16",
-    "date": "2026-12-19",
-    "time_paris": "16:00",
-    "participants": [
-      "Manchester City",
-      "Hull City"
-    ],
-    "mid": "dY1e9H04",
-    "url": "https://www.flashscore.fr/match/football/hull-city-S66R0t75/manchester-city-Wtn9Stg0/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:43:28.953441+01:00",
-    "home_team": "Manchester City",
-    "away_team": "Hull City"
-  },
-  {
-    "sport": "football",
-    "competition": "Premier League - Journée 16",
-    "date": "2026-12-19",
-    "time_paris": "18:30",
-    "participants": [
-      "Liverpool",
-      "Tottenham"
-    ],
-    "mid": "OK3mBwWi",
-    "url": "https://www.flashscore.fr/match/football/liverpool-lId4TMwf/tottenham-UDg08Ohm/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:43:31.703668+01:00",
-    "home_team": "Liverpool",
-    "away_team": "Tottenham"
-  },
-  {
-    "sport": "football",
-    "competition": "Coupe de France - 1/32 de finale",
-    "date": "2026-12-19",
-    "time_paris": "21:00",
-    "participants": [
-      "Milizac",
-      "PSG"
-    ],
-    "mid": "rZ1Kxnas",
-    "url": "https://www.flashscore.fr/match/football/psg-CjhkPw0k/saint-pierre-milizac-WzMgGG5L/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:43:34.080124+01:00",
-    "home_team": "Milizac",
-    "away_team": "PSG"
-  },
-  {
-    "sport": "football",
-    "competition": "Premier League - Journée 15",
-    "date": "2026-12-13",
-    "time_paris": "21:53",
-    "participants": [
-      "Crystal Palace",
-      "Manchester Utd"
-    ],
-    "mid": "hKo3V1Ia",
-    "url": "https://www.flashscore.fr/match/football/crystal-palace-AovF1Mia/manchester-utd-ppjDR086/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T05:36:15.904144+01:00",
-    "home_team": "Crystal Palace",
-    "away_team": "Manchester Utd"
-  },
-  {
-    "sport": "football",
-    "competition": "Premier League - Journée 15",
-    "date": "2026-12-13",
-    "time_paris": "16:53",
-    "participants": [
-      "Arsenal",
-      "Bournemouth"
-    ],
-    "mid": "Op5wFtYI",
-    "url": "https://www.flashscore.fr/match/football/arsenal-hA1Zm19f/bournemouth-OtpNdwrc/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T05:33:32.019952+01:00",
-    "home_team": "Arsenal",
-    "away_team": "Bournemouth"
-  },
-  {
-    "sport": "football",
-    "competition": "EFL Cup - Quarts de finale",
-    "date": "2026-12-16",
-    "time_paris": "21:00",
-    "participants": [
-      "Liverpool",
-      "Bournemouth"
-    ],
-    "mid": "zymaUkKc",
-    "url": "https://www.flashscore.fr/match/football/bournemouth-OtpNdwrc/liverpool-lId4TMwf/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:43:36.442391+01:00",
-    "home_team": "Liverpool",
-    "away_team": "Bournemouth"
-  },
-  {
-    "sport": "football",
-    "competition": "Bundesliga - Journée 13",
-    "date": "2026-12-13",
-    "time_paris": "19:22",
-    "participants": [
-      "Hoffenheim",
-      "Bayern Munich"
-    ],
-    "mid": "Es0CAeCG",
-    "url": "https://www.flashscore.fr/match/football/bayern-nVp0wiqd/hoffenheim-hQAtP9Sl/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T05:33:37.118458+01:00",
-    "home_team": "Hoffenheim",
-    "away_team": "Bayern Munich"
-  },
-  {
-    "sport": "football",
-    "competition": "Bundesliga - Journée 14",
-    "date": "2026-12-18",
-    "time_paris": "20:30",
-    "participants": [
-      "Bayern Munich",
-      "Werder Brême"
-    ],
-    "mid": "S4nVFjld",
-    "url": "https://www.flashscore.fr/match/football/bayern-nVp0wiqd/bremen-Ig1f1fy3/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:40:47.829662+01:00",
-    "home_team": "Bayern Munich",
-    "away_team": "Werder Brême"
-  },
-  {
-    "sport": "football",
-    "competition": "EFL Cup - Quarts de finale",
-    "date": "2026-12-15",
-    "time_paris": "21:00",
-    "participants": [
-      "Manchester City",
-      "Bradford City"
-    ],
-    "mid": "Cb9sC84T",
-    "url": "https://www.flashscore.fr/match/football/bradford-bsc3EJ27/manchester-city-Wtn9Stg0/",
-    "preview_available": true,
-    "preview_full_text": "La Carabao Cup a offert une véritable affiche entre David et Goliath en quarts de finale, puisque l’équipe de League One en pleine forme [a href=\"/equipe/bradford/bsc3EJ27/\" variant=\"link\"]Bradford City s’apprête à disputer une affiche de prestige en se déplaçant à [a href=\"/equipe/manchester-city/Wtn9Stg0/\" variant=\"link\"]Manchester City.Actus sur le match et forme actuelleManchester City devrait être ravi de pouvoir se changer les idées après avoir encore perdu du terrain dans la course au titre de Premier League samedi, avec un match nul 3-3 contre Chelsea. L’équipe d’Enzo Maresca n’a remporté qu’un seul de ses huit derniers matchs officiels (5n, 2d). Elle n’a pas non plus convaincu lors du tour précédent de cette compétition, puisqu’elle a dû recourir aux tirs au but pour éliminer Brighton. Le tenant du titre de la Carabao Cup s’en sort toutefois toujours du bon côté dans les matchs serrés de cette compétition. Il n’a perdu qu’un seul match à domicile en EFL Cup depuis octobre 2014 et reste sur neuf victoires consécutives.Les cotes sont largement défavorables à Bradford dans sa quête pour mettre fin à cette série. Mais le club reste difficile à écarter après une série de neuf matchs sans défaite, conclue par une victoire 2-1 contre Wimbledon le week-end dernier (6v, 3n). Bradford a éliminé Rochdale, Burnley, Leyton Orient et Peterborough pour atteindre ce stade, le meilleur parcours du club depuis sa finale de 2012/13. Cette saison-là, il avait éliminé Arsenal, l’un des six grands clubs anglais, dès ce même tour. Quatorze ans plus tard, l’équipe actuelle de Michael Duff cherche à égaler ce parcours. Elle peut aussi s’appuyer sur le fait qu’elle n’a plus perdu à l’extérieur depuis la fin du mois d’août (5v, 4n).Historique des confrontationsCes équipes ne se sont plus affrontées depuis mars 2002. Il faut remonter à 1912, soit plus de 110 ans, pour trouver la dernière victoire de Bradford à l’extérieur contre Manchester City (11v, 1n depuis) !Hot Stats et Séries en coursCity n’a gardé qu’un seul clean sheet lors de ses dix derniers matchs à domicile.Les deux équipes ont marqué lors de sept des huit derniers matchs officiels de City.Plus de 2,5 buts ont été inscrits lors de huit des dix derniers matchs de Bradford.Cinq des six derniers matchs de Bradford en EFL Cup se sont décidés avec un écart d’au moins deux buts.Joueurs clés et joueurs absents[a href=\"/joueur/foden-phil/E7XjDJns/\" variant=\"link\"]Phil Foden pourrait retrouver l’équipe de City dans le cadre de la rotation attendue. Il devra toutefois peut-être patienter avant de se mettre en évidence, puisque sept de ses neuf derniers buts en club ont été inscrits après la 40e minute. [a href=\"/joueur/phillips-adam/dvc1HaeA/\" variant=\"link\"]Adam Phillips, de Bradford, a inscrit son quatrième but de la saison le week-end dernier. Tous ses buts ont été marqués à domicile. Il avait toutefois marqué à l’extérieur contre Liverpool, l’un des six grands clubs anglais, en FA Cup la saison dernière alors qu’il jouait pour Barnsley.City ne compte aucun nouveau souci d’effectif. Bradford devra en revanche composer sans les blessés [a href=\"/joueur/pointon-bobby/KQKQzd8t/\" variant=\"link\"]Bobby Pointon et [a href=\"/joueur/sarcevic-antoni/MiDtiEIr/\" variant=\"link\"]Antoni Sarcevic, ce dernier étant un supporter de City depuis son enfance. Il a été expulsé samedi.Consultez la fiche du match sur Flashscore pour les toutes dernières informations sur les équipes.Analyse des paris sportifsCe match représente un immense saut de niveau pour Bradford. Toutefois, les fragilités affichées récemment par l’équipe hôte rendent le pari [a href=\"/match/football/bradford-city-bsc3EJ27/manchester-city-Wtn9Stg0/cotes/?mid=Cb9sC84T\" variant=\"link\"]victoire de City avec les deux équipes qui marquent intéressant.Auteur : Chris WilsonTraduit à l'aide de l'IA",
-    "betting_analysis": "Ce match représente un immense saut de niveau pour Bradford. Toutefois, les fragilités affichées récemment par l’équipe hôte rendent le pari [a href=\"/match/football/bradford-city-bsc3EJ27/manchester-city-Wtn9Stg0/cotes/?mid=Cb9sC84T\" variant=\"link\"]victoire de City avec les deux équipes qui marquent intéressant.Auteur : Chris WilsonTraduit à l'aide de l'IA",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:40:50.783383+01:00",
-    "home_team": "Manchester City",
-    "away_team": "Bradford City",
-    "preview_first_seen_at": "2026-12-14T00:04:33.662661+01:00"
-  },
-  {
-    "sport": "football",
-    "competition": "Ligue 1 - Journée 14",
-    "date": "2026-12-13",
-    "time_paris": "19:13",
-    "participants": [
-      "Stade Rennais",
-      "AS Monaco"
-    ],
-    "mid": "fgg0SmTG",
-    "url": "https://www.flashscore.fr/match/football/monaco-2PIvr8o4/rennes-d2nnj1IE/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T05:33:45.084322+01:00",
-    "home_team": "Stade Rennais",
-    "away_team": "AS Monaco"
-  },
-  {
-    "sport": "football",
-    "competition": "Serie A - Journée 16",
-    "date": "2026-12-19",
-    "time_paris": "18:00",
-    "participants": [
-      "AC Milan",
-      "Côme"
-    ],
-    "mid": "0bvMuUzq",
-    "url": "https://www.flashscore.fr/match/football/ac-milan-8Sa8HInO/come-ttyLthOA/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:40:53.488987+01:00",
-    "home_team": "AC Milan",
-    "away_team": "Côme"
-  },
-  {
-    "sport": "football",
-    "competition": "Serie A - Journée 15",
-    "date": "2026-12-13",
-    "time_paris": "22:38",
-    "participants": [
-      "Naples",
-      "AC Milan"
-    ],
-    "mid": "fs5HCV6d",
-    "url": "https://www.flashscore.fr/match/football/ac-milan-8Sa8HInO/napoli-69Dxbc61/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T05:33:49.910760+01:00",
-    "home_team": "Naples",
-    "away_team": "AC Milan"
-  },
-  {
-    "sport": "football",
-    "competition": "LaLiga - Journée 16",
-    "date": "2026-12-13",
-    "time_paris": "15:55",
-    "participants": [
-      "Atl. Madrid",
-      "Valence"
-    ],
-    "mid": "QextR53S",
-    "url": "https://www.flashscore.fr/match/football/atl-madrid-jaarqpLQ/valencia-CQeaytrD/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T05:33:52.282396+01:00",
-    "home_team": "Atl. Madrid",
-    "away_team": "Valence"
-  },
-  {
-    "sport": "football",
-    "competition": "Serie A - Journée 16",
-    "date": "2026-12-19",
-    "time_paris": "20:45",
-    "participants": [
-      "AS Rome",
-      "Juventus"
-    ],
-    "mid": "8OsUw85e",
-    "url": "https://www.flashscore.fr/match/football/as-roma-zVqqL0ma/juventus-C06aJvIB/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:41:00.289393+01:00",
-    "home_team": "AS Rome",
-    "away_team": "Juventus"
-  },
-  {
-    "sport": "football",
-    "competition": "Bundesliga - Journée 14",
-    "date": "2026-12-19",
-    "time_paris": "18:30",
-    "participants": [
-      "RB Leipzig",
-      "Dortmund"
-    ],
-    "mid": "fBvHwft3",
-    "url": "https://www.flashscore.fr/match/football/dortmund-nP1i5US1/rb-leipzig-KbS1suSm/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:41:02.857429+01:00",
-    "home_team": "RB Leipzig",
-    "away_team": "Dortmund"
-  },
-  {
-    "sport": "football",
-    "competition": "Coupe du Roi - 1/16 de finale",
-    "date": "2026-12-16",
-    "time_paris": "21:00",
-    "participants": [
-      "Arosa SC",
-      "Atl. Madrid"
-    ],
-    "mid": "jgEbf8yf",
-    "url": "https://www.flashscore.fr/match/football/arosa-sc-tzVaKjl9/atl-madrid-jaarqpLQ/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:41:09.707639+01:00",
-    "home_team": "Arosa SC",
-    "away_team": "Atl. Madrid"
-  },
-  {
-    "sport": "football",
-    "competition": "Premier League - Journée 15",
-    "date": "2026-12-13",
-    "time_paris": "19:25",
-    "participants": [
-      "Coventry",
-      "Aston Villa"
-    ],
-    "mid": "pfreXNmm",
-    "url": "https://www.flashscore.fr/match/football/aston-villa-W00wmLO0/coventry-GOvB22xg/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T05:34:01.314200+01:00",
-    "home_team": "Coventry",
-    "away_team": "Aston Villa"
-  },
-  {
-    "sport": "football",
-    "competition": "Coupe d'Italie - 1/8 de finale",
-    "date": "2026-12-16",
-    "time_paris": "21:00",
-    "participants": [
-      "Naples",
-      "Fiorentina"
-    ],
-    "mid": "0OwSElwK",
-    "url": "https://www.flashscore.fr/match/football/fiorentina-Q3A3IbXH/napoli-69Dxbc61/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:41:12.302289+01:00",
-    "home_team": "Naples",
-    "away_team": "Fiorentina"
-  },
-  {
-    "sport": "football",
-    "competition": "Premier League - Journée 16",
-    "date": "2026-12-19",
-    "time_paris": "13:30",
-    "participants": [
-      "Brentford",
-      "Newcastle"
-    ],
-    "mid": "61OFdvHb",
-    "url": "https://www.flashscore.fr/match/football/brentford-xYe7DwID/newcastle-p6ahwuwJ/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:41:14.643986+01:00",
-    "home_team": "Brentford",
-    "away_team": "Newcastle"
-  },
-  {
-    "sport": "football",
-    "competition": "Premier League - Journée 15",
-    "date": "2026-12-14",
-    "time_paris": "21:00",
-    "participants": [
-      "Hull City",
-      "Tottenham"
-    ],
-    "mid": "YcmJRJHO",
-    "url": "https://www.flashscore.fr/match/football/hull-city-S66R0t75/tottenham-UDg08Ohm/",
-    "preview_available": true,
-    "preview_full_text": "Deux équipes de milieu de tableau de Premier League tenteront d’intégrer le top 5 lorsque [a href=\"/equipe/hull-city/S66R0t75/\" variant=\"link\"]Hull et [a href=\"/equipe/tottenham/UDg08Ohm/\" variant=\"link\"]Tottenham opposeront leurs séries d’invincibilité.Actus sur le match et forme actuelleHull connaît un regain de forme spectaculaire à l’approche de Noël et peut désormais se targuer d’être de loin le plus performant des trois clubs promus. L’entraîneur Sergej Jakirović a conservé la confiance de ses dirigeants malgré une série difficile de huit matchs sans victoire en Premier League (5n, 3d). Il a récompensé ce soutien avec dix points en quatre matchs (3v, 1n), dont des victoires probantes contre des équipes du haut de tableau, comme Brighton (2-0 à domicile) et Bournemouth (2-0 à l’extérieur). Hull cherche désormais à rester invaincu cinq matchs consécutifs dans cette compétition pour la première fois depuis 2008. Le club peut croire en ses chances, puisqu’il était l’une des trois équipes à entamer cette journée invaincues à domicile (2v, 5n). Sa dernière défaite à domicile en Premier League remonte à la dernière journée de la saison 2016/17, lorsqu’il avait été écrasé 7-1 par Tottenham.Tottenham abordait le week-end avec un point et une place de retard sur Hull, après deux matchs nuls 1-1 à domicile contre Fulham et Arsenal en l’espace de quatre jours. Après avoir passé la mi-octobre à la 19e place sans la moindre victoire (3n, 3d), Tottenham a remporté cinq de ses huit derniers matchs de Premier League (2n, 1d). Seul Bournemouth a récolté davantage de points que les 17 de Tottenham au cours des huit journées précédentes, avec 19 unités. Ses cinq victoires ayant toutes été obtenues contre des promus ou des équipes réduites à dix, Tottenham pourrait profiter de cette occasion pour décrocher un troisième succès lors de ses quatre derniers déplacements (2v, 1d).Historique des confrontationsDepuis sa victoire lors de sa première confrontation en Premier League avec Tottenham en 2008, Hull a perdu sept de ses neuf derniers affrontements (2n). Cela comprend quatre défaites lors de ses cinq dernières réceptions de Tottenham (1n).[image alt=\"Win Probability\" id=\"a294ffab-1e0b-4406-8378-fd13f38c0bdd\" credit-line=\"Opta by StatsPerform\" guid=\"7f22cca3-9f3e-403d-b768-8801b848ae5d\" original-width=\"1920\" original-height=\"1080\" /]Hot Stats et Séries en coursSix des huit derniers matchs de Premier League de Hull ont produit moins de 2,5 buts.Hull était l’une des six seules équipes à ne pas encore avoir perdu un match de Premier League par au moins deux buts à l’entame de cette journée.Les cinq victoires de Tottenham en Premier League cette saison ont toutes été remportées avec exactement deux buts d’écart.Les sept derniers matchs de Premier League de Tottenham ont tous produit moins de 2,5 buts.Joueurs clés et joueurs absents[a href=\"/joueur/belloumi-mohamed/WWdihvvt/\" variant=\"link\"]Mohamed Belloumi a récemment inscrit son sixième but de la saison avec Hull ou l’Algérie. Son équipe est restée invaincue (2v, 3n) et a marqué exactement deux buts lors de ses cinq matchs. [a href=\"/joueur/maddison-james/YwP0q0m8/\" variant=\"link\"]James Maddison a une nouvelle fois démontré son importance pour Tottenham avec un doublé lors de son dernier déplacement. Tottenham a remporté 54 % de ses matchs de Premier League depuis le début de la saison 2024/25 lorsqu’il est titulaire, contre 24 % lorsqu’il ne l’est pas.Hull a récemment perdu [a href=\"/joueur/stroud-elliot/4rVMk5Sb/\" variant=\"link\"]Elliot Stroud sur blessure, tandis que Tottenham décidera de la présence de [a href=\"/joueur/tel-mathys/drANB1N8/\" variant=\"link\"]Mathys Tel à l’approche du match.Consultez la fiche du match sur Flashscore pour les toutes dernières informations sur les équipes.Analyse des paris sportifsOn pense voir [a href=\"/match/football/hull-S66R0t75/tottenham-UDg08Ohm/cotes/?mid=YcmJRJHO\" variant=\"link\"]moins de 2,5 buts ici car les deux équipes ont souvent disputé des matchs peu prolifiques.Auteur : Aaron MurphyTraduit à l'aide de l'IA",
-    "betting_analysis": "On pense voir [a href=\"/match/football/hull-S66R0t75/tottenham-UDg08Ohm/cotes/?mid=YcmJRJHO\" variant=\"link\"]moins de 2,5 buts ici car les deux équipes ont souvent disputé des matchs peu prolifiques.Auteur : Aaron MurphyTraduit à l'aide de l'IA",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:41:17.022366+01:00",
-    "home_team": "Hull City",
-    "away_team": "Tottenham",
-    "preview_first_seen_at": "2026-12-14T00:04:33.662661+01:00"
-  },
-  {
-    "sport": "football",
-    "competition": "Premier League - Journée 15",
-    "date": "2026-12-13",
-    "time_paris": "16:55",
-    "participants": [
-      "Sunderland",
-      "Nottingham Forest"
-    ],
-    "mid": "jHSjtJWH",
-    "url": "https://www.flashscore.fr/match/football/nottingham-UsushcZr/sunderland-WSzc94ws/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T05:34:10.344665+01:00",
-    "home_team": "Sunderland",
-    "away_team": "Nottingham Forest"
-  },
-  {
-    "sport": "football",
-    "competition": "Serie A - Journée 16",
-    "date": "2026-12-18",
-    "time_paris": "20:45",
-    "participants": [
-      "Lecce",
-      "Inter"
-    ],
-    "mid": "4ShjojDL",
-    "url": "https://www.flashscore.fr/match/football/inter-Iw7eKK25/lecce-G8lYsMgU/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:41:21.872286+01:00",
-    "home_team": "Lecce",
-    "away_team": "Inter"
-  },
-  {
-    "sport": "football",
-    "competition": "Serie A - Journée 15",
-    "date": "2026-12-13",
-    "time_paris": "14:30",
-    "participants": [
-      "Lazio",
-      "AS Rome"
-    ],
-    "mid": "GUvxXahB",
-    "url": "https://www.flashscore.fr/match/football/as-roma-zVqqL0ma/lazio-URcSl02h/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T05:34:14.326771+01:00",
-    "home_team": "Lazio",
-    "away_team": "AS Rome"
-  },
-  {
-    "sport": "football",
-    "competition": "LaLiga - Journée 17",
-    "date": "2026-12-19",
-    "time_paris": "14:00",
-    "participants": [
-      "FC Séville",
-      "Racing Santander"
-    ],
-    "mid": "6BmTnssn",
-    "url": "https://www.flashscore.fr/match/football/racing-santander-nVpEwOrl/sevilla-h8oAv4Ts/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:41:24.206817+01:00",
-    "home_team": "FC Séville",
-    "away_team": "Racing Santander"
-  },
-  {
-    "sport": "hockey",
-    "competition": "Ligue Magnus - Journée 22",
-    "date": "2026-12-18",
-    "time_paris": "20:00",
-    "participants": [
-      "Rouen",
-      "Briancon"
-    ],
-    "mid": "tY3oQHbm",
-    "url": "https://www.flashscore.fr/match/hockey/briancon-p4oJOtWk/rouen-xYpMeMxS/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:41:36.918897+01:00",
-    "home_team": "Rouen",
-    "away_team": "Briancon"
-  },
-  {
-    "sport": "hockey",
-    "competition": "Ligue Magnus - Journée 22",
-    "date": "2026-12-18",
-    "time_paris": "20:00",
-    "participants": [
-      "Nice",
-      "Amiens"
-    ],
-    "mid": "lb7gOeTa",
-    "url": "https://www.flashscore.fr/match/hockey/amiens-QJ4nU28S/nice-AkAAP4QB/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:41:39.477898+01:00",
-    "home_team": "Nice",
-    "away_team": "Amiens"
-  },
-  {
-    "sport": "hockey",
-    "competition": "Coupe de France - Quarts de finale",
-    "date": "2026-12-16",
-    "time_paris": "21:15",
-    "participants": [
-      "Gap",
-      "Chamonix Mont-Blanc"
-    ],
-    "mid": "6NP7gmQq",
-    "url": "https://www.flashscore.fr/match/hockey/chamonix-mont-blanc-byLLnpOd/gap-2TtYxh3I/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:41:41.916350+01:00",
-    "home_team": "Gap",
-    "away_team": "Chamonix Mont-Blanc"
-  },
-  {
-    "sport": "hockey",
-    "competition": "Ligue Magnus - Journée 22",
-    "date": "2026-12-18",
-    "time_paris": "20:15",
-    "participants": [
-      "Olympique de Marseille",
-      "Cergy-Pontoise"
-    ],
-    "mid": "AosErQEE",
-    "url": "https://www.flashscore.fr/match/hockey/cergy-pontoise-CK87QfVF/marseille-nkohUngl/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:41:44.747494+01:00",
-    "home_team": "Olympique de Marseille",
-    "away_team": "Cergy-Pontoise"
-  },
-  {
-    "sport": "hockey",
-    "competition": "Ligue Magnus - Journée 22",
-    "date": "2026-12-18",
-    "time_paris": "20:15",
-    "participants": [
-      "Girondins de Bordeaux",
-      "Anglet"
-    ],
-    "mid": "dOA1MZcC",
-    "url": "https://www.flashscore.fr/match/hockey/anglet-t4PXVott/bordeaux-n9V6xiyI/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:41:47.224441+01:00",
-    "home_team": "Girondins de Bordeaux",
-    "away_team": "Anglet"
-  },
-  {
-    "sport": "hockey",
-    "competition": "Ligue Magnus - Journée 22",
-    "date": "2026-12-18",
-    "time_paris": "20:30",
-    "participants": [
-      "Angers",
-      "Grenoble"
-    ],
-    "mid": "xrnKMrhe",
-    "url": "https://www.flashscore.fr/match/hockey/angers-2udEPMGq/grenoble-fas8xYmC/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:41:49.664156+01:00",
-    "home_team": "Angers",
-    "away_team": "Grenoble"
-  },
-  {
-    "sport": "hockey",
-    "competition": "Ligue Magnus - Journée 23",
-    "date": "2026-12-20",
-    "time_paris": "16:30",
-    "participants": [
-      "Angers",
-      "Briancon"
-    ],
-    "mid": "Qu0YzZC5",
-    "url": "https://www.flashscore.fr/match/hockey/angers-2udEPMGq/briancon-p4oJOtWk/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:41:52.297043+01:00",
-    "home_team": "Angers",
-    "away_team": "Briancon"
-  },
-  {
-    "sport": "hockey",
-    "competition": "Ligue Magnus - Journée 23",
-    "date": "2026-12-20",
-    "time_paris": "18:00",
-    "participants": [
-      "Rouen",
-      "Cergy-Pontoise"
-    ],
-    "mid": "Uy99KDSO",
-    "url": "https://www.flashscore.fr/match/hockey/cergy-pontoise-CK87QfVF/rouen-xYpMeMxS/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:41:54.807708+01:00",
-    "home_team": "Rouen",
-    "away_team": "Cergy-Pontoise"
-  },
-  {
-    "sport": "hockey",
-    "competition": "Ligue Magnus - Journée 23",
-    "date": "2026-12-20",
-    "time_paris": "18:00",
-    "participants": [
-      "Nice",
-      "Anglet"
-    ],
-    "mid": "Y53tZCsI",
-    "url": "https://www.flashscore.fr/match/hockey/anglet-t4PXVott/nice-AkAAP4QB/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:41:57.328337+01:00",
-    "home_team": "Nice",
-    "away_team": "Anglet"
-  },
-  {
-    "sport": "hockey",
-    "competition": "Ligue Magnus - Journée 23",
-    "date": "2026-12-20",
-    "time_paris": "18:15",
-    "participants": [
-      "Grenoble",
-      "Amiens"
-    ],
-    "mid": "hS1Qxerg",
-    "url": "https://www.flashscore.fr/match/hockey/amiens-QJ4nU28S/grenoble-fas8xYmC/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:41:59.692429+01:00",
-    "home_team": "Grenoble",
-    "away_team": "Amiens"
-  },
-  {
-    "sport": "hockey",
-    "competition": "Ligue Magnus - Journée 23",
-    "date": "2026-12-20",
-    "time_paris": "18:30",
-    "participants": [
-      "Gap",
-      "Olympique de Marseille"
-    ],
-    "mid": "p2bIvHDt",
-    "url": "https://www.flashscore.fr/match/hockey/gap-2TtYxh3I/marseille-nkohUngl/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:42:02.575263+01:00",
-    "home_team": "Gap",
-    "away_team": "Olympique de Marseille"
-  },
-  {
-    "sport": "hockey",
-    "competition": "Ligue Magnus - Journée 23",
-    "date": "2026-12-20",
-    "time_paris": "20:05",
-    "participants": [
-      "Chamonix Mont-Blanc",
-      "Girondins de Bordeaux"
-    ],
-    "mid": "v36lXjCU",
-    "url": "https://www.flashscore.fr/match/hockey/bordeaux-n9V6xiyI/chamonix-mont-blanc-byLLnpOd/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:42:05.067918+01:00",
-    "home_team": "Chamonix Mont-Blanc",
-    "away_team": "Girondins de Bordeaux"
-  },
-  {
-    "sport": "hockey",
-    "competition": "Ligue Magnus - Journée 24",
-    "date": "2026-12-22",
-    "time_paris": "20:00",
-    "participants": [
-      "Briancon",
-      "Nice"
-    ],
-    "mid": "A5mEmCdB",
-    "url": "https://www.flashscore.fr/match/hockey/briancon-p4oJOtWk/nice-AkAAP4QB/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:42:07.698973+01:00",
-    "home_team": "Briancon",
-    "away_team": "Nice"
-  },
-  {
-    "sport": "hockey",
-    "competition": "Ligue Magnus - Journée 24",
-    "date": "2026-12-22",
-    "time_paris": "20:15",
-    "participants": [
-      "Girondins de Bordeaux",
-      "Rouen"
-    ],
-    "mid": "fFtbifcn",
-    "url": "https://www.flashscore.fr/match/hockey/bordeaux-n9V6xiyI/rouen-xYpMeMxS/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:42:10.580829+01:00",
-    "home_team": "Girondins de Bordeaux",
-    "away_team": "Rouen"
-  },
-  {
-    "sport": "hockey",
-    "competition": "Ligue Magnus - Journée 24",
-    "date": "2026-12-22",
-    "time_paris": "20:15",
-    "participants": [
-      "Amiens",
-      "Angers"
-    ],
-    "mid": "rJoMojRN",
-    "url": "https://www.flashscore.fr/match/hockey/amiens-QJ4nU28S/angers-2udEPMGq/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:42:13.019017+01:00",
-    "home_team": "Amiens",
-    "away_team": "Angers"
-  },
-  {
-    "sport": "hockey",
-    "competition": "Ligue Magnus - Journée 24",
-    "date": "2026-12-22",
-    "time_paris": "20:15",
-    "participants": [
-      "Olympique de Marseille",
-      "Grenoble"
-    ],
-    "mid": "hhXitUlo",
-    "url": "https://www.flashscore.fr/match/hockey/grenoble-fas8xYmC/marseille-nkohUngl/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:42:15.443750+01:00",
-    "home_team": "Olympique de Marseille",
-    "away_team": "Grenoble"
-  },
-  {
-    "sport": "hockey",
-    "competition": "Ligue Magnus - Journée 24",
-    "date": "2026-12-22",
-    "time_paris": "20:30",
-    "participants": [
-      "Anglet",
-      "Chamonix Mont-Blanc"
-    ],
-    "mid": "2up6kYRb",
-    "url": "https://www.flashscore.fr/match/hockey/anglet-t4PXVott/chamonix-mont-blanc-byLLnpOd/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:42:17.749097+01:00",
-    "home_team": "Anglet",
-    "away_team": "Chamonix Mont-Blanc"
-  },
-  {
-    "sport": "hockey",
-    "competition": "Ligue Magnus - Journée 24",
-    "date": "2026-12-22",
-    "time_paris": "20:30",
-    "participants": [
-      "Cergy-Pontoise",
-      "Gap"
-    ],
-    "mid": "KbPw4Xth",
-    "url": "https://www.flashscore.fr/match/hockey/cergy-pontoise-CK87QfVF/gap-2TtYxh3I/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:42:20.674248+01:00",
-    "home_team": "Cergy-Pontoise",
-    "away_team": "Gap"
-  },
-  {
-    "sport": "hockey",
-    "competition": "NHL",
-    "date": "2026-12-19",
-    "time_paris": "01:30",
-    "participants": [
-      "Buffalo Sabres",
-      "Montréal Canadiens"
-    ],
-    "mid": "SlUahFzS",
-    "url": "https://www.flashscore.fr/match/hockey/buffalo-sabres-UobjtMIP/montreal-canadiens-nu2G7VWc/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:42:23.231280+01:00",
-    "home_team": "Buffalo Sabres",
-    "away_team": "Montréal Canadiens"
-  },
-  {
-    "sport": "hockey",
-    "competition": "NHL",
-    "date": "2026-12-13",
-    "time_paris": "21:37",
-    "participants": [
-      "Carolina Hurricanes",
-      "Boston Bruins"
-    ],
-    "mid": "zaimv9V7",
-    "url": "https://www.flashscore.fr/match/hockey/boston-bruins-jeans23J/carolina-hurricanes-Sx0gl0tm/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T05:35:05.384639+01:00",
-    "home_team": "Carolina Hurricanes",
-    "away_team": "Boston Bruins"
-  },
-  {
-    "sport": "hockey",
-    "competition": "NHL",
-    "date": "2026-12-16",
-    "time_paris": "01:00",
-    "participants": [
-      "Columbus Blue Jackets",
-      "Carolina Hurricanes"
-    ],
-    "mid": "Od51hajI",
-    "url": "https://www.flashscore.fr/match/hockey/carolina-hurricanes-Sx0gl0tm/columbus-blue-jackets-0vCzmbQ5/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:42:25.757606+01:00",
-    "home_team": "Columbus Blue Jackets",
-    "away_team": "Carolina Hurricanes"
-  },
-  {
-    "sport": "hockey",
-    "competition": "NHL",
-    "date": "2026-12-16",
-    "time_paris": "01:00",
-    "participants": [
-      "Boston Bruins",
-      "Florida Panthers"
-    ],
-    "mid": "ngkSjnFD",
-    "url": "https://www.flashscore.fr/match/hockey/boston-bruins-jeans23J/florida-panthers-fc1eq8Pp/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:42:28.671314+01:00",
-    "home_team": "Boston Bruins",
-    "away_team": "Florida Panthers"
-  },
-  {
-    "sport": "hockey",
-    "competition": "NHL",
-    "date": "2026-12-16",
-    "time_paris": "01:00",
-    "participants": [
-      "Pittsburgh Penguins",
-      "Tampa Bay Lightning"
-    ],
-    "mid": "jq7gfLL5",
-    "url": "https://www.flashscore.fr/match/hockey/pittsburgh-penguins-AkN0nWU6/tampa-bay-lightning-YVE3zk1c/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:42:31.314675+01:00",
-    "home_team": "Pittsburgh Penguins",
-    "away_team": "Tampa Bay Lightning"
-  },
-  {
-    "sport": "hockey",
-    "competition": "NHL",
-    "date": "2026-12-19",
-    "time_paris": "03:00",
-    "participants": [
-      "Colorado Avalanche",
-      "Carolina Hurricanes"
-    ],
-    "mid": "8n2V8uhd",
-    "url": "https://www.flashscore.fr/match/hockey/carolina-hurricanes-Sx0gl0tm/colorado-avalanche-hACAnvBa/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:42:36.110918+01:00",
-    "home_team": "Colorado Avalanche",
-    "away_team": "Carolina Hurricanes"
-  },
-  {
-    "sport": "hockey",
-    "competition": "NHL",
-    "date": "2026-12-15",
-    "time_paris": "01:30",
-    "participants": [
-      "Montréal Canadiens",
-      "Edmonton Oilers"
-    ],
-    "mid": "rLIy2phI",
-    "url": "https://www.flashscore.fr/match/hockey/edmonton-oilers-Mg0qoxeI/montreal-canadiens-nu2G7VWc/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:42:38.691853+01:00",
-    "home_team": "Montréal Canadiens",
-    "away_team": "Edmonton Oilers"
-  },
-  {
-    "sport": "hockey",
-    "competition": "NHL",
-    "date": "2026-12-14",
-    "time_paris": "02:48",
-    "participants": [
-      "New York Rangers",
-      "Columbus Blue Jackets"
-    ],
-    "mid": "25qZ1CNE",
-    "url": "https://www.flashscore.fr/match/hockey/columbus-blue-jackets-0vCzmbQ5/new-york-rangers-O4zxeyWN/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T05:35:20.616396+01:00",
-    "home_team": "New York Rangers",
-    "away_team": "Columbus Blue Jackets"
-  },
-  {
-    "sport": "hockey",
-    "competition": "NHL",
-    "date": "2026-12-16",
-    "time_paris": "01:00",
-    "participants": [
-      "New Jersey Devils",
-      "New York Rangers"
-    ],
-    "mid": "pn4odsig",
-    "url": "https://www.flashscore.fr/match/hockey/new-jersey-devils-Kh0O591A/new-york-rangers-O4zxeyWN/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:42:45.847301+01:00",
-    "home_team": "New Jersey Devils",
-    "away_team": "New York Rangers"
-  },
-  {
-    "sport": "hockey",
-    "competition": "NHL",
-    "date": "2026-12-12",
-    "time_paris": "21:43",
-    "participants": [
-      "Boston Bruins",
-      "New Jersey Devils"
-    ],
-    "mid": "zZLLzzPF",
-    "url": "https://www.flashscore.fr/match/hockey/boston-bruins-jeans23J/new-jersey-devils-Kh0O591A/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:42:53.425885+01:00",
-    "home_team": "Boston Bruins",
-    "away_team": "New Jersey Devils"
-  },
-  {
-    "sport": "hockey",
-    "competition": "NHL",
-    "date": "2026-12-15",
-    "time_paris": "01:00",
-    "participants": [
-      "Philadelphia Flyers",
-      "Florida Panthers"
-    ],
-    "mid": "61YCfUFl",
-    "url": "https://www.flashscore.fr/match/hockey/florida-panthers-fc1eq8Pp/philadelphia-flyers-QySGG7oT/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:42:51.076922+01:00",
-    "home_team": "Philadelphia Flyers",
-    "away_team": "Florida Panthers"
-  },
-  {
-    "sport": "hockey",
-    "competition": "NHL",
-    "date": "2026-12-14",
-    "time_paris": "20:00",
-    "participants": [
-      "Ottawa Senators",
-      "Buffalo Sabres"
-    ],
-    "mid": "zeFT36N5",
-    "url": "https://www.flashscore.fr/match/hockey/buffalo-sabres-UobjtMIP/ottawa-senators-noTCHmWM/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:42:48.253790+01:00",
-    "home_team": "Ottawa Senators",
-    "away_team": "Buffalo Sabres"
-  },
-  {
-    "sport": "hockey",
-    "competition": "NHL",
-    "date": "2026-12-17",
-    "time_paris": "01:30",
-    "participants": [
-      "Philadelphia Flyers",
-      "New York Rangers"
-    ],
-    "mid": "rqXWj7WA",
-    "url": "https://www.flashscore.fr/match/hockey/new-york-rangers-O4zxeyWN/philadelphia-flyers-QySGG7oT/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:42:56.291484+01:00",
-    "home_team": "Philadelphia Flyers",
-    "away_team": "New York Rangers"
-  },
-  {
-    "sport": "hockey",
-    "competition": "NHL",
-    "date": "2026-12-18",
-    "time_paris": "01:30",
-    "participants": [
-      "New Jersey Devils",
-      "Toronto Maple Leafs"
-    ],
-    "mid": "nBSqdcy3",
-    "url": "https://www.flashscore.fr/match/hockey/new-jersey-devils-Kh0O591A/toronto-maple-leafs-ShE7Z8G3/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:42:58.892820+01:00",
-    "home_team": "New Jersey Devils",
-    "away_team": "Toronto Maple Leafs"
-  },
-  {
-    "sport": "hockey",
-    "competition": "NHL",
-    "date": "2026-12-18",
-    "time_paris": "03:00",
-    "participants": [
-      "Utah Mammoth",
-      "Carolina Hurricanes"
-    ],
-    "mid": "IFOkd28j",
-    "url": "https://www.flashscore.fr/match/hockey/carolina-hurricanes-Sx0gl0tm/utah-mammoth-hnwxhtVp/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:43:04.057348+01:00",
-    "home_team": "Utah Mammoth",
-    "away_team": "Carolina Hurricanes"
-  },
-  {
-    "sport": "hockey",
-    "competition": "NHL",
-    "date": "2026-12-18",
-    "time_paris": "01:00",
-    "participants": [
-      "Washington Capitals",
-      "Detroit Red Wings"
-    ],
-    "mid": "v7UB3pGG",
-    "url": "https://www.flashscore.fr/match/hockey/detroit-red-wings-dnJdmCF0/washington-capitals-UND9nmoG/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:43:06.853702+01:00",
-    "home_team": "Washington Capitals",
-    "away_team": "Detroit Red Wings"
-  },
-  {
-    "sport": "hockey",
-    "competition": "NHL",
-    "date": "2026-12-16",
-    "time_paris": "03:30",
-    "participants": [
-      "Dallas Stars",
-      "Washington Capitals"
-    ],
-    "mid": "dSYOhT1b",
-    "url": "https://www.flashscore.fr/match/hockey/dallas-stars-vVAvnIuC/washington-capitals-UND9nmoG/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:43:12.189023+01:00",
-    "home_team": "Dallas Stars",
-    "away_team": "Washington Capitals"
-  },
-  {
-    "sport": "hockey",
-    "competition": "NHL",
-    "date": "2026-12-16",
-    "time_paris": "02:00",
-    "participants": [
-      "Minnesota Wild",
-      "Toronto Maple Leafs"
-    ],
-    "mid": "21FIhOUA",
-    "url": "https://www.flashscore.fr/match/hockey/minnesota-wild-j9Ck7BHi/toronto-maple-leafs-ShE7Z8G3/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:43:09.580314+01:00",
-    "home_team": "Minnesota Wild",
-    "away_team": "Toronto Maple Leafs"
-  },
-  {
-    "sport": "hockey",
-    "competition": "NHL",
-    "date": "2026-12-19",
-    "time_paris": "01:00",
-    "participants": [
-      "Philadelphia Flyers",
-      "Detroit Red Wings"
-    ],
-    "mid": "dQ9qIqV9",
-    "url": "https://www.flashscore.fr/match/hockey/detroit-red-wings-dnJdmCF0/philadelphia-flyers-QySGG7oT/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T05:35:49.080999+01:00",
-    "home_team": "Philadelphia Flyers",
-    "away_team": "Detroit Red Wings"
-  },
-  {
-    "sport": "hockey",
-    "competition": "NHL",
-    "date": "2026-12-14",
-    "time_paris": "04:50",
-    "participants": [
-      "St. Louis Blues",
-      "Tampa Bay Lightning"
-    ],
-    "mid": "AVns0jhR",
-    "url": "https://www.flashscore.fr/match/hockey/st-louis-blues-KSAayVoi/tampa-bay-lightning-YVE3zk1c/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T05:35:51.613967+01:00",
-    "home_team": "St. Louis Blues",
-    "away_team": "Tampa Bay Lightning"
-  },
-  {
-    "sport": "tennis",
-    "competition": "CHALLENGER FÉMININ - SIMPLES - Limoges, dur - 1/16 de finale",
-    "date": "2026-12-14",
-    "time_paris": "16:00",
-    "participants": [
-      "Mariam Bolkvadze",
-      "Liv Boulard"
-    ],
-    "mid": "Cvyz93zJ",
-    "url": "https://www.flashscore.fr/match/tennis/bolkvadze-mariam-vySLbjQG/boulard-liv-bs7eRItT/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
-    "odds": [],
-    "retrieved_at": "2026-12-14T07:38:37.671405+01:00",
-    "player_1": "Mariam Bolkvadze",
-    "player_2": "Liv Boulard"
-  },
-  {
     "sport": "tennis",
     "competition": "CHALLENGER MASCULIN - SIMPLES - Guanzate, dur - 1/16 de finale",
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "time_paris": "10:00",
     "participants": [
       "Stefano Travaglia",
@@ -1707,7 +280,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-14T07:39:02.824518+01:00",
+    "retrieved_at": "2026-12-15T04:56:21.760177+01:00",
     "player_1": "Stefano Travaglia",
     "player_2": "Kenta Miyoshi"
   },
@@ -1715,7 +288,7 @@
     "sport": "tennis",
     "competition": "CHALLENGER FÉMININ - SIMPLES - Limoges, dur - 1/16 de finale",
     "date": "2026-12-14",
-    "time_paris": "11:30",
+    "time_paris": "13:01",
     "participants": [
       "Emma Léné",
       "Maria Timofeeva"
@@ -1726,7 +299,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-14T07:39:05.415703+01:00",
+    "retrieved_at": "2026-12-15T04:56:25.752645+01:00",
     "player_1": "Emma Léné",
     "player_2": "Maria Timofeeva"
   },
@@ -1734,7 +307,7 @@
     "sport": "tennis",
     "competition": "CHALLENGER MASCULIN - SIMPLES - Nonthaburi 4, dur - 1/16 de finale",
     "date": "2026-12-14",
-    "time_paris": "10:15",
+    "time_paris": "10:37",
     "participants": [
       "Markus Malaszszak",
       "Marat Sharipov"
@@ -1745,7 +318,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-14T07:39:08.208485+01:00",
+    "retrieved_at": "2026-12-15T04:56:28.838414+01:00",
     "player_1": "Markus Malaszszak",
     "player_2": "Marat Sharipov"
   },
@@ -1753,7 +326,7 @@
     "sport": "tennis",
     "competition": "CHALLENGER MASCULIN - SIMPLES - Guanzate, dur - 1/16 de finale",
     "date": "2026-12-15",
-    "time_paris": "10:00",
+    "time_paris": "13:00",
     "participants": [
       "Oleksii Krutykh",
       "Daniel Rincon"
@@ -1764,7 +337,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-14T07:39:10.670751+01:00",
+    "retrieved_at": "2026-12-15T04:56:32.426726+01:00",
     "player_1": "Oleksii Krutykh",
     "player_2": "Daniel Rincon"
   },
@@ -1772,7 +345,7 @@
     "sport": "tennis",
     "competition": "CHALLENGER FÉMININ - SIMPLES - Limoges, dur - 1/16 de finale",
     "date": "2026-12-15",
-    "time_paris": "10:00",
+    "time_paris": "11:30",
     "participants": [
       "Samira De Stefano",
       "Ekaterine Gorgodze"
@@ -1783,7 +356,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-14T07:39:13.115966+01:00",
+    "retrieved_at": "2026-12-15T04:56:35.637711+01:00",
     "player_1": "Samira De Stefano",
     "player_2": "Ekaterine Gorgodze"
   },
@@ -1791,7 +364,7 @@
     "sport": "tennis",
     "competition": "CHALLENGER FÉMININ - SIMPLES - Limoges, dur - 1/16 de finale",
     "date": "2026-12-15",
-    "time_paris": "10:00",
+    "time_paris": "19:00",
     "participants": [
       "Greet Minnen",
       "Gina Feistel"
@@ -1802,7 +375,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-14T07:39:15.109632+01:00",
+    "retrieved_at": "2026-12-15T04:56:38.858446+01:00",
     "player_1": "Greet Minnen",
     "player_2": "Gina Feistel"
   },
@@ -1821,9 +394,85 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-14T07:43:14.563985+01:00",
+    "retrieved_at": "2026-12-15T05:01:27.977468+01:00",
     "home_team": "La Corogne",
     "away_team": "Real Madrid"
+  },
+  {
+    "sport": "football",
+    "competition": "LaLiga - Journée 17",
+    "date": "2026-12-19",
+    "time_paris": "21:00",
+    "participants": [
+      "Barcelone",
+      "Real Sociedad"
+    ],
+    "mid": "lh8eYsSh",
+    "url": "https://www.flashscore.fr/match/football/barcelone-SKbpVP5K/real-sociedad-jNvak2f3/",
+    "preview_available": false,
+    "preview_full_text": "",
+    "betting_analysis": "",
+    "odds": [],
+    "retrieved_at": "2026-12-15T05:01:31.795271+01:00",
+    "home_team": "Barcelone",
+    "away_team": "Real Sociedad"
+  },
+  {
+    "sport": "football",
+    "competition": "FIFA Intercontinental Cup - Finale",
+    "date": "2026-12-16",
+    "time_paris": "17:00",
+    "participants": [
+      "PSG",
+      "Mamelodi"
+    ],
+    "mid": "ryJ8UHOM",
+    "url": "https://www.flashscore.fr/match/football/mamelodi-lxZ6Bzh6/psg-CjhkPw0k/",
+    "preview_available": false,
+    "preview_full_text": "",
+    "betting_analysis": "",
+    "odds": [],
+    "retrieved_at": "2026-12-15T05:01:34.629111+01:00",
+    "home_team": "PSG",
+    "away_team": "Mamelodi"
+  },
+  {
+    "sport": "football",
+    "competition": "Coupe du Roi - 1/16 de finale",
+    "date": "2026-12-17",
+    "time_paris": "21:00",
+    "participants": [
+      "Real Avila",
+      "Real Madrid"
+    ],
+    "mid": "xU20ETSP",
+    "url": "https://www.flashscore.fr/match/football/real-avila-Q3CdYV39/real-madrid-W8mj7MDD/",
+    "preview_available": false,
+    "preview_full_text": "",
+    "betting_analysis": "",
+    "odds": [],
+    "retrieved_at": "2026-12-15T05:01:37.675443+01:00",
+    "home_team": "Real Avila",
+    "away_team": "Real Madrid"
+  },
+  {
+    "sport": "football",
+    "competition": "Coupe du Roi - 1/16 de finale",
+    "date": "2026-12-15",
+    "time_paris": "21:00",
+    "participants": [
+      "Saragosse",
+      "Barcelone"
+    ],
+    "mid": "CpKK1jqK",
+    "url": "https://www.flashscore.fr/match/football/barcelone-SKbpVP5K/zaragosse-za7D2lO5/",
+    "preview_available": false,
+    "preview_full_text": "",
+    "betting_analysis": "",
+    "odds": [],
+    "retrieved_at": "2026-12-15T05:01:40.469976+01:00",
+    "home_team": "Saragosse",
+    "away_team": "Barcelone"
   },
   {
     "sport": "football",
@@ -1840,9 +489,144 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-14T07:43:26.571182+01:00",
+    "retrieved_at": "2026-12-15T05:01:43.364298+01:00",
     "home_team": "Arsenal",
     "away_team": "Manchester Utd"
+  },
+  {
+    "sport": "football",
+    "competition": "Premier League - Journée 16",
+    "date": "2026-12-19",
+    "time_paris": "16:00",
+    "participants": [
+      "Manchester City",
+      "Hull City"
+    ],
+    "mid": "dY1e9H04",
+    "url": "https://www.flashscore.fr/match/football/hull-city-S66R0t75/manchester-city-Wtn9Stg0/",
+    "preview_available": false,
+    "preview_full_text": "",
+    "betting_analysis": "",
+    "odds": [],
+    "retrieved_at": "2026-12-15T05:01:45.961629+01:00",
+    "home_team": "Manchester City",
+    "away_team": "Hull City"
+  },
+  {
+    "sport": "football",
+    "competition": "Premier League - Journée 16",
+    "date": "2026-12-19",
+    "time_paris": "18:30",
+    "participants": [
+      "Liverpool",
+      "Tottenham"
+    ],
+    "mid": "OK3mBwWi",
+    "url": "https://www.flashscore.fr/match/football/liverpool-lId4TMwf/tottenham-UDg08Ohm/",
+    "preview_available": false,
+    "preview_full_text": "",
+    "betting_analysis": "",
+    "odds": [],
+    "retrieved_at": "2026-12-15T05:01:49.454302+01:00",
+    "home_team": "Liverpool",
+    "away_team": "Tottenham"
+  },
+  {
+    "sport": "football",
+    "competition": "Coupe de France - 1/32 de finale",
+    "date": "2026-12-19",
+    "time_paris": "21:00",
+    "participants": [
+      "Milizac",
+      "PSG"
+    ],
+    "mid": "rZ1Kxnas",
+    "url": "https://www.flashscore.fr/match/football/psg-CjhkPw0k/saint-pierre-milizac-WzMgGG5L/",
+    "preview_available": false,
+    "preview_full_text": "",
+    "betting_analysis": "",
+    "odds": [],
+    "retrieved_at": "2026-12-15T05:01:53.073854+01:00",
+    "home_team": "Milizac",
+    "away_team": "PSG"
+  },
+  {
+    "sport": "football",
+    "competition": "EFL Cup - Quarts de finale",
+    "date": "2026-12-16",
+    "time_paris": "21:00",
+    "participants": [
+      "Liverpool",
+      "Bournemouth"
+    ],
+    "mid": "zymaUkKc",
+    "url": "https://www.flashscore.fr/match/football/bournemouth-OtpNdwrc/liverpool-lId4TMwf/",
+    "preview_available": true,
+    "preview_full_text": "Deux équipes qui ont absolument besoin de gagner viseront une place en demi-finales de la Carabao Cup lorsque l’équipe la plus titrée de la compétition, [a href=\"/equipe/liverpool/lId4TMwf/\" variant=\"link\"]Liverpool, recevra un [a href=\"/equipe/bournemouth/OtpNdwrc/\" variant=\"link\"]Bournemouth en difficulté.Actus sur le match et forme actuelleLiverpool traverse une période difficile. Sa série sans victoire s’est étirée à trois matchs après un décevant match nul 0-0 contre Leeds à Anfield le week-end dernier (2d). N’avoir inscrit qu’un seul but lors de ces trois matchs pourrait compliquer sa route vers une 16e finale record de l’EFL Cup, ou un 11e titre à terme. Toutefois, le club n’a perdu que deux de ses 17 derniers matchs à domicile en championnat et en coupe, ce qui prouve qu’il trouve souvent le moyen de s’imposer (9v, 6n). Les victoires contre Chelsea et Tottenham à Anfield lors des deux tours précédents renforceront sa confiance. Elles ont conclu une série de dix victoires lors des 12 derniers matchs de Liverpool à domicile en Carabao Cup (1n, 1d).Bournemouth a lourdement perdu 4-1 contre Arsenal dimanche, portant sa série de défaites à trois matchs. Les Cherries ne manqueront pas de rappeler qu’ils avaient remporté leurs cinq matchs à l’extérieur précédents avant de s’incliner face au leader de Premier League. Une première apparition en demi-finales de la Carabao Cup n’est donc pas totalement hors de portée. Les trois précédentes défaites du club à ce stade pourraient le hanter, d’autant que l’une d’elles avait été concédée contre Liverpool. Mais Bournemouth a déjà prouvé qu’il pouvait être dangereux dans cette compétition en atteignant les quarts de finale après avoir battu Lincoln City et Aston Villa 4-0 et 3-0, respectivement.Historique des confrontationsLiverpool a signé dix clean sheets lors de ses 14 victoires dans les 16 dernières confrontations (2d), et a remporté les sept dernières rencontres à domicile sur un score cumulé de 27-4.Hot Stats et Séries en coursPlus de 2,5 buts ont été inscrits lors de sept des neuf derniers matchs de Liverpool.Un seul des six derniers matchs de Liverpool à domicile s’est décidé avec un écart d’au moins deux buts.Les deux mi-temps ont été prolifiques lors de cinq des six derniers matchs de Bournemouth.Les deux équipes ont marqué lors de dix des 11 derniers déplacements de Bournemouth.Joueurs clés et joueurs absentsL’attaquant de Liverpool [a href=\"/joueur/isak-alexander/p41IV42c/\" variant=\"link\"]Alexander Isak devra peut-être patienter s’il veut mettre fin à sa série de cinq matchs sans marquer. Ses deux buts contre Bournemouth et trois de ses quatre dernières réalisations ont tous été inscrits après la mi-temps. [a href=\"/joueur/adli-amine/82ETy0Me/\" variant=\"link\"]Amine Adli avait inscrit le but victorieux à la 95e minute lorsque Bournemouth avait battu Liverpool la saison dernière. Il lui sera toutefois difficile de rééditer cet exploit, puisque ses quatre buts cette saison ont tous été marqués à domicile. Le joueur de Liverpool [a href=\"/joueur/gravenberch-ryan/Y5aFd8V4/\" variant=\"link\"]Ryan Gravenberch et le capitaine [a href=\"/joueur/van-dijk-virgil/U59RNqOr/\" variant=\"link\"]Virgil van Dijk ne devraient pas être de retour pour ce match, tandis que Bournemouth ne semble pas compter de nouveau blessé.Consultez la fiche du match sur Flashscore pour les toutes dernières informations sur les équipes.Analyse des paris sportifsLes matchs de Bournemouth sont rarement dépourvus de spectacle. Ainsi, le pari [a href=\"/match/football/bournemouth-OtpNdwrc/liverpool-lId4TMwf/cotes/?mid=zymaUkKc\" variant=\"link\"]les deux équipes marquent et plus de 2,5 buts semble intéressant.Auteur : Peter StavrinouTraduit à l'aide de l'IA",
+    "betting_analysis": "Les matchs de Bournemouth sont rarement dépourvus de spectacle. Ainsi, le pari [a href=\"/match/football/bournemouth-OtpNdwrc/liverpool-lId4TMwf/cotes/?mid=zymaUkKc\" variant=\"link\"]les deux équipes marquent et plus de 2,5 buts semble intéressant.Auteur : Peter StavrinouTraduit à l'aide de l'IA",
+    "odds": [],
+    "retrieved_at": "2026-12-15T05:01:56.312407+01:00",
+    "home_team": "Liverpool",
+    "away_team": "Bournemouth",
+    "preview_first_seen_at": "2026-12-15T05:01:57.377186+01:00"
+  },
+  {
+    "sport": "football",
+    "competition": "Bundesliga - Journée 14",
+    "date": "2026-12-18",
+    "time_paris": "20:30",
+    "participants": [
+      "Bayern Munich",
+      "Werder Brême"
+    ],
+    "mid": "S4nVFjld",
+    "url": "https://www.flashscore.fr/match/football/bayern-nVp0wiqd/bremen-Ig1f1fy3/",
+    "preview_available": false,
+    "preview_full_text": "",
+    "betting_analysis": "",
+    "odds": [],
+    "retrieved_at": "2026-12-15T04:58:28.004221+01:00",
+    "home_team": "Bayern Munich",
+    "away_team": "Werder Brême"
+  },
+  {
+    "sport": "football",
+    "competition": "EFL Cup - Quarts de finale",
+    "date": "2026-12-15",
+    "time_paris": "21:00",
+    "participants": [
+      "Manchester City",
+      "Bradford City"
+    ],
+    "mid": "Cb9sC84T",
+    "url": "https://www.flashscore.fr/match/football/bradford-bsc3EJ27/manchester-city-Wtn9Stg0/",
+    "preview_available": true,
+    "preview_full_text": "La Carabao Cup a offert une véritable affiche entre David et Goliath en quarts de finale, puisque l’équipe de League One en pleine forme [a href=\"/equipe/bradford/bsc3EJ27/\" variant=\"link\"]Bradford City s’apprête à disputer une affiche de prestige en se déplaçant à [a href=\"/equipe/manchester-city/Wtn9Stg0/\" variant=\"link\"]Manchester City.Actus sur le match et forme actuelleManchester City devrait être ravi de pouvoir se changer les idées après avoir encore perdu du terrain dans la course au titre de Premier League samedi, avec un match nul 3-3 contre Chelsea. L’équipe d’Enzo Maresca n’a remporté qu’un seul de ses huit derniers matchs officiels (5n, 2d). Elle n’a pas non plus convaincu lors du tour précédent de cette compétition, puisqu’elle a dû recourir aux tirs au but pour éliminer Brighton. Le tenant du titre de la Carabao Cup s’en sort toutefois toujours du bon côté dans les matchs serrés de cette compétition. Il n’a perdu qu’un seul match à domicile en EFL Cup depuis octobre 2014 et reste sur neuf victoires consécutives.Les cotes sont largement défavorables à Bradford dans sa quête pour mettre fin à cette série. Mais le club reste difficile à écarter après une série de neuf matchs sans défaite, conclue par une victoire 2-1 contre Wimbledon le week-end dernier (6v, 3n). Bradford a éliminé Rochdale, Burnley, Leyton Orient et Peterborough pour atteindre ce stade, le meilleur parcours du club depuis sa finale de 2012/13. Cette saison-là, il avait éliminé Arsenal, l’un des six grands clubs anglais, dès ce même tour. Quatorze ans plus tard, l’équipe actuelle de Michael Duff cherche à égaler ce parcours. Elle peut aussi s’appuyer sur le fait qu’elle n’a plus perdu à l’extérieur depuis la fin du mois d’août (5v, 4n).Historique des confrontationsCes équipes ne se sont plus affrontées depuis mars 2002. Il faut remonter à 1912, soit plus de 110 ans, pour trouver la dernière victoire de Bradford à l’extérieur contre Manchester City (11v, 1n depuis) !Hot Stats et Séries en coursCity n’a gardé qu’un seul clean sheet lors de ses dix derniers matchs à domicile.Les deux équipes ont marqué lors de sept des huit derniers matchs officiels de City.Plus de 2,5 buts ont été inscrits lors de huit des dix derniers matchs de Bradford.Cinq des six derniers matchs de Bradford en EFL Cup se sont décidés avec un écart d’au moins deux buts.Joueurs clés et joueurs absents[a href=\"/joueur/foden-phil/E7XjDJns/\" variant=\"link\"]Phil Foden pourrait retrouver l’équipe de City dans le cadre de la rotation attendue. Il devra toutefois peut-être patienter avant de se mettre en évidence, puisque sept de ses neuf derniers buts en club ont été inscrits après la 40e minute. [a href=\"/joueur/phillips-adam/dvc1HaeA/\" variant=\"link\"]Adam Phillips, de Bradford, a inscrit son quatrième but de la saison le week-end dernier. Tous ses buts ont été marqués à domicile. Il avait toutefois marqué à l’extérieur contre Liverpool, l’un des six grands clubs anglais, en FA Cup la saison dernière alors qu’il jouait pour Barnsley.City ne compte aucun nouveau souci d’effectif. Bradford devra en revanche composer sans les blessés [a href=\"/joueur/pointon-bobby/KQKQzd8t/\" variant=\"link\"]Bobby Pointon et [a href=\"/joueur/sarcevic-antoni/MiDtiEIr/\" variant=\"link\"]Antoni Sarcevic, ce dernier étant un supporter de City depuis son enfance. Il a été expulsé samedi.Consultez la fiche du match sur Flashscore pour les toutes dernières informations sur les équipes.Analyse des paris sportifsCe match représente un immense saut de niveau pour Bradford. Toutefois, les fragilités affichées récemment par l’équipe hôte rendent le pari [a href=\"/match/football/bradford-city-bsc3EJ27/manchester-city-Wtn9Stg0/cotes/?mid=Cb9sC84T\" variant=\"link\"]victoire de City avec les deux équipes qui marquent intéressant.Auteur : Chris WilsonTraduit à l'aide de l'IA",
+    "betting_analysis": "Ce match représente un immense saut de niveau pour Bradford. Toutefois, les fragilités affichées récemment par l’équipe hôte rendent le pari [a href=\"/match/football/bradford-city-bsc3EJ27/manchester-city-Wtn9Stg0/cotes/?mid=Cb9sC84T\" variant=\"link\"]victoire de City avec les deux équipes qui marquent intéressant.Auteur : Chris WilsonTraduit à l'aide de l'IA",
+    "odds": [],
+    "retrieved_at": "2026-12-15T04:58:31.047797+01:00",
+    "home_team": "Manchester City",
+    "away_team": "Bradford City",
+    "preview_first_seen_at": "2026-12-15T05:01:57.377186+01:00"
+  },
+  {
+    "sport": "football",
+    "competition": "Serie A - Journée 16",
+    "date": "2026-12-19",
+    "time_paris": "18:00",
+    "participants": [
+      "AC Milan",
+      "Côme"
+    ],
+    "mid": "0bvMuUzq",
+    "url": "https://www.flashscore.fr/match/football/ac-milan-8Sa8HInO/come-ttyLthOA/",
+    "preview_available": false,
+    "preview_full_text": "",
+    "betting_analysis": "",
+    "odds": [],
+    "retrieved_at": "2026-12-15T04:58:34.291894+01:00",
+    "home_team": "AC Milan",
+    "away_team": "Côme"
   },
   {
     "sport": "football",
@@ -1859,7 +643,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-14T07:40:55.872604+01:00",
+    "retrieved_at": "2026-12-15T04:58:37.079482+01:00",
     "home_team": "Celta Vigo",
     "away_team": "Atl. Madrid"
   },
@@ -1878,9 +662,47 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-14T07:40:57.855617+01:00",
+    "retrieved_at": "2026-12-15T04:58:40.669161+01:00",
     "home_team": "US Castanet",
     "away_team": "Olympique de Marseille"
+  },
+  {
+    "sport": "football",
+    "competition": "Serie A - Journée 16",
+    "date": "2026-12-19",
+    "time_paris": "20:45",
+    "participants": [
+      "AS Rome",
+      "Juventus"
+    ],
+    "mid": "8OsUw85e",
+    "url": "https://www.flashscore.fr/match/football/as-roma-zVqqL0ma/juventus-C06aJvIB/",
+    "preview_available": false,
+    "preview_full_text": "",
+    "betting_analysis": "",
+    "odds": [],
+    "retrieved_at": "2026-12-15T04:58:43.108889+01:00",
+    "home_team": "AS Rome",
+    "away_team": "Juventus"
+  },
+  {
+    "sport": "football",
+    "competition": "Bundesliga - Journée 14",
+    "date": "2026-12-19",
+    "time_paris": "18:30",
+    "participants": [
+      "RB Leipzig",
+      "Dortmund"
+    ],
+    "mid": "fBvHwft3",
+    "url": "https://www.flashscore.fr/match/football/dortmund-nP1i5US1/rb-leipzig-KbS1suSm/",
+    "preview_available": false,
+    "preview_full_text": "",
+    "betting_analysis": "",
+    "odds": [],
+    "retrieved_at": "2026-12-15T04:58:46.694534+01:00",
+    "home_team": "RB Leipzig",
+    "away_team": "Dortmund"
   },
   {
     "sport": "football",
@@ -1897,7 +719,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-14T07:41:05.237913+01:00",
+    "retrieved_at": "2026-12-15T04:58:50.327380+01:00",
     "home_team": "Olympique Lyonnais",
     "away_team": "AS Nancy"
   },
@@ -1916,9 +738,85 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-14T07:41:07.368799+01:00",
+    "retrieved_at": "2026-12-15T04:58:53.493353+01:00",
     "home_team": "Atalanta",
     "away_team": "Naples"
+  },
+  {
+    "sport": "football",
+    "competition": "Coupe du Roi - 1/16 de finale",
+    "date": "2026-12-16",
+    "time_paris": "21:00",
+    "participants": [
+      "Arosa SC",
+      "Atl. Madrid"
+    ],
+    "mid": "jgEbf8yf",
+    "url": "https://www.flashscore.fr/match/football/arosa-sc-tzVaKjl9/atl-madrid-jaarqpLQ/",
+    "preview_available": false,
+    "preview_full_text": "",
+    "betting_analysis": "",
+    "odds": [],
+    "retrieved_at": "2026-12-15T04:58:56.446241+01:00",
+    "home_team": "Arosa SC",
+    "away_team": "Atl. Madrid"
+  },
+  {
+    "sport": "football",
+    "competition": "Coupe d'Italie - 1/8 de finale",
+    "date": "2026-12-16",
+    "time_paris": "21:00",
+    "participants": [
+      "Naples",
+      "Fiorentina"
+    ],
+    "mid": "0OwSElwK",
+    "url": "https://www.flashscore.fr/match/football/fiorentina-Q3A3IbXH/napoli-69Dxbc61/",
+    "preview_available": false,
+    "preview_full_text": "",
+    "betting_analysis": "",
+    "odds": [],
+    "retrieved_at": "2026-12-15T04:58:59.604880+01:00",
+    "home_team": "Naples",
+    "away_team": "Fiorentina"
+  },
+  {
+    "sport": "football",
+    "competition": "Premier League - Journée 16",
+    "date": "2026-12-19",
+    "time_paris": "13:30",
+    "participants": [
+      "Brentford",
+      "Newcastle"
+    ],
+    "mid": "61OFdvHb",
+    "url": "https://www.flashscore.fr/match/football/brentford-xYe7DwID/newcastle-p6ahwuwJ/",
+    "preview_available": false,
+    "preview_full_text": "",
+    "betting_analysis": "",
+    "odds": [],
+    "retrieved_at": "2026-12-15T04:59:02.483372+01:00",
+    "home_team": "Brentford",
+    "away_team": "Newcastle"
+  },
+  {
+    "sport": "football",
+    "competition": "Premier League - Journée 15",
+    "date": "2026-12-14",
+    "time_paris": "22:57",
+    "participants": [
+      "Hull City",
+      "Tottenham"
+    ],
+    "mid": "YcmJRJHO",
+    "url": "https://www.flashscore.fr/match/football/hull-city-S66R0t75/tottenham-UDg08Ohm/",
+    "preview_available": false,
+    "preview_full_text": "",
+    "betting_analysis": "",
+    "odds": [],
+    "retrieved_at": "2026-12-15T04:59:04.952043+01:00",
+    "home_team": "Hull City",
+    "away_team": "Tottenham"
   },
   {
     "sport": "football",
@@ -1935,9 +833,47 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-14T07:41:19.617461+01:00",
+    "retrieved_at": "2026-12-15T04:59:08.075647+01:00",
     "home_team": "Nottingham Forest",
     "away_team": "Everton"
+  },
+  {
+    "sport": "football",
+    "competition": "Serie A - Journée 16",
+    "date": "2026-12-18",
+    "time_paris": "20:45",
+    "participants": [
+      "Lecce",
+      "Inter"
+    ],
+    "mid": "4ShjojDL",
+    "url": "https://www.flashscore.fr/match/football/inter-Iw7eKK25/lecce-G8lYsMgU/",
+    "preview_available": false,
+    "preview_full_text": "",
+    "betting_analysis": "",
+    "odds": [],
+    "retrieved_at": "2026-12-15T04:59:11.980699+01:00",
+    "home_team": "Lecce",
+    "away_team": "Inter"
+  },
+  {
+    "sport": "football",
+    "competition": "LaLiga - Journée 17",
+    "date": "2026-12-19",
+    "time_paris": "14:00",
+    "participants": [
+      "FC Séville",
+      "Racing Santander"
+    ],
+    "mid": "6BmTnssn",
+    "url": "https://www.flashscore.fr/match/football/racing-santander-nVpEwOrl/sevilla-h8oAv4Ts/",
+    "preview_available": false,
+    "preview_full_text": "",
+    "betting_analysis": "",
+    "odds": [],
+    "retrieved_at": "2026-12-15T04:59:14.697307+01:00",
+    "home_team": "FC Séville",
+    "away_team": "Racing Santander"
   },
   {
     "sport": "football",
@@ -1954,7 +890,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-14T07:41:26.555520+01:00",
+    "retrieved_at": "2026-12-15T04:59:17.698447+01:00",
     "home_team": "Al-Nassr",
     "away_team": "Al Kholood"
   },
@@ -1969,39 +905,39 @@
     ],
     "mid": "8UfD6nSj",
     "url": "https://www.flashscore.fr/match/football/crystal-palace-AovF1Mia/sunderland-WSzc94ws/",
-    "preview_available": false,
-    "preview_full_text": "",
-    "betting_analysis": "",
+    "preview_available": true,
+    "preview_full_text": "[a href=\"/equipe/crystal-palace/AovF1Mia/\" variant=\"link\"]Crystal Palace et [a href=\"/equipe/sunderland/WSzc94ws/\" variant=\"link\"]Sunderland jouent non seulement en Ligue Europa, mais sont aussi engagés dans la course au maintien en Premier League. Les deux équipes semblent donc de niveau comparable avant ce quart de finale de Carabao Cup.Actus sur le match et forme actuelleLes espoirs de maintien de Crystal Palace en Premier League ont été fortement relancés dimanche soir grâce à une victoire 2-1 contre Manchester United, un autre club du bas de classement. Il s'agissait seulement de la deuxième victoire de Thomas Frank depuis sa prise de fonctions (2n, 3d). Le technicien a guidé les Eagles vers une série de trois matchs sans défaite (1v, 2n), mais il n'était aux commandes d'aucun de leurs deux matchs de Carabao Cup cette saison. C'est l'ancien entraîneur Pierre Sage qui a dirigé les deux rencontres délicates contre Middlesbrough et Fulham pour atteindre ce stade. Les espoirs d'atteindre une première demi-finale de l'EFL Cup depuis 2011/12 devraient être élevés après 13 victoires lors de leurs 15 derniers matchs à domicile dans cette compétition (2d).Sunderland a dû nourrir des regrets dimanche. Son match nul 2-2 contre Nottingham Forest aurait pu lui permettre de sortir de la zone de relégation, mais le club a manqué l'occasion de compter trois points d'avance sur celle-ci. Atteindre une première demi-finale de l'EFL Cup depuis son parcours jusqu'à la finale en 2013/14 serait le moyen idéal de faire oublier cette déception. Toutefois, avec une liste de blessés qui s'est encore allongée ce week-end, Régis Le Bris ne peut pas faire tourner son effectif dans ce calendrier particulièrement chargé. Une seule victoire lors des sept derniers matchs officiels (3n, 3d) laisse penser que le club paie actuellement le prix fort de cette situation. Newcastle est par ailleurs la seule équipe de l'élite que Sunderland a battue à l'extérieur cette saison (3n, 6d).Historique des confrontationsSunderland a récemment pris l'avantage dans cette enceinte (3v, 1n). Lors de ses trois dernières visites à Selhurst Park, le club a à chaque fois réalisé un clean sheet.Hot Stats et Séries en coursLes deux équipes ont marqué lors des neuf derniers matchs officiels de Crystal Palace.Crystal Palace a encaissé au moins un but lors de ses sept derniers matchs à domicile.Sunderland n'a pas inscrit plus d'un but lors de ses sept derniers déplacements.Sunderland a perdu ses trois derniers matchs de l'EFL Cup à l'extérieur avec au moins deux buts d'écart. Joueurs clés et joueurs absents[a href=\"/joueur/nketiah-edward/4hhsd84m/\" variant=\"link\"]Eddie Nketiah a inscrit le but de la victoire de Crystal Palace au tour précédent. C'est le seul de ses quatre buts cette saison arrivé avant l'heure de jeu. [a href=\"/joueur/brobbey-brian/pfAvgQUT/\" variant=\"link\"]Brian Brobbey devrait débuter avec Sunderland. Il pourrait marquer le coup avec un but, puisque ses six dernières réalisations pour les Black Cats ont toutes été inscrites à l'extérieur.[a href=\"/joueur/mitchell-tyrick/tbyIjQ0h/\" variant=\"link\"]Tyrick Mitchell a manqué les trois derniers matchs de Crystal Palace. Les joueurs de Sunderland [a href=\"/joueur/talbi-chemsdine/Ayswm5ri/\" variant=\"link\"]Chemsdine Talbi et [a href=\"/joueur/isidor-wilson/veOg2tx3/\" variant=\"link\"]Wilson Isidor ont rejoint une longue liste de blessés dimanche.Consultez la fiche du match sur Flashscore pour les toutes dernières informations sur les équipes.Analyse des paris sportifsSunderland doit aligner son onze le plus compétitif, puisque c'est le seul effectif dont le club dispose. Cette contrainte pourrait étrangement jouer en sa faveur, [a href=\"/match/football/crystal-palace-AovF1Mia/sunderland-WSzc94ws/cotes/?mid=8UfD6nSj\" variant=\"link\"]ce qui rend le pari sur une victoire à l'extérieur intéressant.Auteur : Chris WilsonTraduit à l'aide de l'IA",
+    "betting_analysis": "Sunderland doit aligner son onze le plus compétitif, puisque c'est le seul effectif dont le club dispose. Cette contrainte pourrait étrangement jouer en sa faveur, [a href=\"/match/football/crystal-palace-AovF1Mia/sunderland-WSzc94ws/cotes/?mid=8UfD6nSj\" variant=\"link\"]ce qui rend le pari sur une victoire à l'extérieur intéressant.Auteur : Chris WilsonTraduit à l'aide de l'IA",
     "odds": [],
-    "retrieved_at": "2026-12-14T07:41:29.622057+01:00",
+    "retrieved_at": "2026-12-15T04:59:20.240619+01:00",
     "home_team": "Crystal Palace",
-    "away_team": "Sunderland"
+    "away_team": "Sunderland",
+    "preview_first_seen_at": "2026-12-15T05:01:57.377186+01:00"
   },
   {
     "sport": "football",
     "competition": "Serie A - Journée 15",
     "date": "2026-12-14",
-    "time_paris": "20:45",
+    "time_paris": "22:38",
     "participants": [
       "Juventus",
       "Monza"
     ],
     "mid": "AXyUYLNb",
     "url": "https://www.flashscore.fr/match/football/juventus-C06aJvIB/monza-4YSMlwj7/",
-    "preview_available": true,
-    "preview_full_text": "En pleine forme, la [a href=\"/equipe/juventus/C06aJvIB/\" variant=\"link\"]Juventus cherche à prolonger sa série de cinq victoires à domicile lors de la venue d’une équipe de [a href=\"/equipe/monza/4YSMlwj7/\" variant=\"link\"]Monza revigorée par sa victoire surprise contre Côme lors de la précédente journée.Actus sur le match et forme actuelleLa Juventus est en grande forme. Elle a porté son bilan récent à sept victoires lors de ses neuf derniers matchs officiels (1n, 1d), grâce à un succès convaincant 5-1 contre l’Hapoel Be’er Sheva jeudi en Ligue Europa. Une victoire éclatante 4-0 contre l’Udinese le week-end dernier lui a également permis de rejoindre Frosinone à égalité de points au terme de la journée précédente. Ses chances de prolonger sa série actuelle sont renforcées par les 25 points pris sur 27 possibles lors de ses neuf derniers matchs de Serie A contre des équipes promues. Sa forme à domicile est tout aussi impressionnante : elle a remporté cinq matchs officiels consécutifs devant son public et inscrit exactement quatre buts lors de trois d’entre eux.Monza a créé l’une des plus grosses surprises de la journée précédente en battant 2-0 Côme, participant à la Ligue des champions et cinquième de Serie A, pour porter à quatre points son avance sur la zone de relégation avant cette journée. Signe de sa meilleure forme, Monza a remporté deux de ses trois derniers matchs de Serie A (1d), soit autant de victoires que lors de ses 13 rencontres précédentes (2v, 1n, 10d). Il lui sera toutefois difficile de confirmer, puisque le club n’a plus remporté deux matchs consécutifs dans l’élite depuis mars 2024. À ses quatre défaites consécutives à l’extérieur s’ajoute un autre indicateur de ses difficultés en déplacement : Monza a encaissé 20 buts à l’extérieur en Serie A cette saison 2026/27, un total qui était le plus élevé du championnat avant cette journée.Historique des confrontationsAprès avoir perdu ses deux premiers affrontements de Serie A contre Monza en 2022/23, la Juventus a remporté les quatre confrontations suivantes dans l’élite, en inscrivant exactement deux buts à chaque fois. Fait curieux, les trois affrontements de Serie A à l’Allianz Stadium se sont tous terminés sur le score de 2-0 (JUV : 2v, 1d).[image alt=\"Win Probability\" id=\"8ff1f9f8-9b24-4557-8a2e-a362cd6e3045\" credit-line=\"Opta by StatsPerform\" guid=\"05ab5b76-bea4-4563-9d16-b08aa4d0ddda\" original-width=\"1920\" original-height=\"1080\" /]Hot Stats et Séries en coursLa Juventus a inscrit 17 de ses 23 buts en championnat cette saison après la pause.La Juventus n’a encaissé qu’un seul but durant la première heure de ses matchs de championnat à domicile.Onze des 14 matchs de championnat de Monza cette saison ont produit plus de 2,5 buts.Avant cette journée, Monza avait encaissé à l’extérieur 11 buts en première période, co-record du championnat cette saison.Joueurs clés et joueurs absentsAprès avoir ouvert le score dès la première minute lors du match européen de milieu de semaine et contribué à quatre buts cette saison avec la Juventus (2b, 2pd), [a href=\"/joueur/ekhator-jeff/QopKhlIm/\" variant=\"link\"]Jeff Ekhator a désormais inscrit quatre de ses six derniers buts chez les professionnels avant la mi-temps. Le défenseur [a href=\"/joueur/mangas-ricardo/M1de6gJE/\" variant=\"link\"]Ricardo Mangas a déjà contribué à cinq buts de Monza en Serie A cette saison (2b, 3pd). Son équipe a remporté neuf des dix dernières apparitions lors desquelles il a marqué. La Juventus doit toujours composer sans le suspendu [a href=\"/joueur/kolo-muani-randal/WKBRZ6Y6/\" variant=\"link\"]Randal Kolo Muani, tandis que Monza a perdu [a href=\"/joueur/birindelli-samuele/lb7jSwtb/\" variant=\"link\"]Samuele Birindelli sur blessure.Consultez la fiche du match sur Flashscore pour les toutes dernières informations sur les équipes.Analyse des paris sportifsLa solidité défensive de la Juventus à domicile et les difficultés de Monza en début de match à l’extérieur laissent penser que la [a href=\"/match/football/juventus-C06aJvIB/monza-4YSMlwj7/cotes/?mid=AXyUYLNb\" variant=\"link\"]Juventus pourrait remporter la première mi-temps.Auteur : Tomáš VlasákTraduit à l'aide de l'IA",
-    "betting_analysis": "La solidité défensive de la Juventus à domicile et les difficultés de Monza en début de match à l’extérieur laissent penser que la [a href=\"/match/football/juventus-C06aJvIB/monza-4YSMlwj7/cotes/?mid=AXyUYLNb\" variant=\"link\"]Juventus pourrait remporter la première mi-temps.Auteur : Tomáš VlasákTraduit à l'aide de l'IA",
+    "preview_available": false,
+    "preview_full_text": "",
+    "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-14T07:41:32.668617+01:00",
+    "retrieved_at": "2026-12-15T04:59:23.063265+01:00",
     "home_team": "Juventus",
-    "away_team": "Monza",
-    "preview_first_seen_at": "2026-12-14T07:43:37.051016+01:00"
+    "away_team": "Monza"
   },
   {
     "sport": "football",
     "competition": "Saudi Pro League - Journée 16",
     "date": "2026-12-16",
-    "time_paris": "18:30",
+    "time_paris": "17:00",
     "participants": [
       "Al Fayha",
       "Al-Nassr"
@@ -2012,9 +948,427 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-14T07:41:35.415946+01:00",
+    "retrieved_at": "2026-12-15T04:59:25.781628+01:00",
     "home_team": "Al Fayha",
     "away_team": "Al-Nassr"
+  },
+  {
+    "sport": "hockey",
+    "competition": "Ligue Magnus - Journée 22",
+    "date": "2026-12-18",
+    "time_paris": "20:00",
+    "participants": [
+      "Rouen",
+      "Briancon"
+    ],
+    "mid": "tY3oQHbm",
+    "url": "https://www.flashscore.fr/match/hockey/briancon-p4oJOtWk/rouen-xYpMeMxS/",
+    "preview_available": false,
+    "preview_full_text": "",
+    "betting_analysis": "",
+    "odds": [],
+    "retrieved_at": "2026-12-15T04:59:27.938570+01:00",
+    "home_team": "Rouen",
+    "away_team": "Briancon"
+  },
+  {
+    "sport": "hockey",
+    "competition": "Ligue Magnus - Journée 22",
+    "date": "2026-12-18",
+    "time_paris": "20:00",
+    "participants": [
+      "Nice",
+      "Amiens"
+    ],
+    "mid": "lb7gOeTa",
+    "url": "https://www.flashscore.fr/match/hockey/amiens-QJ4nU28S/nice-AkAAP4QB/",
+    "preview_available": false,
+    "preview_full_text": "",
+    "betting_analysis": "",
+    "odds": [],
+    "retrieved_at": "2026-12-15T04:59:31.437049+01:00",
+    "home_team": "Nice",
+    "away_team": "Amiens"
+  },
+  {
+    "sport": "hockey",
+    "competition": "Coupe de France - Quarts de finale",
+    "date": "2026-12-16",
+    "time_paris": "21:15",
+    "participants": [
+      "Gap",
+      "Chamonix Mont-Blanc"
+    ],
+    "mid": "6NP7gmQq",
+    "url": "https://www.flashscore.fr/match/hockey/chamonix-mont-blanc-byLLnpOd/gap-2TtYxh3I/",
+    "preview_available": false,
+    "preview_full_text": "",
+    "betting_analysis": "",
+    "odds": [],
+    "retrieved_at": "2026-12-15T04:59:33.828040+01:00",
+    "home_team": "Gap",
+    "away_team": "Chamonix Mont-Blanc"
+  },
+  {
+    "sport": "hockey",
+    "competition": "Ligue Magnus - Journée 22",
+    "date": "2026-12-18",
+    "time_paris": "20:15",
+    "participants": [
+      "Olympique de Marseille",
+      "Cergy-Pontoise"
+    ],
+    "mid": "AosErQEE",
+    "url": "https://www.flashscore.fr/match/hockey/cergy-pontoise-CK87QfVF/marseille-nkohUngl/",
+    "preview_available": false,
+    "preview_full_text": "",
+    "betting_analysis": "",
+    "odds": [],
+    "retrieved_at": "2026-12-15T04:59:37.196234+01:00",
+    "home_team": "Olympique de Marseille",
+    "away_team": "Cergy-Pontoise"
+  },
+  {
+    "sport": "hockey",
+    "competition": "Ligue Magnus - Journée 22",
+    "date": "2026-12-18",
+    "time_paris": "20:15",
+    "participants": [
+      "Girondins de Bordeaux",
+      "Anglet"
+    ],
+    "mid": "dOA1MZcC",
+    "url": "https://www.flashscore.fr/match/hockey/anglet-t4PXVott/bordeaux-n9V6xiyI/",
+    "preview_available": false,
+    "preview_full_text": "",
+    "betting_analysis": "",
+    "odds": [],
+    "retrieved_at": "2026-12-15T04:59:39.917661+01:00",
+    "home_team": "Girondins de Bordeaux",
+    "away_team": "Anglet"
+  },
+  {
+    "sport": "hockey",
+    "competition": "Ligue Magnus - Journée 22",
+    "date": "2026-12-18",
+    "time_paris": "20:30",
+    "participants": [
+      "Angers",
+      "Grenoble"
+    ],
+    "mid": "xrnKMrhe",
+    "url": "https://www.flashscore.fr/match/hockey/angers-2udEPMGq/grenoble-fas8xYmC/",
+    "preview_available": false,
+    "preview_full_text": "",
+    "betting_analysis": "",
+    "odds": [],
+    "retrieved_at": "2026-12-15T04:59:43.318551+01:00",
+    "home_team": "Angers",
+    "away_team": "Grenoble"
+  },
+  {
+    "sport": "hockey",
+    "competition": "Ligue Magnus - Journée 23",
+    "date": "2026-12-20",
+    "time_paris": "16:30",
+    "participants": [
+      "Angers",
+      "Briancon"
+    ],
+    "mid": "Qu0YzZC5",
+    "url": "https://www.flashscore.fr/match/hockey/angers-2udEPMGq/briancon-p4oJOtWk/",
+    "preview_available": false,
+    "preview_full_text": "",
+    "betting_analysis": "",
+    "odds": [],
+    "retrieved_at": "2026-12-15T04:59:46.282672+01:00",
+    "home_team": "Angers",
+    "away_team": "Briancon"
+  },
+  {
+    "sport": "hockey",
+    "competition": "Ligue Magnus - Journée 23",
+    "date": "2026-12-20",
+    "time_paris": "18:00",
+    "participants": [
+      "Rouen",
+      "Cergy-Pontoise"
+    ],
+    "mid": "Uy99KDSO",
+    "url": "https://www.flashscore.fr/match/hockey/cergy-pontoise-CK87QfVF/rouen-xYpMeMxS/",
+    "preview_available": false,
+    "preview_full_text": "",
+    "betting_analysis": "",
+    "odds": [],
+    "retrieved_at": "2026-12-15T04:59:48.841248+01:00",
+    "home_team": "Rouen",
+    "away_team": "Cergy-Pontoise"
+  },
+  {
+    "sport": "hockey",
+    "competition": "Ligue Magnus - Journée 23",
+    "date": "2026-12-20",
+    "time_paris": "18:00",
+    "participants": [
+      "Nice",
+      "Anglet"
+    ],
+    "mid": "Y53tZCsI",
+    "url": "https://www.flashscore.fr/match/hockey/anglet-t4PXVott/nice-AkAAP4QB/",
+    "preview_available": false,
+    "preview_full_text": "",
+    "betting_analysis": "",
+    "odds": [],
+    "retrieved_at": "2026-12-15T04:59:52.223872+01:00",
+    "home_team": "Nice",
+    "away_team": "Anglet"
+  },
+  {
+    "sport": "hockey",
+    "competition": "Ligue Magnus - Journée 23",
+    "date": "2026-12-20",
+    "time_paris": "18:15",
+    "participants": [
+      "Grenoble",
+      "Amiens"
+    ],
+    "mid": "hS1Qxerg",
+    "url": "https://www.flashscore.fr/match/hockey/amiens-QJ4nU28S/grenoble-fas8xYmC/",
+    "preview_available": false,
+    "preview_full_text": "",
+    "betting_analysis": "",
+    "odds": [],
+    "retrieved_at": "2026-12-15T04:59:54.997427+01:00",
+    "home_team": "Grenoble",
+    "away_team": "Amiens"
+  },
+  {
+    "sport": "hockey",
+    "competition": "Ligue Magnus - Journée 23",
+    "date": "2026-12-20",
+    "time_paris": "18:30",
+    "participants": [
+      "Gap",
+      "Olympique de Marseille"
+    ],
+    "mid": "p2bIvHDt",
+    "url": "https://www.flashscore.fr/match/hockey/gap-2TtYxh3I/marseille-nkohUngl/",
+    "preview_available": false,
+    "preview_full_text": "",
+    "betting_analysis": "",
+    "odds": [],
+    "retrieved_at": "2026-12-15T04:59:58.186154+01:00",
+    "home_team": "Gap",
+    "away_team": "Olympique de Marseille"
+  },
+  {
+    "sport": "hockey",
+    "competition": "Ligue Magnus - Journée 23",
+    "date": "2026-12-20",
+    "time_paris": "20:05",
+    "participants": [
+      "Chamonix Mont-Blanc",
+      "Girondins de Bordeaux"
+    ],
+    "mid": "v36lXjCU",
+    "url": "https://www.flashscore.fr/match/hockey/bordeaux-n9V6xiyI/chamonix-mont-blanc-byLLnpOd/",
+    "preview_available": false,
+    "preview_full_text": "",
+    "betting_analysis": "",
+    "odds": [],
+    "retrieved_at": "2026-12-15T05:00:01.689581+01:00",
+    "home_team": "Chamonix Mont-Blanc",
+    "away_team": "Girondins de Bordeaux"
+  },
+  {
+    "sport": "hockey",
+    "competition": "Ligue Magnus - Journée 24",
+    "date": "2026-12-22",
+    "time_paris": "20:00",
+    "participants": [
+      "Briancon",
+      "Nice"
+    ],
+    "mid": "A5mEmCdB",
+    "url": "https://www.flashscore.fr/match/hockey/briancon-p4oJOtWk/nice-AkAAP4QB/",
+    "preview_available": false,
+    "preview_full_text": "",
+    "betting_analysis": "",
+    "odds": [],
+    "retrieved_at": "2026-12-15T05:00:04.798273+01:00",
+    "home_team": "Briancon",
+    "away_team": "Nice"
+  },
+  {
+    "sport": "hockey",
+    "competition": "Ligue Magnus - Journée 24",
+    "date": "2026-12-22",
+    "time_paris": "20:15",
+    "participants": [
+      "Girondins de Bordeaux",
+      "Rouen"
+    ],
+    "mid": "fFtbifcn",
+    "url": "https://www.flashscore.fr/match/hockey/bordeaux-n9V6xiyI/rouen-xYpMeMxS/",
+    "preview_available": false,
+    "preview_full_text": "",
+    "betting_analysis": "",
+    "odds": [],
+    "retrieved_at": "2026-12-15T05:00:08.592815+01:00",
+    "home_team": "Girondins de Bordeaux",
+    "away_team": "Rouen"
+  },
+  {
+    "sport": "hockey",
+    "competition": "Ligue Magnus - Journée 24",
+    "date": "2026-12-22",
+    "time_paris": "20:15",
+    "participants": [
+      "Amiens",
+      "Angers"
+    ],
+    "mid": "rJoMojRN",
+    "url": "https://www.flashscore.fr/match/hockey/amiens-QJ4nU28S/angers-2udEPMGq/",
+    "preview_available": false,
+    "preview_full_text": "",
+    "betting_analysis": "",
+    "odds": [],
+    "retrieved_at": "2026-12-15T05:00:12.044805+01:00",
+    "home_team": "Amiens",
+    "away_team": "Angers"
+  },
+  {
+    "sport": "hockey",
+    "competition": "Ligue Magnus - Journée 24",
+    "date": "2026-12-22",
+    "time_paris": "20:15",
+    "participants": [
+      "Olympique de Marseille",
+      "Grenoble"
+    ],
+    "mid": "hhXitUlo",
+    "url": "https://www.flashscore.fr/match/hockey/grenoble-fas8xYmC/marseille-nkohUngl/",
+    "preview_available": false,
+    "preview_full_text": "",
+    "betting_analysis": "",
+    "odds": [],
+    "retrieved_at": "2026-12-15T05:00:15.071110+01:00",
+    "home_team": "Olympique de Marseille",
+    "away_team": "Grenoble"
+  },
+  {
+    "sport": "hockey",
+    "competition": "Ligue Magnus - Journée 24",
+    "date": "2026-12-22",
+    "time_paris": "20:30",
+    "participants": [
+      "Anglet",
+      "Chamonix Mont-Blanc"
+    ],
+    "mid": "2up6kYRb",
+    "url": "https://www.flashscore.fr/match/hockey/anglet-t4PXVott/chamonix-mont-blanc-byLLnpOd/",
+    "preview_available": false,
+    "preview_full_text": "",
+    "betting_analysis": "",
+    "odds": [],
+    "retrieved_at": "2026-12-15T05:00:17.684509+01:00",
+    "home_team": "Anglet",
+    "away_team": "Chamonix Mont-Blanc"
+  },
+  {
+    "sport": "hockey",
+    "competition": "Ligue Magnus - Journée 24",
+    "date": "2026-12-22",
+    "time_paris": "20:30",
+    "participants": [
+      "Cergy-Pontoise",
+      "Gap"
+    ],
+    "mid": "KbPw4Xth",
+    "url": "https://www.flashscore.fr/match/hockey/cergy-pontoise-CK87QfVF/gap-2TtYxh3I/",
+    "preview_available": false,
+    "preview_full_text": "",
+    "betting_analysis": "",
+    "odds": [],
+    "retrieved_at": "2026-12-15T05:00:21.349937+01:00",
+    "home_team": "Cergy-Pontoise",
+    "away_team": "Gap"
+  },
+  {
+    "sport": "hockey",
+    "competition": "NHL",
+    "date": "2026-12-19",
+    "time_paris": "01:30",
+    "participants": [
+      "Buffalo Sabres",
+      "Montréal Canadiens"
+    ],
+    "mid": "SlUahFzS",
+    "url": "https://www.flashscore.fr/match/hockey/buffalo-sabres-UobjtMIP/montreal-canadiens-nu2G7VWc/",
+    "preview_available": false,
+    "preview_full_text": "",
+    "betting_analysis": "",
+    "odds": [],
+    "retrieved_at": "2026-12-15T05:00:24.549693+01:00",
+    "home_team": "Buffalo Sabres",
+    "away_team": "Montréal Canadiens"
+  },
+  {
+    "sport": "hockey",
+    "competition": "NHL",
+    "date": "2026-12-16",
+    "time_paris": "01:00",
+    "participants": [
+      "Columbus Blue Jackets",
+      "Carolina Hurricanes"
+    ],
+    "mid": "Od51hajI",
+    "url": "https://www.flashscore.fr/match/hockey/carolina-hurricanes-Sx0gl0tm/columbus-blue-jackets-0vCzmbQ5/",
+    "preview_available": false,
+    "preview_full_text": "",
+    "betting_analysis": "",
+    "odds": [],
+    "retrieved_at": "2026-12-15T05:00:27.621762+01:00",
+    "home_team": "Columbus Blue Jackets",
+    "away_team": "Carolina Hurricanes"
+  },
+  {
+    "sport": "hockey",
+    "competition": "NHL",
+    "date": "2026-12-16",
+    "time_paris": "01:00",
+    "participants": [
+      "Boston Bruins",
+      "Florida Panthers"
+    ],
+    "mid": "ngkSjnFD",
+    "url": "https://www.flashscore.fr/match/hockey/boston-bruins-jeans23J/florida-panthers-fc1eq8Pp/",
+    "preview_available": false,
+    "preview_full_text": "",
+    "betting_analysis": "",
+    "odds": [],
+    "retrieved_at": "2026-12-15T05:00:30.909064+01:00",
+    "home_team": "Boston Bruins",
+    "away_team": "Florida Panthers"
+  },
+  {
+    "sport": "hockey",
+    "competition": "NHL",
+    "date": "2026-12-16",
+    "time_paris": "01:00",
+    "participants": [
+      "Pittsburgh Penguins",
+      "Tampa Bay Lightning"
+    ],
+    "mid": "jq7gfLL5",
+    "url": "https://www.flashscore.fr/match/hockey/pittsburgh-penguins-AkN0nWU6/tampa-bay-lightning-YVE3zk1c/",
+    "preview_available": false,
+    "preview_full_text": "",
+    "betting_analysis": "",
+    "odds": [],
+    "retrieved_at": "2026-12-15T05:00:34.371740+01:00",
+    "home_team": "Pittsburgh Penguins",
+    "away_team": "Tampa Bay Lightning"
   },
   {
     "sport": "hockey",
@@ -2031,9 +1385,47 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-14T07:42:33.697312+01:00",
+    "retrieved_at": "2026-12-15T05:00:37.427310+01:00",
     "home_team": "Toronto Maple Leafs",
     "away_team": "Tampa Bay Lightning"
+  },
+  {
+    "sport": "hockey",
+    "competition": "NHL",
+    "date": "2026-12-19",
+    "time_paris": "03:00",
+    "participants": [
+      "Colorado Avalanche",
+      "Carolina Hurricanes"
+    ],
+    "mid": "8n2V8uhd",
+    "url": "https://www.flashscore.fr/match/hockey/carolina-hurricanes-Sx0gl0tm/colorado-avalanche-hACAnvBa/",
+    "preview_available": false,
+    "preview_full_text": "",
+    "betting_analysis": "",
+    "odds": [],
+    "retrieved_at": "2026-12-15T05:00:41.375251+01:00",
+    "home_team": "Colorado Avalanche",
+    "away_team": "Carolina Hurricanes"
+  },
+  {
+    "sport": "hockey",
+    "competition": "NHL",
+    "date": "2026-12-15",
+    "time_paris": "04:11",
+    "participants": [
+      "Montréal Canadiens",
+      "Edmonton Oilers"
+    ],
+    "mid": "rLIy2phI",
+    "url": "https://www.flashscore.fr/match/hockey/edmonton-oilers-Mg0qoxeI/montreal-canadiens-nu2G7VWc/",
+    "preview_available": false,
+    "preview_full_text": "",
+    "betting_analysis": "",
+    "odds": [],
+    "retrieved_at": "2026-12-15T05:00:44.335351+01:00",
+    "home_team": "Montréal Canadiens",
+    "away_team": "Edmonton Oilers"
   },
   {
     "sport": "hockey",
@@ -2050,7 +1442,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-14T07:42:41.014552+01:00",
+    "retrieved_at": "2026-12-15T05:00:47.099631+01:00",
     "home_team": "Minnesota Wild",
     "away_team": "Montréal Canadiens"
   },
@@ -2069,9 +1461,123 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-14T07:42:43.402630+01:00",
+    "retrieved_at": "2026-12-15T05:00:50.812533+01:00",
     "home_team": "Detroit Red Wings",
     "away_team": "Tampa Bay Lightning"
+  },
+  {
+    "sport": "hockey",
+    "competition": "NHL",
+    "date": "2026-12-16",
+    "time_paris": "01:00",
+    "participants": [
+      "New Jersey Devils",
+      "New York Rangers"
+    ],
+    "mid": "pn4odsig",
+    "url": "https://www.flashscore.fr/match/hockey/new-jersey-devils-Kh0O591A/new-york-rangers-O4zxeyWN/",
+    "preview_available": false,
+    "preview_full_text": "",
+    "betting_analysis": "",
+    "odds": [],
+    "retrieved_at": "2026-12-15T05:00:54.031575+01:00",
+    "home_team": "New Jersey Devils",
+    "away_team": "New York Rangers"
+  },
+  {
+    "sport": "hockey",
+    "competition": "NHL",
+    "date": "2026-12-14",
+    "time_paris": "22:44",
+    "participants": [
+      "Ottawa Senators",
+      "Buffalo Sabres"
+    ],
+    "mid": "zeFT36N5",
+    "url": "https://www.flashscore.fr/match/hockey/buffalo-sabres-UobjtMIP/ottawa-senators-noTCHmWM/",
+    "preview_available": false,
+    "preview_full_text": "",
+    "betting_analysis": "",
+    "odds": [],
+    "retrieved_at": "2026-12-15T05:00:56.848987+01:00",
+    "home_team": "Ottawa Senators",
+    "away_team": "Buffalo Sabres"
+  },
+  {
+    "sport": "hockey",
+    "competition": "NHL",
+    "date": "2026-12-15",
+    "time_paris": "03:56",
+    "participants": [
+      "Philadelphia Flyers",
+      "Florida Panthers"
+    ],
+    "mid": "61YCfUFl",
+    "url": "https://www.flashscore.fr/match/hockey/florida-panthers-fc1eq8Pp/philadelphia-flyers-QySGG7oT/",
+    "preview_available": false,
+    "preview_full_text": "",
+    "betting_analysis": "",
+    "odds": [],
+    "retrieved_at": "2026-12-15T05:01:00.706196+01:00",
+    "home_team": "Philadelphia Flyers",
+    "away_team": "Florida Panthers"
+  },
+  {
+    "sport": "hockey",
+    "competition": "NHL",
+    "date": "2026-12-19",
+    "time_paris": "18:00",
+    "participants": [
+      "New Jersey Devils",
+      "Boston Bruins"
+    ],
+    "mid": "6whPUMEF",
+    "url": "https://www.flashscore.fr/match/hockey/boston-bruins-jeans23J/new-jersey-devils-Kh0O591A/",
+    "preview_available": false,
+    "preview_full_text": "",
+    "betting_analysis": "",
+    "odds": [],
+    "retrieved_at": "2026-12-15T05:01:04.257890+01:00",
+    "home_team": "New Jersey Devils",
+    "away_team": "Boston Bruins"
+  },
+  {
+    "sport": "hockey",
+    "competition": "NHL",
+    "date": "2026-12-17",
+    "time_paris": "01:30",
+    "participants": [
+      "Philadelphia Flyers",
+      "New York Rangers"
+    ],
+    "mid": "rqXWj7WA",
+    "url": "https://www.flashscore.fr/match/hockey/new-york-rangers-O4zxeyWN/philadelphia-flyers-QySGG7oT/",
+    "preview_available": false,
+    "preview_full_text": "",
+    "betting_analysis": "",
+    "odds": [],
+    "retrieved_at": "2026-12-15T05:01:07.718676+01:00",
+    "home_team": "Philadelphia Flyers",
+    "away_team": "New York Rangers"
+  },
+  {
+    "sport": "hockey",
+    "competition": "NHL",
+    "date": "2026-12-18",
+    "time_paris": "01:30",
+    "participants": [
+      "New Jersey Devils",
+      "Toronto Maple Leafs"
+    ],
+    "mid": "nBSqdcy3",
+    "url": "https://www.flashscore.fr/match/hockey/new-jersey-devils-Kh0O591A/toronto-maple-leafs-ShE7Z8G3/",
+    "preview_available": false,
+    "preview_full_text": "",
+    "betting_analysis": "",
+    "odds": [],
+    "retrieved_at": "2026-12-15T05:01:10.360002+01:00",
+    "home_team": "New Jersey Devils",
+    "away_team": "Toronto Maple Leafs"
   },
   {
     "sport": "hockey",
@@ -2088,8 +1594,84 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-14T07:43:01.794918+01:00",
+    "retrieved_at": "2026-12-15T05:01:13.343026+01:00",
     "home_team": "Boston Bruins",
     "away_team": "Philadelphia Flyers"
+  },
+  {
+    "sport": "hockey",
+    "competition": "NHL",
+    "date": "2026-12-18",
+    "time_paris": "03:00",
+    "participants": [
+      "Utah Mammoth",
+      "Carolina Hurricanes"
+    ],
+    "mid": "IFOkd28j",
+    "url": "https://www.flashscore.fr/match/hockey/carolina-hurricanes-Sx0gl0tm/utah-mammoth-hnwxhtVp/",
+    "preview_available": false,
+    "preview_full_text": "",
+    "betting_analysis": "",
+    "odds": [],
+    "retrieved_at": "2026-12-15T05:01:16.468295+01:00",
+    "home_team": "Utah Mammoth",
+    "away_team": "Carolina Hurricanes"
+  },
+  {
+    "sport": "hockey",
+    "competition": "NHL",
+    "date": "2026-12-18",
+    "time_paris": "01:00",
+    "participants": [
+      "Washington Capitals",
+      "Detroit Red Wings"
+    ],
+    "mid": "v7UB3pGG",
+    "url": "https://www.flashscore.fr/match/hockey/detroit-red-wings-dnJdmCF0/washington-capitals-UND9nmoG/",
+    "preview_available": false,
+    "preview_full_text": "",
+    "betting_analysis": "",
+    "odds": [],
+    "retrieved_at": "2026-12-15T05:01:19.199426+01:00",
+    "home_team": "Washington Capitals",
+    "away_team": "Detroit Red Wings"
+  },
+  {
+    "sport": "hockey",
+    "competition": "NHL",
+    "date": "2026-12-16",
+    "time_paris": "02:00",
+    "participants": [
+      "Minnesota Wild",
+      "Toronto Maple Leafs"
+    ],
+    "mid": "21FIhOUA",
+    "url": "https://www.flashscore.fr/match/hockey/minnesota-wild-j9Ck7BHi/toronto-maple-leafs-ShE7Z8G3/",
+    "preview_available": false,
+    "preview_full_text": "",
+    "betting_analysis": "",
+    "odds": [],
+    "retrieved_at": "2026-12-15T05:01:22.659904+01:00",
+    "home_team": "Minnesota Wild",
+    "away_team": "Toronto Maple Leafs"
+  },
+  {
+    "sport": "hockey",
+    "competition": "NHL",
+    "date": "2026-12-16",
+    "time_paris": "03:30",
+    "participants": [
+      "Dallas Stars",
+      "Washington Capitals"
+    ],
+    "mid": "dSYOhT1b",
+    "url": "https://www.flashscore.fr/match/hockey/dallas-stars-vVAvnIuC/washington-capitals-UND9nmoG/",
+    "preview_available": false,
+    "preview_full_text": "",
+    "betting_analysis": "",
+    "odds": [],
+    "retrieved_at": "2026-12-15T05:01:25.298325+01:00",
+    "home_team": "Dallas Stars",
+    "away_team": "Washington Capitals"
   }
 ]
