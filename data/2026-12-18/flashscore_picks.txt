@@ -34,7 +34,7 @@ URL: https://www.flashscore.fr/match/tennis/gadamauri-buvaysar-QX3MNSXf/svyatosl
 URL: https://www.flashscore.fr/match/tennis/sanchez-quilez-alejo-KG5iw4Ad/travaglia-stefano-KAYoXgme/
 ---
 
-19:30 | TENNIS | Juan Pablo Ficovich - Luis Carlos Alvarez Valdes
+21:14 | TENNIS | Juan Pablo Ficovich - Luis Carlos Alvarez Valdes
 URL: https://www.flashscore.fr/match/tennis/alvarez-valdes-luis-carlos-SCDsnAHu/ficovich-juan-pablo-WpchB57t/
 ---
 
@@ -42,7 +42,7 @@ URL: https://www.flashscore.fr/match/tennis/alvarez-valdes-luis-carlos-SCDsnAHu/
 URL: https://www.flashscore.fr/match/tennis/ahouda-walid-EeytJKyP/gakhov-ivan-KWlcYfH2/
 ---
 
-18:21 | TENNIS | Pedro Boscardin Dias - Nicolas Kicker
+20:12 | TENNIS | Pedro Boscardin Dias - Nicolas Kicker
 URL: https://www.flashscore.fr/match/tennis/boscardin-dias-pedro-4vuKo3sT/kicker-nicolas-SATGSBer/
 ---
 
@@ -50,7 +50,7 @@ URL: https://www.flashscore.fr/match/tennis/boscardin-dias-pedro-4vuKo3sT/kicker
 URL: https://www.flashscore.fr/match/tennis/cox-nathan-jcgbcvdm/nagel-arthur-6eO0SM8J/
 ---
 
-18:21 | TENNIS | Alvaro Guillen Meza - Santiago Rodriguez Taverna
+20:25 | TENNIS | Alvaro Guillen Meza - Santiago Rodriguez Taverna
 URL: https://www.flashscore.fr/match/tennis/guillen-meza-alvaro-6HCUWrxA/rodriguez-taverna-santiago-j96bbAfd/
 ---
 
@@ -58,7 +58,7 @@ URL: https://www.flashscore.fr/match/tennis/guillen-meza-alvaro-6HCUWrxA/rodrigu
 URL: https://www.flashscore.fr/match/tennis/de-la-fuente-santiago-xMEO3dkb/fontes-damorim-francisco-nVeemGN8/
 ---
 
-18:45 | TENNIS | Oriol Roca Batalla - Eduardo Ribeiro
+21:03 | TENNIS | Oriol Roca Batalla - Eduardo Ribeiro
 URL: https://www.flashscore.fr/match/tennis/ribeiro-eduardo-ObAxbvT5/roca-batalla-oriol-Auos4BEK/
 ---
 
@@ -118,7 +118,7 @@ URL: https://www.flashscore.fr/match/football/liverpool-lId4TMwf/tottenham-UDg08
 URL: https://www.flashscore.fr/match/football/psg-CjhkPw0k/saint-pierre-milizac-WzMgGG5L/
 ---
 
-20:30 | FOOTBALL | Bayern Munich - Werder Brême
+21:35 | FOOTBALL | Bayern Munich - Werder Brême
 Flashscore conclusion:
 Compte tenu de la tendance du Bayern à trouver la faille avant la pause, on voit bien [a href="/match/football/bayern-munich-nVp0wiqd/werder-breme-Ig1f1fy3/cotes/?mid=S4nVFjld" variant="link"]les locaux marquer avant la mi-temps et s'imposer ici.Auteur : Alex BowmerTraduit à l'aide de l'IA
 URL: https://www.flashscore.fr/match/football/bayern-nVp0wiqd/bremen-Ig1f1fy3/
@@ -178,7 +178,7 @@ Forest n'a pas marqué lors de cinq de ses sept matchs de championnat à domicil
 URL: https://www.flashscore.fr/match/football/everton-KluSTr9s/nottingham-UsushcZr/
 ---
 
-20:45 | FOOTBALL | Lecce - Inter
+21:33 | FOOTBALL | Lecce - Inter
 Flashscore conclusion:
 La domination de l’Inter dans les affrontements pourrait se poursuivre. Une [a href="/match/football/inter-Iw7eKK25/lecce-G8lYsMgU/cotes/?mid=4ShjojDL" variant="link"]victoire de l’Inter à l’extérieur sans encaisser de but semble probable ici.Auteur : Sridhar BhamidiTraduit à l'aide de l'IA
 URL: https://www.flashscore.fr/match/football/inter-Iw7eKK25/lecce-G8lYsMgU/
@@ -238,7 +238,7 @@ URL: https://www.flashscore.fr/match/football/monaco-2PIvr8o4/riviera-lpWVYCbr/
 URL: https://www.flashscore.fr/match/football/lens-IBmris38/reipertswiller-4QnFmjdE/
 ---
 
-19:02 | FOOTBALL | OGC Nice - Toulouse
+19:51 | FOOTBALL | OGC Nice - Toulouse
 URL: https://www.flashscore.fr/match/football/nice-YagoQJpq/toulouse-MLmY2yB1/
 ---
 
@@ -246,7 +246,7 @@ URL: https://www.flashscore.fr/match/football/nice-YagoQJpq/toulouse-MLmY2yB1/
 URL: https://www.flashscore.fr/match/hockey/briancon-p4oJOtWk/rouen-xYpMeMxS/
 ---
 
-20:00 | HOCKEY | Nice - Amiens
+21:34 | HOCKEY | Nice - Amiens
 URL: https://www.flashscore.fr/match/hockey/amiens-QJ4nU28S/nice-AkAAP4QB/
 ---
 
@@ -258,7 +258,7 @@ URL: https://www.flashscore.fr/match/hockey/chamonix-mont-blanc-byLLnpOd/gap-2Tt
 URL: https://www.flashscore.fr/match/hockey/cergy-pontoise-CK87QfVF/marseille-nkohUngl/
 ---
 
-20:15 | HOCKEY | Girondins de Bordeaux - Anglet
+20:14 | HOCKEY | Girondins de Bordeaux - Anglet
 URL: https://www.flashscore.fr/match/hockey/anglet-t4PXVott/bordeaux-n9V6xiyI/
 ---
 
@@ -396,5 +396,37 @@ URL: https://www.flashscore.fr/match/hockey/st-louis-blues-KSAayVoi/tampa-bay-li
 
 17:00 | FOOTBALL | Stade Brestois - Olympique de Marseille
 URL: https://www.flashscore.fr/match/football/brest-Cr4VGaUl/marseille-SblU3Hee/
+---
+
+21:00 | FOOTBALL | FC Lorient - AJ Auxerre
+URL: https://www.flashscore.fr/match/football/auxerre-MTLr36WA/lorient-jgNAYRGi/
+---
+
+21:00 | FOOTBALL | AS Monaco - OGC Nice
+URL: https://www.flashscore.fr/match/football/monaco-2PIvr8o4/nice-YagoQJpq/
+---
+
+21:00 | FOOTBALL | Toulouse - SCO Angers
+URL: https://www.flashscore.fr/match/football/angers-SAlF91iL/toulouse-MLmY2yB1/
+---
+
+21:00 | FOOTBALL | ESTAC - Stade Rennais
+URL: https://www.flashscore.fr/match/football/rennes-d2nnj1IE/troyes-fsfAHubD/
+---
+
+20:00 | HOCKEY | Rouen - Gap
+URL: https://www.flashscore.fr/match/hockey/gap-2TtYxh3I/rouen-xYpMeMxS/
+---
+
+20:05 | HOCKEY | Chamonix Mont-Blanc - Briancon
+URL: https://www.flashscore.fr/match/hockey/briancon-p4oJOtWk/chamonix-mont-blanc-byLLnpOd/
+---
+
+20:15 | HOCKEY | Grenoble - Cergy-Pontoise
+URL: https://www.flashscore.fr/match/hockey/cergy-pontoise-CK87QfVF/grenoble-fas8xYmC/
+---
+
+20:30 | HOCKEY | Angers - Olympique de Marseille
+URL: https://www.flashscore.fr/match/hockey/angers-2udEPMGq/marseille-nkohUngl/
 ---
 
