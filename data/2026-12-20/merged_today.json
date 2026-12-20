@@ -1,0 +1,1352 @@
+[
+  {
+    "match_date": "2026-12-20",
+    "match_time_paris": "06:00",
+    "home_team_rb": "Sunderland",
+    "away_team_rb": "Crystal Palace",
+    "home_team_fs": "Sunderland",
+    "away_team_fs": "Crystal Palace",
+    "competition_fs": "Premier League - Journée 16",
+    "league_rb": "England: English Premier League",
+    "match_status": "MATCHED",
+    "flashscore_mid": "8UWzkmFk",
+    "ratingbet_slug": "crystal-palace-vs-sunderland",
+    "flashscore_preview_available": true,
+    "ratingbet_probs": {
+      "W1_pct": 38,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": null,
+      "btts_yes_pct": 43
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": "Après s’être imposé face à ce même club en quarts de finale de la Coupe Carabao en milieu de semaine, [a href=\"/equipe/crystal-palace/AovF1Mia/\" variant=\"link\"]Crystal Palace cherche à infliger une no"
+  },
+  {
+    "match_date": "2026-12-20",
+    "match_time_paris": "06:00",
+    "home_team_rb": "Nottingham Forest",
+    "away_team_rb": "Everton",
+    "home_team_fs": "Nottingham Forest",
+    "away_team_fs": "Everton",
+    "competition_fs": "Premier League - Journée 16",
+    "league_rb": "England: English Premier League",
+    "match_status": "MATCHED",
+    "flashscore_mid": "4b537eVG",
+    "ratingbet_slug": "everton-vs-nottingham-forest",
+    "flashscore_preview_available": true,
+    "ratingbet_probs": {
+      "W1_pct": 47,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": null,
+      "btts_yes_pct": 50
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": "Deux équipes en quête de victoires en Premier League s’affrontent : [a href=\"/equipe/nottingham/UsushcZr/\" variant=\"link\"]Nottingham Forest cherche à mettre fin à une série de matchs nuls, tandis qu’["
+  },
+  {
+    "match_date": "2026-12-20",
+    "match_time_paris": "06:00",
+    "home_team_rb": "Brighton",
+    "away_team_rb": "Ipswich",
+    "home_team_fs": "Brighton",
+    "away_team_fs": "Ipswich",
+    "competition_fs": "Premier League - Journée 16",
+    "league_rb": "England: English Premier League",
+    "match_status": "MATCHED",
+    "flashscore_mid": "ERRNfIoB",
+    "ratingbet_slug": "brighton-vs-ipswich",
+    "flashscore_preview_available": true,
+    "ratingbet_probs": {
+      "W1_pct": 64,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 57,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": "[a href=\"/equipe/brighton/2XrRecc3/\" variant=\"link\"]Brighton cherchera à se relancer dans la course au titre de Premier League pendant les fêtes en prenant le meilleur à domicile sur une équipe d’[a h"
+  },
+  {
+    "match_date": "2026-12-20",
+    "match_time_paris": "08:30",
+    "home_team_rb": "Arsenal",
+    "away_team_rb": "Manchester United",
+    "home_team_fs": "Arsenal",
+    "away_team_fs": "Manchester Utd",
+    "competition_fs": "Premier League - Journée 16",
+    "league_rb": "England: English Premier League",
+    "match_status": "MATCHED",
+    "flashscore_mid": "byL7b0nn",
+    "ratingbet_slug": "arsenal-vs-manchester-united",
+    "flashscore_preview_available": true,
+    "ratingbet_probs": {
+      "W1_pct": 73,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 67,
+      "btts_yes_pct": 67
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": "Jamais dans l’histoire de la Premier League [a href=\"/equipe/arsenal/hA1Zm19f/\" variant=\"link\"]Arsenal et [a href=\"/equipe/manchester-utd/ppjDR086/\" variant=\"link\"]Manchester United n’ont été aussi él"
+  },
+  {
+    "match_date": "2026-12-20",
+    "match_time_paris": "07:15",
+    "home_team_rb": "Celta Vigo",
+    "away_team_rb": "Atletico Madrid",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Spain: LaLiga Spain",
+    "match_status": "AMBIGUOUS",
+    "flashscore_mid": null,
+    "ratingbet_slug": "atletico-madrid-vs-celta-vigo",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": null,
+      "X_pct": null,
+      "W2_pct": 53,
+      "over_25_pct": 43,
+      "btts_yes_pct": 53
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-20",
+    "match_time_paris": "09:30",
+    "home_team_rb": "Getafe",
+    "away_team_rb": "Levante",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Spain: LaLiga Spain",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "getafe-vs-levante-2",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 22,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": null,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-20",
+    "match_time_paris": "09:30",
+    "home_team_rb": "Deportivo Alaves",
+    "away_team_rb": "Elche",
+    "home_team_fs": "Alaves",
+    "away_team_fs": "Elche",
+    "competition_fs": "LaLiga - Journée 17",
+    "league_rb": "Spain: LaLiga Spain",
+    "match_status": "MATCHED",
+    "flashscore_mid": "ALiMWUjl",
+    "ratingbet_slug": "deportivo-alaves-2-vs-elche",
+    "flashscore_preview_available": true,
+    "ratingbet_probs": {
+      "W1_pct": 17,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 53,
+      "btts_yes_pct": 60
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": "[a href=\"/equipe/alaves/hxt57t2q/\" variant=\"link\"]Alavés tente de prolonger son impressionnante série d’invincibilité face à un [a href=\"/equipe/elche/4jl02tPF/\" variant=\"link\"]Elche qui cherche déses"
+  },
+  {
+    "match_date": "2026-12-20",
+    "match_time_paris": "12:00",
+    "home_team_rb": "Deportivo de A Coruna",
+    "away_team_rb": "Real Madrid",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Spain: LaLiga Spain",
+    "match_status": "AMBIGUOUS",
+    "flashscore_mid": null,
+    "ratingbet_slug": "deportivo-la-coruna-vs-real-madrid",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": null,
+      "X_pct": null,
+      "W2_pct": 87,
+      "over_25_pct": 68,
+      "btts_yes_pct": 73
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-20",
+    "match_time_paris": "06:30",
+    "home_team_rb": "Freiburg",
+    "away_team_rb": "VfB Stuttgart",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Germany: Bundesliga Germany",
+    "match_status": "AMBIGUOUS",
+    "flashscore_mid": null,
+    "ratingbet_slug": "freiburg-vs-vfb-stuttgart",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 67,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 60,
+      "btts_yes_pct": 63
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-20",
+    "match_time_paris": "08:30",
+    "home_team_rb": "Union Berlin",
+    "away_team_rb": "Hoffenheim",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Germany: Bundesliga Germany",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "hoffenheim-vs-union-berlin",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": null,
+      "X_pct": null,
+      "W2_pct": 53,
+      "over_25_pct": 67,
+      "btts_yes_pct": 67
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-20",
+    "match_time_paris": "10:30",
+    "home_team_rb": "Schalke 04",
+    "away_team_rb": "Borussia Moenchengladbach",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Germany: Bundesliga Germany",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "borussia-moenchengladbach-vs-schalke-04",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 46,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 53,
+      "btts_yes_pct": 53
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-20",
+    "match_time_paris": "06:00",
+    "home_team_rb": "Venezia",
+    "away_team_rb": "Monza",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Italy: Serie A Italy",
+    "match_status": "AMBIGUOUS",
+    "flashscore_mid": null,
+    "ratingbet_slug": "monza-vs-venezia",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 40,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 73,
+      "btts_yes_pct": 53
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-20",
+    "match_time_paris": "06:00",
+    "home_team_rb": "Torino",
+    "away_team_rb": "Cagliari",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Italy: Serie A Italy",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "cagliari-vs-torino",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 86,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": null,
+      "btts_yes_pct": 53
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-20",
+    "match_time_paris": "09:00",
+    "home_team_rb": "Genoa",
+    "away_team_rb": "Udinese",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Italy: Serie A Italy",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "genoa-vs-udinese",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 50,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": null,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-20",
+    "match_time_paris": "11:45",
+    "home_team_rb": "Atalanta",
+    "away_team_rb": "SSC Napoli",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Italy: Serie A Italy",
+    "match_status": "AMBIGUOUS",
+    "flashscore_mid": null,
+    "ratingbet_slug": "atalanta-vs-ssc-napoli",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 40,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 65,
+      "btts_yes_pct": 69
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-20",
+    "match_time_paris": "07:45",
+    "home_team_rb": "Go Ahead Eagles",
+    "away_team_rb": "Ajax",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Netherlands: Eredivisie Netherlands",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "ajax-vs-go-ahead-eagles",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": null,
+      "X_pct": null,
+      "W2_pct": 67,
+      "over_25_pct": 77,
+      "btts_yes_pct": 67
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-20",
+    "match_time_paris": "11:00",
+    "home_team_rb": "PSV Eindhoven",
+    "away_team_rb": "PEC Zwolle",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Netherlands: Eredivisie Netherlands",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "pec-zwolle-vs-psv-eindhoven",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 80,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 73,
+      "btts_yes_pct": 57
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-20",
+    "match_time_paris": "07:00",
+    "home_team_rb": "Olympiacos",
+    "away_team_rb": "Panetolikos",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Greece: Super League Greece",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "olympiacos-vs-panetolikos",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 73,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 83,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-20",
+    "match_time_paris": "07:30",
+    "home_team_rb": "Panathinaikos",
+    "away_team_rb": "Iraklis",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Greece: Super League Greece",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "iraklis-vs-panathinaikos",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 87,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 72,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-20",
+    "match_time_paris": "08:30",
+    "home_team_rb": "OFI Crete",
+    "away_team_rb": "Kalamata",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Greece: Super League Greece",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "kalamata-vs-ofi-crete",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 67,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": null,
+      "btts_yes_pct": 57
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-20",
+    "match_time_paris": "09:30",
+    "home_team_rb": "Aris Thessaloniki FC",
+    "away_team_rb": "AEK Athens",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Greece: Super League Greece",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "aek-athens-vs-aris-thessaloniki-fc",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": null,
+      "X_pct": null,
+      "W2_pct": 69,
+      "over_25_pct": 60,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-20",
+    "match_time_paris": "07:30",
+    "home_team_rb": "Nacional",
+    "away_team_rb": "Moreirense",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Portugal: Primeira Liga Portugal",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "moreirense-vs-nacional",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 33,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": null,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-20",
+    "match_time_paris": "10:00",
+    "home_team_rb": "Estrela da Amadora",
+    "away_team_rb": "Maritimo",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Portugal: Primeira Liga Portugal",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "estrela-da-amadora-vs-maritimo",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 44,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": null,
+      "btts_yes_pct": 67
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-20",
+    "match_time_paris": "12:30",
+    "home_team_rb": "Santa Clara",
+    "away_team_rb": "Vitoria de Guimaraes",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Portugal: Primeira Liga Portugal",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "santa-clara-vs-vitoria-de-guimaraes",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 47,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": null,
+      "btts_yes_pct": 37
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-20",
+    "match_time_paris": "07:00",
+    "home_team_rb": "St.Truiden",
+    "away_team_rb": "Kortrijk",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Belgium: Pro League Belgium",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "kortrijk-vs-st-truiden",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 80,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 57,
+      "btts_yes_pct": 57
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-20",
+    "match_time_paris": "09:30",
+    "home_team_rb": "Union St.Gilloise",
+    "away_team_rb": "Club Brugge",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Belgium: Pro League Belgium",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "club-bruges-vs-union-st-gilloise",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 56,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 77,
+      "btts_yes_pct": 57
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-20",
+    "match_time_paris": "10:15",
+    "home_team_rb": "Westerlo",
+    "away_team_rb": "Gent",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Belgium: Pro League Belgium",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "gent-vs-westerlo",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": null,
+      "X_pct": null,
+      "W2_pct": 47,
+      "over_25_pct": 53,
+      "btts_yes_pct": 53
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-20",
+    "match_time_paris": "09:30",
+    "home_team_rb": "Egnatia",
+    "away_team_rb": "FC Dinamo City",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Albania: Kategoria Superiore Albania",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 67,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": null,
+      "btts_yes_pct": 60
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-20",
+    "match_time_paris": "12:00",
+    "home_team_rb": "Arsenal Sarandi",
+    "away_team_rb": "CASD Camioneros",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Argentina: Primera B Metropolitana Argentina",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 47,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": null,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-20",
+    "match_time_paris": "07:00",
+    "home_team_rb": "Sporting Hasselt",
+    "away_team_rb": "KSC Lokeren",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Belgium: Challenger Pro League Belgium",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": null,
+      "X_pct": null,
+      "W2_pct": 54,
+      "over_25_pct": 57,
+      "btts_yes_pct": 65
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-20",
+    "match_time_paris": "10:15",
+    "home_team_rb": "K. Lierse SK",
+    "away_team_rb": "Genk U23",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Belgium: Challenger Pro League Belgium",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 50,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 57,
+      "btts_yes_pct": 63
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-20",
+    "match_time_paris": "06:30",
+    "home_team_rb": "Victoria United",
+    "away_team_rb": "Stade Renard",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Cameroon: Elite One Cameroon",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "stade-renard-vs-victoria-united",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 55,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 43,
+      "btts_yes_pct": 63
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-20",
+    "match_time_paris": "06:00",
+    "home_team_rb": "Dinamo Zagreb",
+    "away_team_rb": "Hajduk Split",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Croatia: HNL Croatia",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 73,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 63,
+      "btts_yes_pct": 47
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-20",
+    "match_time_paris": "07:00",
+    "home_team_rb": "Omonia Nicosia",
+    "away_team_rb": "Aris Limassol",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Cyprus: 1. Division Cyprus",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 67,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 60,
+      "btts_yes_pct": 57
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-20",
+    "match_time_paris": "09:00",
+    "home_team_rb": "AEL Limassol",
+    "away_team_rb": "APOEL Nicosia",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Cyprus: 1. Division Cyprus",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": null,
+      "X_pct": null,
+      "W2_pct": 60,
+      "over_25_pct": 50,
+      "btts_yes_pct": 60
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-20",
+    "match_time_paris": "04:30",
+    "home_team_rb": "PAEEK",
+    "away_team_rb": "Enosis Paralimni",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Cyprus: 2. Division Cyprus",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 90,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 57,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-20",
+    "match_time_paris": "06:00",
+    "home_team_rb": "Wealdstone",
+    "away_team_rb": "Barrow",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "England: National League England",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": null,
+      "X_pct": null,
+      "W2_pct": 38,
+      "over_25_pct": 60,
+      "btts_yes_pct": 53
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-20",
+    "match_time_paris": "08:00",
+    "home_team_rb": "Carlisle",
+    "away_team_rb": "Aldershot",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "England: National League England",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 73,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 63,
+      "btts_yes_pct": 63
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-20",
+    "match_time_paris": "06:00",
+    "home_team_rb": "West Ham United Women",
+    "away_team_rb": "Birmingham City Women",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "England: WSL England",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 51,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 66,
+      "btts_yes_pct": 57
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-20",
+    "match_time_paris": "06:00",
+    "home_team_rb": "Liverpool FC Women",
+    "away_team_rb": "Crystal Palace FC Women",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "England: WSL England",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 83,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 67,
+      "btts_yes_pct": 57
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-20",
+    "match_time_paris": "06:30",
+    "home_team_rb": "Manchester United Women",
+    "away_team_rb": "Tottenham Hotspur Women",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "England: WSL England",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 80,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 57,
+      "btts_yes_pct": 70
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-20",
+    "match_time_paris": "05:45",
+    "home_team_rb": "Paris FC",
+    "away_team_rb": "Sochaux",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "France: Coupe de France",
+    "match_status": "AMBIGUOUS",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 85,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 58,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-20",
+    "match_time_paris": "05:45",
+    "home_team_rb": "Valenciennes",
+    "away_team_rb": "Lille",
+    "home_team_fs": "Valenciennes",
+    "away_team_fs": "LOSC",
+    "competition_fs": "Coupe de France - 1/32 de finale",
+    "league_rb": "France: Coupe de France",
+    "match_status": "MATCHED",
+    "flashscore_mid": "dGvX3Oct",
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": null,
+      "X_pct": null,
+      "W2_pct": 58,
+      "over_25_pct": 51,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-20",
+    "match_time_paris": "05:45",
+    "home_team_rb": "Lyon",
+    "away_team_rb": "Nancy",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "France: Coupe de France",
+    "match_status": "AMBIGUOUS",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 71,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 47,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-20",
+    "match_time_paris": "05:45",
+    "home_team_rb": "Sable FC",
+    "away_team_rb": "Rennes",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "France: Coupe de France",
+    "match_status": "AMBIGUOUS",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": null,
+      "X_pct": null,
+      "W2_pct": 91,
+      "over_25_pct": 74,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-20",
+    "match_time_paris": "08:30",
+    "home_team_rb": "FC Fleury 91",
+    "away_team_rb": "Concarneau",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "France: Coupe de France",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 50,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": null,
+      "btts_yes_pct": 57
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-20",
+    "match_time_paris": "07:30",
+    "home_team_rb": "SC Verl",
+    "away_team_rb": "TSV Havelse",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Germany: 3. Liga Germany",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 57,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 67,
+      "btts_yes_pct": 70
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-20",
+    "match_time_paris": "10:30",
+    "home_team_rb": "Fortuna Duesseldorf",
+    "away_team_rb": "RW Essen",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Germany: 3. Liga Germany",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": null,
+      "X_pct": null,
+      "W2_pct": 53,
+      "over_25_pct": 50,
+      "btts_yes_pct": 50
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-20",
+    "match_time_paris": "07:00",
+    "home_team_rb": "Hamburger SV",
+    "away_team_rb": "Bayern Munich",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Germany: Frauen-Bundesliga",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": null,
+      "X_pct": null,
+      "W2_pct": 93,
+      "over_25_pct": 75,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-20",
+    "match_time_paris": "07:00",
+    "home_team_rb": "Young Apostles",
+    "away_team_rb": "Hearts of Oak",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Ghana: Premier League Ghana",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": null,
+      "X_pct": null,
+      "W2_pct": 39,
+      "over_25_pct": null,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  }
+]
