@@ -1,0 +1,2058 @@
+{
+  "fetched_at": "2026-12-22T01:15:50.560183+02:00",
+  "date": "2026-12-22",
+  "source_url": "https://ratingbet.com/math-predictions/2026-12-22/",
+  "match_count": 41,
+  "matches": [
+    {
+      "match_id": "academico-viseu-vs-braga",
+      "home_team": "Braga",
+      "away_team": "Academico Viseu",
+      "date": "2026-12-22",
+      "time_utc": "",
+      "time_paris": "13:45",
+      "league": "Portugal: Primeira Liga Portugal",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": 1.44,
+            "prob_pct": 47
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": 1.76,
+            "prob_pct": 44
+          },
+          "under": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "no": {
+            "odd": 1.8,
+            "prob_pct": 50
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "estoril-vs-sporting-cp",
+      "home_team": "Sporting CP",
+      "away_team": "Estoril",
+      "date": "2026-12-22",
+      "time_utc": "",
+      "time_paris": "15:45",
+      "league": "Portugal: Primeira Liga Portugal",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": 1.18,
+            "prob_pct": 67
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": 1.36,
+            "prob_pct": 69
+          },
+          "under": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": 1.83,
+            "prob_pct": 57
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "CR Belouizdad",
+      "away_team": "JS Kabylie",
+      "date": "2026-12-22",
+      "time_utc": "",
+      "time_paris": "14:00",
+      "league": "Algeria: Ligue 1 Algeria",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": 1.71,
+            "prob_pct": 67
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "under": {
+            "odd": 1.37,
+            "prob_pct": 63
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "no": {
+            "odd": 1.46,
+            "prob_pct": 60
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "Mansfield",
+      "away_team": "Leyton Orient",
+      "date": "2026-12-22",
+      "time_utc": "",
+      "time_paris": "14:45",
+      "league": "England: League One England",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": 2.03,
+            "prob_pct": 40
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": 1.61,
+            "prob_pct": 50
+          },
+          "under": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": 1.52,
+            "prob_pct": 47
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "Sumqayit",
+      "away_team": "FC Kapaz",
+      "date": "2026-12-22",
+      "time_utc": "",
+      "time_paris": "10:00",
+      "league": "Azerbaijan: Premier League Azerbaijan",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": 2.35,
+            "prob_pct": 64
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "under": {
+            "odd": 1.79,
+            "prob_pct": 50
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": 1.68,
+            "prob_pct": 50
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "asyut-petroleum-vs-enppi",
+      "home_team": "Asyut Petroleum",
+      "away_team": "Al Sharkeyah-ENPPI",
+      "date": "2026-12-22",
+      "time_utc": "",
+      "time_paris": "10:00",
+      "league": "Egypt: Premier League Egypt",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": 1.84,
+            "prob_pct": 49
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "under": {
+            "odd": 1.49,
+            "prob_pct": 53
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "no": {
+            "odd": 1.63,
+            "prob_pct": 51
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "abo-qir-semad-vs-wadi-degla-fc",
+      "home_team": "Abo Qir Semad",
+      "away_team": "Wadi Degla FC",
+      "date": "2026-12-22",
+      "time_utc": "",
+      "time_paris": "10:00",
+      "league": "Egypt: Premier League Egypt",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": 2.06,
+            "prob_pct": 40
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "under": {
+            "odd": 1.47,
+            "prob_pct": 74
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "no": {
+            "odd": 1.65,
+            "prob_pct": 48
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "al-mokawloon-al-arab-vs-ghazl-al-mehalla",
+      "home_team": "Ghazl Al Mahalla",
+      "away_team": "Al Mokawloon Al Arab",
+      "date": "2026-12-22",
+      "time_utc": "",
+      "time_paris": "13:00",
+      "league": "Egypt: Premier League Egypt",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": 2.34,
+            "prob_pct": 18
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "under": {
+            "odd": 1.32,
+            "prob_pct": 60
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "no": {
+            "odd": 1.53,
+            "prob_pct": 53
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "Taunton Town",
+      "away_team": "Frome Town",
+      "date": "2026-12-22",
+      "time_utc": "",
+      "time_paris": "14:45",
+      "league": "England: Northern Premier League England",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": 1.94,
+            "prob_pct": 40
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": 1.44,
+            "prob_pct": 67
+          },
+          "under": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": 1.42,
+            "prob_pct": 60
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "Wycombe",
+      "away_team": "Arsenal Academy",
+      "date": "2026-12-22",
+      "time_utc": "",
+      "time_paris": "14:00",
+      "league": "England: EFL Trophy England",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": 1.39,
+            "prob_pct": 86
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": 1.26,
+            "prob_pct": 83
+          },
+          "under": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": 1.4,
+            "prob_pct": 63
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "Luton",
+      "away_team": "Crystal Palace Academy",
+      "date": "2026-12-22",
+      "time_utc": "",
+      "time_paris": "14:00",
+      "league": "England: EFL Trophy England",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": 1.11,
+            "prob_pct": 81
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": 1.18,
+            "prob_pct": 71
+          },
+          "under": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": 1.61,
+            "prob_pct": 67
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "Barnet",
+      "away_team": "Leicester",
+      "date": "2026-12-22",
+      "time_utc": "",
+      "time_paris": "14:00",
+      "league": "England: EFL Trophy England",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": 1.68,
+            "prob_pct": 33
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": 1.38,
+            "prob_pct": 67
+          },
+          "under": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": 1.42,
+            "prob_pct": 63
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "Notts Co.",
+      "away_team": "Blackpool",
+      "date": "2026-12-22",
+      "time_utc": "",
+      "time_paris": "14:00",
+      "league": "England: EFL Trophy England",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": 1.86,
+            "prob_pct": 47
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": 1.52,
+            "prob_pct": 40
+          },
+          "under": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": 1.49,
+            "prob_pct": 43
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "Bengaluru FC",
+      "away_team": "Punjab FC",
+      "date": "2026-12-22",
+      "time_utc": "",
+      "time_paris": "06:30",
+      "league": "India: Super League India",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": 1.76,
+            "prob_pct": 57
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "under": {
+            "odd": 1.83,
+            "prob_pct": 50
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": 1.74,
+            "prob_pct": 53
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "FC Goa",
+      "away_team": "Mohun Bagan SG",
+      "date": "2026-12-22",
+      "time_utc": "",
+      "time_paris": "09:00",
+      "league": "India: Super League India",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": 2.01,
+            "prob_pct": 50
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": 1.72,
+            "prob_pct": 43
+          },
+          "under": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": 1.61,
+            "prob_pct": 59
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "PSIM Yogyakarta",
+      "away_team": "Garudayaksa FC",
+      "date": "2026-12-22",
+      "time_utc": "",
+      "time_paris": "03:30",
+      "league": "Indonesia: Liga 1 Indonesia",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": 1.91,
+            "prob_pct": 50
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": 1.73,
+            "prob_pct": 53
+          },
+          "under": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": 1.61,
+            "prob_pct": 50
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "Dewa United FC",
+      "away_team": "Bali United FC",
+      "date": "2026-12-22",
+      "time_utc": "",
+      "time_paris": "03:30",
+      "league": "Indonesia: Liga 1 Indonesia",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": 1.7,
+            "prob_pct": 53
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": 1.46,
+            "prob_pct": 60
+          },
+          "under": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": 1.47,
+            "prob_pct": 47
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "Java United F.C.",
+      "away_team": "PSS Sleman",
+      "date": "2026-12-22",
+      "time_utc": "",
+      "time_paris": "03:30",
+      "league": "Indonesia: Liga 1 Indonesia",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": 1.44,
+            "prob_pct": 40
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": 1.35,
+            "prob_pct": 85
+          },
+          "under": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": 1.46,
+            "prob_pct": 77
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "Persijap Jepara",
+      "away_team": "Persija Jakarta",
+      "date": "2026-12-22",
+      "time_utc": "",
+      "time_paris": "07:00",
+      "league": "Indonesia: Liga 1 Indonesia",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": 1.14,
+            "prob_pct": 92
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": 1.47,
+            "prob_pct": 43
+          },
+          "under": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "no": {
+            "odd": 1.61,
+            "prob_pct": 60
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "Persebaya Surabaya",
+      "away_team": "Persik",
+      "date": "2026-12-22",
+      "time_utc": "",
+      "time_paris": "07:00",
+      "league": "Indonesia: Liga 1 Indonesia",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": 1.95,
+            "prob_pct": 55
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "under": {
+            "odd": 1.82,
+            "prob_pct": 50
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": 1.7,
+            "prob_pct": 53
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "Saipa",
+      "away_team": "FC Fard",
+      "date": "2026-12-22",
+      "time_utc": "",
+      "time_paris": "05:30",
+      "league": "Iran: Azadegan League Iran",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": 2.31,
+            "prob_pct": 33
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "under": {
+            "odd": 1.33,
+            "prob_pct": 67
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "no": {
+            "odd": 1.54,
+            "prob_pct": 53
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "Mes Kerman",
+      "away_team": "Pars Jonoubi Jam",
+      "date": "2026-12-22",
+      "time_utc": "",
+      "time_paris": "05:30",
+      "league": "Iran: Azadegan League Iran",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": 2.47,
+            "prob_pct": 50
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "under": {
+            "odd": 1.27,
+            "prob_pct": 77
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "no": {
+            "odd": 1.46,
+            "prob_pct": 57
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "Inter",
+      "away_team": "Lazio",
+      "date": "2026-12-22",
+      "time_utc": "",
+      "time_paris": "15:00",
+      "league": "Italy: Italian Super Cup",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": 1.78,
+            "prob_pct": 60
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": 1.57,
+            "prob_pct": 69
+          },
+          "under": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": 1.55,
+            "prob_pct": 67
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "CF America",
+      "away_team": "Monterrey",
+      "date": "2026-12-22",
+      "time_utc": "",
+      "time_paris": "21:00",
+      "league": "Mexico: Liga MX Femenil Mexico",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": 1.56,
+            "prob_pct": 60
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "under": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "Al-Samail",
+      "away_team": "Oman FC",
+      "date": "2026-12-22",
+      "time_utc": "",
+      "time_paris": "07:45",
+      "league": "Oman: Professional League Oman",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": 1.56,
+            "prob_pct": 58
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "under": {
+            "odd": 1.83,
+            "prob_pct": 33
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "no": {
+            "odd": 1.83,
+            "prob_pct": 50
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "Dhofar",
+      "away_team": "Bahla",
+      "date": "2026-12-22",
+      "time_utc": "",
+      "time_paris": "08:10",
+      "league": "Oman: Professional League Oman",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": 2.43,
+            "prob_pct": 20
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "under": {
+            "odd": 1.64,
+            "prob_pct": 57
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": 1.81,
+            "prob_pct": 53
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "FC Porto B",
+      "away_team": "Sporting CP B",
+      "date": "2026-12-22",
+      "time_utc": "",
+      "time_paris": "13:00",
+      "league": "Portugal: Liga Portugal 2",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": 1.88,
+            "prob_pct": 50
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": 1.72,
+            "prob_pct": 34
+          },
+          "under": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": 1.62,
+            "prob_pct": 40
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "Bangkok United",
+      "away_team": "Chiangrai United",
+      "date": "2026-12-22",
+      "time_utc": "",
+      "time_paris": "07:00",
+      "league": "Thailand: Thai League Thailand",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": 1.47,
+            "prob_pct": 47
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": 1.78,
+            "prob_pct": 37
+          },
+          "under": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "no": {
+            "odd": 1.81,
+            "prob_pct": 53
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "Esperance",
+      "away_team": "Zarzis",
+      "date": "2026-12-22",
+      "time_utc": "",
+      "time_paris": "08:00",
+      "league": "Tunisia: Ligue I Tunisia",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": 1.19,
+            "prob_pct": 87
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "under": {
+            "odd": 1.85,
+            "prob_pct": 17
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "Konyaspor",
+      "away_team": "Umraniyespor",
+      "date": "2026-12-22",
+      "time_utc": "",
+      "time_paris": "06:30",
+      "league": "Turkiye: Turkish Cup",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": 1.37,
+            "prob_pct": 83
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "under": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "Kasimpasa",
+      "away_team": "Malatya Yesilyurt Belediyespor",
+      "date": "2026-12-22",
+      "time_utc": "",
+      "time_paris": "08:30",
+      "league": "Turkiye: Turkish Cup",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": 1.21,
+            "prob_pct": 76
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "under": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "Adana 01 FK",
+      "away_team": "Amed Sportif",
+      "date": "2026-12-22",
+      "time_utc": "",
+      "time_paris": "10:00",
+      "league": "Turkiye: Turkish Cup",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": 1.41,
+            "prob_pct": 60
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "under": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "Istanbul Basaksehir",
+      "away_team": "Bursaspor",
+      "date": "2026-12-22",
+      "time_utc": "",
+      "time_paris": "10:30",
+      "league": "Turkiye: Turkish Cup",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": 1.72,
+            "prob_pct": 67
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "under": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "Fenerbahce",
+      "away_team": "Erzincanspor",
+      "date": "2026-12-22",
+      "time_utc": "",
+      "time_paris": "12:30",
+      "league": "Turkiye: Turkish Cup",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": 1.12,
+            "prob_pct": 87
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "under": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "Maroons FC",
+      "away_team": "Express FC",
+      "date": "2026-12-22",
+      "time_utc": "",
+      "time_paris": "08:00",
+      "league": "Uganda: Premier League Uganda",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": 2.2,
+            "prob_pct": 41
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "under": {
+            "odd": 1.5,
+            "prob_pct": 67
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "Police",
+      "away_team": "URA FC",
+      "date": "2026-12-22",
+      "time_utc": "",
+      "time_paris": "08:00",
+      "league": "Uganda: Premier League Uganda",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": 2.25,
+            "prob_pct": 71
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "under": {
+            "odd": 1.57,
+            "prob_pct": 67
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "Mbarara City",
+      "away_team": "BUL FC",
+      "date": "2026-12-22",
+      "time_utc": "",
+      "time_paris": "08:00",
+      "league": "Uganda: Premier League Uganda",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": 1.73,
+            "prob_pct": 50
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "under": {
+            "odd": 1.5,
+            "prob_pct": 70
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "Hoang Anh Gia Lai",
+      "away_team": "Hong Linh Ha Tinh",
+      "date": "2026-12-22",
+      "time_utc": "",
+      "time_paris": "05:00",
+      "league": "Vietnam: V.League Vietnam",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": 3.56,
+            "prob_pct": 50
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "under": {
+            "odd": 1.51,
+            "prob_pct": 63
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "no": {
+            "odd": 1.68,
+            "prob_pct": 47
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "Ninh Binh Club",
+      "away_team": "Viettel",
+      "date": "2026-12-22",
+      "time_utc": "",
+      "time_paris": "06:00",
+      "league": "Vietnam: V.League Vietnam",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": 1.82,
+            "prob_pct": 62
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "under": {
+            "odd": 1.71,
+            "prob_pct": 55
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": 1.82,
+            "prob_pct": 57
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "konkola-blades-vs-nkana-fc",
+      "home_team": "Nkana FC",
+      "away_team": "Konkola Blades",
+      "date": "2026-12-22",
+      "time_utc": "",
+      "time_paris": "19:00",
+      "league": "Zambia: Super League Zambia",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": 1.92,
+            "prob_pct": 50
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "under": {
+            "odd": 1.44,
+            "prob_pct": 83
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "red-arrows-vs-roan-united-2",
+      "home_team": "Red Arrows",
+      "away_team": "Roan United",
+      "date": "2026-12-22",
+      "time_utc": "",
+      "time_paris": "19:00",
+      "league": "Zambia: Super League Zambia",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": 1.5,
+            "prob_pct": 60
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "under": {
+            "odd": 1.57,
+            "prob_pct": 65
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    }
+  ]
+}

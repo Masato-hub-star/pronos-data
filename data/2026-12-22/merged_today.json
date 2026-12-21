@@ -1,0 +1,1109 @@
+[
+  {
+    "match_date": "2026-12-22",
+    "match_time_paris": "13:45",
+    "home_team_rb": "Braga",
+    "away_team_rb": "Academico Viseu",
+    "home_team_fs": "Braga",
+    "away_team_fs": "Academico Viseu",
+    "competition_fs": "Liga Portugal - Journée 15",
+    "league_rb": "Portugal: Primeira Liga Portugal",
+    "match_status": "MATCHED",
+    "flashscore_mid": "hd7wIo16",
+    "ratingbet_slug": "academico-viseu-vs-braga",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 47,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 44,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-22",
+    "match_time_paris": "15:45",
+    "home_team_rb": "Sporting CP",
+    "away_team_rb": "Estoril",
+    "home_team_fs": "Sporting",
+    "away_team_fs": "Estoril",
+    "competition_fs": "Liga Portugal - Journée 15",
+    "league_rb": "Portugal: Primeira Liga Portugal",
+    "match_status": "MATCHED",
+    "flashscore_mid": "29kJUOpC",
+    "ratingbet_slug": "estoril-vs-sporting-cp",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 67,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 69,
+      "btts_yes_pct": 57
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-22",
+    "match_time_paris": "14:00",
+    "home_team_rb": "CR Belouizdad",
+    "away_team_rb": "JS Kabylie",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Algeria: Ligue 1 Algeria",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 67,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": null,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-22",
+    "match_time_paris": "14:45",
+    "home_team_rb": "Mansfield",
+    "away_team_rb": "Leyton Orient",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "England: League One England",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 40,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 50,
+      "btts_yes_pct": 47
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-22",
+    "match_time_paris": "10:00",
+    "home_team_rb": "Sumqayit",
+    "away_team_rb": "FC Kapaz",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Azerbaijan: Premier League Azerbaijan",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 64,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": null,
+      "btts_yes_pct": 50
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-22",
+    "match_time_paris": "10:00",
+    "home_team_rb": "Asyut Petroleum",
+    "away_team_rb": "Al Sharkeyah-ENPPI",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Egypt: Premier League Egypt",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "asyut-petroleum-vs-enppi",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": null,
+      "X_pct": null,
+      "W2_pct": 49,
+      "over_25_pct": null,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-22",
+    "match_time_paris": "10:00",
+    "home_team_rb": "Abo Qir Semad",
+    "away_team_rb": "Wadi Degla FC",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Egypt: Premier League Egypt",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "abo-qir-semad-vs-wadi-degla-fc",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": null,
+      "X_pct": null,
+      "W2_pct": 40,
+      "over_25_pct": null,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-22",
+    "match_time_paris": "13:00",
+    "home_team_rb": "Ghazl Al Mahalla",
+    "away_team_rb": "Al Mokawloon Al Arab",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Egypt: Premier League Egypt",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "al-mokawloon-al-arab-vs-ghazl-al-mehalla",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": null,
+      "X_pct": null,
+      "W2_pct": 18,
+      "over_25_pct": null,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-22",
+    "match_time_paris": "14:45",
+    "home_team_rb": "Taunton Town",
+    "away_team_rb": "Frome Town",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "England: Northern Premier League England",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 40,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 67,
+      "btts_yes_pct": 60
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-22",
+    "match_time_paris": "14:00",
+    "home_team_rb": "Wycombe",
+    "away_team_rb": "Arsenal Academy",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "England: EFL Trophy England",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 86,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 83,
+      "btts_yes_pct": 63
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-22",
+    "match_time_paris": "14:00",
+    "home_team_rb": "Luton",
+    "away_team_rb": "Crystal Palace Academy",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "England: EFL Trophy England",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 81,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 71,
+      "btts_yes_pct": 67
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-22",
+    "match_time_paris": "14:00",
+    "home_team_rb": "Barnet",
+    "away_team_rb": "Leicester",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "England: EFL Trophy England",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": null,
+      "X_pct": null,
+      "W2_pct": 33,
+      "over_25_pct": 67,
+      "btts_yes_pct": 63
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-22",
+    "match_time_paris": "14:00",
+    "home_team_rb": "Notts Co.",
+    "away_team_rb": "Blackpool",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "England: EFL Trophy England",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 47,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 40,
+      "btts_yes_pct": 43
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-22",
+    "match_time_paris": "06:30",
+    "home_team_rb": "Bengaluru FC",
+    "away_team_rb": "Punjab FC",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "India: Super League India",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 57,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": null,
+      "btts_yes_pct": 53
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-22",
+    "match_time_paris": "09:00",
+    "home_team_rb": "FC Goa",
+    "away_team_rb": "Mohun Bagan SG",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "India: Super League India",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": null,
+      "X_pct": null,
+      "W2_pct": 50,
+      "over_25_pct": 43,
+      "btts_yes_pct": 59
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-22",
+    "match_time_paris": "03:30",
+    "home_team_rb": "PSIM Yogyakarta",
+    "away_team_rb": "Garudayaksa FC",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Indonesia: Liga 1 Indonesia",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 50,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 53,
+      "btts_yes_pct": 50
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-22",
+    "match_time_paris": "03:30",
+    "home_team_rb": "Dewa United FC",
+    "away_team_rb": "Bali United FC",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Indonesia: Liga 1 Indonesia",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 53,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 60,
+      "btts_yes_pct": 47
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-22",
+    "match_time_paris": "03:30",
+    "home_team_rb": "Java United F.C.",
+    "away_team_rb": "PSS Sleman",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Indonesia: Liga 1 Indonesia",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 40,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 85,
+      "btts_yes_pct": 77
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-22",
+    "match_time_paris": "07:00",
+    "home_team_rb": "Persijap Jepara",
+    "away_team_rb": "Persija Jakarta",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Indonesia: Liga 1 Indonesia",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": null,
+      "X_pct": null,
+      "W2_pct": 92,
+      "over_25_pct": 43,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-22",
+    "match_time_paris": "07:00",
+    "home_team_rb": "Persebaya Surabaya",
+    "away_team_rb": "Persik",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Indonesia: Liga 1 Indonesia",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 55,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": null,
+      "btts_yes_pct": 53
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-22",
+    "match_time_paris": "05:30",
+    "home_team_rb": "Saipa",
+    "away_team_rb": "FC Fard",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Iran: Azadegan League Iran",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": null,
+      "X_pct": null,
+      "W2_pct": 33,
+      "over_25_pct": null,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-22",
+    "match_time_paris": "05:30",
+    "home_team_rb": "Mes Kerman",
+    "away_team_rb": "Pars Jonoubi Jam",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Iran: Azadegan League Iran",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": null,
+      "X_pct": null,
+      "W2_pct": 50,
+      "over_25_pct": null,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-22",
+    "match_time_paris": "15:00",
+    "home_team_rb": "Inter",
+    "away_team_rb": "Lazio",
+    "home_team_fs": "Inter",
+    "away_team_fs": "Lazio",
+    "competition_fs": "Super Coupe - Finale",
+    "league_rb": "Italy: Italian Super Cup",
+    "match_status": "MATCHED",
+    "flashscore_mid": "MoCb0y5S",
+    "ratingbet_slug": "",
+    "flashscore_preview_available": true,
+    "ratingbet_probs": {
+      "W1_pct": 60,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 69,
+      "btts_yes_pct": 67
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": "Des victoires éclatantes lors de leurs derniers matchs de championnat ont confirmé que [a href=\"/equipe/lazio/URcSl02h/\" variant=\"link\"]la Lazio et [a href=\"/equipe/inter/Iw7eKK25/\" variant=\"link\"]l’I"
+  },
+  {
+    "match_date": "2026-12-22",
+    "match_time_paris": "21:00",
+    "home_team_rb": "CF America",
+    "away_team_rb": "Monterrey",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Mexico: Liga MX Femenil Mexico",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 60,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": null,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-22",
+    "match_time_paris": "07:45",
+    "home_team_rb": "Al-Samail",
+    "away_team_rb": "Oman FC",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Oman: Professional League Oman",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": null,
+      "X_pct": null,
+      "W2_pct": 58,
+      "over_25_pct": null,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-22",
+    "match_time_paris": "08:10",
+    "home_team_rb": "Dhofar",
+    "away_team_rb": "Bahla",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Oman: Professional League Oman",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": null,
+      "X_pct": null,
+      "W2_pct": 20,
+      "over_25_pct": null,
+      "btts_yes_pct": 53
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-22",
+    "match_time_paris": "13:00",
+    "home_team_rb": "FC Porto B",
+    "away_team_rb": "Sporting CP B",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Portugal: Liga Portugal 2",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": null,
+      "X_pct": null,
+      "W2_pct": 50,
+      "over_25_pct": 34,
+      "btts_yes_pct": 40
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-22",
+    "match_time_paris": "07:00",
+    "home_team_rb": "Bangkok United",
+    "away_team_rb": "Chiangrai United",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Thailand: Thai League Thailand",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 47,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 37,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-22",
+    "match_time_paris": "08:00",
+    "home_team_rb": "Esperance",
+    "away_team_rb": "Zarzis",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Tunisia: Ligue I Tunisia",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 87,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": null,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-22",
+    "match_time_paris": "06:30",
+    "home_team_rb": "Konyaspor",
+    "away_team_rb": "Umraniyespor",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Turkiye: Turkish Cup",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 83,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": null,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-22",
+    "match_time_paris": "08:30",
+    "home_team_rb": "Kasimpasa",
+    "away_team_rb": "Malatya Yesilyurt Belediyespor",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Turkiye: Turkish Cup",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 76,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": null,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-22",
+    "match_time_paris": "10:00",
+    "home_team_rb": "Adana 01 FK",
+    "away_team_rb": "Amed Sportif",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Turkiye: Turkish Cup",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": null,
+      "X_pct": null,
+      "W2_pct": 60,
+      "over_25_pct": null,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-22",
+    "match_time_paris": "10:30",
+    "home_team_rb": "Istanbul Basaksehir",
+    "away_team_rb": "Bursaspor",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Turkiye: Turkish Cup",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 67,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": null,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-22",
+    "match_time_paris": "12:30",
+    "home_team_rb": "Fenerbahce",
+    "away_team_rb": "Erzincanspor",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Turkiye: Turkish Cup",
+    "match_status": "AMBIGUOUS",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 87,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": null,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-22",
+    "match_time_paris": "08:00",
+    "home_team_rb": "Maroons FC",
+    "away_team_rb": "Express FC",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Uganda: Premier League Uganda",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 41,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": null,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-22",
+    "match_time_paris": "08:00",
+    "home_team_rb": "Police",
+    "away_team_rb": "URA FC",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Uganda: Premier League Uganda",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 71,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": null,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-22",
+    "match_time_paris": "08:00",
+    "home_team_rb": "Mbarara City",
+    "away_team_rb": "BUL FC",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Uganda: Premier League Uganda",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": null,
+      "X_pct": null,
+      "W2_pct": 50,
+      "over_25_pct": null,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-22",
+    "match_time_paris": "05:00",
+    "home_team_rb": "Hoang Anh Gia Lai",
+    "away_team_rb": "Hong Linh Ha Tinh",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Vietnam: V.League Vietnam",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": null,
+      "X_pct": null,
+      "W2_pct": 50,
+      "over_25_pct": null,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-22",
+    "match_time_paris": "06:00",
+    "home_team_rb": "Ninh Binh Club",
+    "away_team_rb": "Viettel",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Vietnam: V.League Vietnam",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 62,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": null,
+      "btts_yes_pct": 57
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-22",
+    "match_time_paris": "19:00",
+    "home_team_rb": "Nkana FC",
+    "away_team_rb": "Konkola Blades",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Zambia: Super League Zambia",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "konkola-blades-vs-nkana-fc",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 50,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": null,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-22",
+    "match_time_paris": "19:00",
+    "home_team_rb": "Red Arrows",
+    "away_team_rb": "Roan United",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Zambia: Super League Zambia",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "red-arrows-vs-roan-united-2",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 60,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": null,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  }
+]
