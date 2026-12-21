@@ -128,7 +128,7 @@ URL: https://www.flashscore.fr/match/football/famalicao-ABBgitC3/fc-porto-S2NmSc
 URL: https://www.flashscore.fr/match/football/estoril-htoKuYZl/sporting-tljXuHBC/
 ---
 
-18:01 | FOOTBALL | Al-Ittihad FC - Al Shabab
+19:58 | FOOTBALL | Al-Ittihad FC - Al Shabab
 URL: https://www.flashscore.fr/match/football/al-ittihad-QmsyAjWh/al-shabab-Gzqmz0ya/
 ---
 
@@ -144,7 +144,7 @@ URL: https://www.flashscore.fr/match/football/galatasaray-riaqqurF/musspor-IgkwL
 URL: https://www.flashscore.fr/match/football/es-zarzis-0AqfZLXt/esperance-tunis-bVINpDMl/
 ---
 
-19:45 | FOOTBALL | Rio Ave - Benfica
+20:50 | FOOTBALL | Rio Ave - Benfica
 URL: https://www.flashscore.fr/match/football/benfica-zBkyuyRI/rio-ave-jPzXLi4l/
 ---
 
@@ -156,7 +156,7 @@ URL: https://www.flashscore.fr/match/football/24erzincanspor-OYA6BmSC/fenerbahce
 URL: https://www.flashscore.fr/match/football/academico-viseu-GrRgeTHo/braga-dpUer7ht/
 ---
 
-18:00 | FOOTBALL | Trabzonspor - Kocaelispor
+19:53 | FOOTBALL | Trabzonspor - Kocaelispor
 URL: https://www.flashscore.fr/match/football/kocaelispor-hfvQIzKf/trabzonspor-MmsYDc03/
 ---
 
@@ -280,7 +280,7 @@ URL: https://www.flashscore.fr/match/hockey/columbus-blue-jackets-0vCzmbQ5/washi
 URL: https://www.flashscore.fr/match/hockey/buffalo-sabres-UobjtMIP/new-jersey-devils-Kh0O591A/
 ---
 
-20:00 | HOCKEY | Toronto Maple Leafs - Washington Capitals
+20:44 | HOCKEY | Toronto Maple Leafs - Washington Capitals
 URL: https://www.flashscore.fr/match/hockey/toronto-maple-leafs-ShE7Z8G3/washington-capitals-UND9nmoG/
 ---
 
