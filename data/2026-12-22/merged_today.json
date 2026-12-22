@@ -11,7 +11,7 @@
     "match_status": "MATCHED",
     "flashscore_mid": "hd7wIo16",
     "ratingbet_slug": "academico-viseu-vs-braga",
-    "flashscore_preview_available": false,
+    "flashscore_preview_available": true,
     "ratingbet_probs": {
       "W1_pct": 47,
       "X_pct": null,
@@ -24,7 +24,7 @@
       "outcome": null,
       "odd": null
     },
-    "flashscore_preview_snippet": null
+    "flashscore_preview_snippet": "[a href=\"/equipe/braga/dpUer7ht/\" variant=\"link\"]Braga recevra [a href=\"/equipe/academico-viseu/GrRgeTHo/\" variant=\"link\"]Academico Viseu à l’Estádio Municipal de Braga, pour la 15e journée de Liga Po"
   },
   {
     "match_date": "2026-12-22",
@@ -38,7 +38,7 @@
     "match_status": "MATCHED",
     "flashscore_mid": "29kJUOpC",
     "ratingbet_slug": "estoril-vs-sporting-cp",
-    "flashscore_preview_available": false,
+    "flashscore_preview_available": true,
     "ratingbet_probs": {
       "W1_pct": 67,
       "X_pct": null,
@@ -51,7 +51,7 @@
       "outcome": null,
       "odd": null
     },
-    "flashscore_preview_snippet": null
+    "flashscore_preview_snippet": "[a href=\"/equipe/sporting/tljXuHBC/\" variant=\"link\"]Sporting reçoit [a href=\"/equipe/estoril/htoKuYZl/\" variant=\"link\"]Estoril à l’Estádio José Alvalade pour la 15e journée de Liga Portugal. Les proba"
   },
   {
     "match_date": "2026-12-22",
@@ -618,7 +618,7 @@
       "outcome": null,
       "odd": null
     },
-    "flashscore_preview_snippet": "Des victoires éclatantes lors de leurs derniers matchs de championnat ont confirmé que [a href=\"/equipe/lazio/URcSl02h/\" variant=\"link\"]la Lazio et [a href=\"/equipe/inter/Iw7eKK25/\" variant=\"link\"]l’I"
+    "flashscore_preview_snippet": "Leurs victoires convaincantes lors de leur dernier match de championnat ont confirmé [a href=\"/equipe/lazio/URcSl02h/\" variant=\"link\"]Lazio et l’[a href=\"/equipe/inter/Iw7eKK25/\" variant=\"link\"]Inter "
   },
   {
     "match_date": "2026-12-22",
