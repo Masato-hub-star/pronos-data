@@ -50,7 +50,7 @@ URL: https://www.flashscore.fr/match/football/aston-villa-W00wmLO0/leeds-tUxUbLR
 URL: https://www.flashscore.fr/match/football/al-ahli-0MHmoCY0/al-nassr-h4I89ZuE/
 ---
 
-21:00 | FOOTBALL | Inter - Lazio
+21:03 | FOOTBALL | Inter - Lazio
 Flashscore conclusion:
 Bien que l’Inter ait historiquement dominé cette affiche, Lazio arrive en bien meilleure forme. Miser sur [a href="/match/football/inter-Iw7eKK25/lazio-URcSl02h/cotes/?mid=MoCb0y5S" variant="link"]une victoire de Lazio à des cotes étonnamment élevées pourrait donc s’avérer très rentable.Auteur : Tomáš VlasákTraduit à l'aide de l'IA
 URL: https://www.flashscore.fr/match/football/inter-Iw7eKK25/lazio-URcSl02h/
@@ -146,11 +146,11 @@ URL: https://www.flashscore.fr/match/football/es-zarzis-0AqfZLXt/esperance-tunis
 URL: https://www.flashscore.fr/match/football/benfica-zBkyuyRI/rio-ave-jPzXLi4l/
 ---
 
-18:31 | FOOTBALL | Fenerbahce - 24 Erzincanspor
+20:22 | FOOTBALL | Fenerbahce - 24 Erzincanspor
 URL: https://www.flashscore.fr/match/football/24erzincanspor-OYA6BmSC/fenerbahce-MsbmracL/
 ---
 
-19:45 | FOOTBALL | Braga - Academico Viseu
+20:47 | FOOTBALL | Braga - Academico Viseu
 Flashscore conclusion:
 La ligne de buts est fixée à 2,5, avec une probabilité de 59 % pour le dépassement de cette limite. La probabilité que les deux équipes marquent s’élève à 53 %.Buts implicites selon les cotes : 3,1Ces chiffres proviennent des cotes proposées par les bookmakers sur ce match, quelques heures avant le coup d’envoi.Ce contenu a été généré à l'aide de l'IA.
 URL: https://www.flashscore.fr/match/football/academico-viseu-GrRgeTHo/braga-dpUer7ht/
@@ -446,5 +446,29 @@ URL: https://www.flashscore.fr/match/hockey/new-york-islanders-xESz5TGG/ottawa-s
 
 02:00 | HOCKEY | Anaheim Ducks - Colorado Avalanche
 URL: https://www.flashscore.fr/match/hockey/anaheim-ducks-4CM4ojpD/colorado-avalanche-hACAnvBa/
+---
+
+16:30 | HOCKEY | Angers - Gap
+URL: https://www.flashscore.fr/match/hockey/angers-2udEPMGq/gap-2TtYxh3I/
+---
+
+17:30 | HOCKEY | Briancon - Anglet
+URL: https://www.flashscore.fr/match/hockey/anglet-t4PXVott/briancon-p4oJOtWk/
+---
+
+18:00 | HOCKEY | Rouen - Grenoble
+URL: https://www.flashscore.fr/match/hockey/grenoble-fas8xYmC/rouen-xYpMeMxS/
+---
+
+18:00 | HOCKEY | Nice - Cergy-Pontoise
+URL: https://www.flashscore.fr/match/hockey/cergy-pontoise-CK87QfVF/nice-AkAAP4QB/
+---
+
+18:30 | HOCKEY | Girondins de Bordeaux - Amiens
+URL: https://www.flashscore.fr/match/hockey/amiens-QJ4nU28S/bordeaux-n9V6xiyI/
+---
+
+18:35 | HOCKEY | Chamonix Mont-Blanc - Olympique de Marseille
+URL: https://www.flashscore.fr/match/hockey/chamonix-mont-blanc-byLLnpOd/marseille-nkohUngl/
 ---
 
