@@ -1,0 +1,650 @@
+[
+  {
+    "match_date": "2026-12-23",
+    "match_time_paris": "10:00",
+    "home_team_rb": "Olympiacos",
+    "away_team_rb": "AEK Athens",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Greece: Super League Greece",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "aek-athens-vs-olympiacos",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 43,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": null,
+      "btts_yes_pct": 50
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-23",
+    "match_time_paris": "09:30",
+    "home_team_rb": "Vllaznia",
+    "away_team_rb": "Vora",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Albania: Kategoria Superiore Albania",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 33,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": null,
+      "btts_yes_pct": 57
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-23",
+    "match_time_paris": "10:00",
+    "home_team_rb": "Zamalek SC",
+    "away_team_rb": "Tala'ea El Gaish",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Egypt: Premier League Egypt",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "tala-ea-el-gaish-vs-zamalek-sc",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 80,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": null,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-23",
+    "match_time_paris": "10:00",
+    "home_team_rb": "Smouha SC",
+    "away_team_rb": "Pyramids FC",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Egypt: Premier League Egypt",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "pyramids-fc-vs-smouha-sc",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": null,
+      "X_pct": null,
+      "W2_pct": 87,
+      "over_25_pct": null,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-23",
+    "match_time_paris": "09:00",
+    "home_team_rb": "PAOK Thessaloniki FC",
+    "away_team_rb": "AE Larissa",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Greece: Greek Cup",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 67,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 70,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-23",
+    "match_time_paris": "12:00",
+    "home_team_rb": "Tivoli Gardens",
+    "away_team_rb": "Treasure Beach",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Jamaica: Premier League Jamaica",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 78,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 30,
+      "btts_yes_pct": 45
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-23",
+    "match_time_paris": "12:00",
+    "home_team_rb": "Portmore United",
+    "away_team_rb": "Cavalier SC",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Jamaica: Premier League Jamaica",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 47,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": null,
+      "btts_yes_pct": 60
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-23",
+    "match_time_paris": "15:00",
+    "home_team_rb": "Waterhouse FC",
+    "away_team_rb": "Humble Lions",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Jamaica: Premier League Jamaica",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 89,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": null,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-23",
+    "match_time_paris": "08:00",
+    "home_team_rb": "Al-Hussein SC",
+    "away_team_rb": "Shabab Al-Ordon",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Jordan: Pro League Jordan",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 73,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 51,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-23",
+    "match_time_paris": "08:00",
+    "home_team_rb": "RS Berkane",
+    "away_team_rb": "Widad Temara",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Morocco: Botola Pro Morocco",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 73,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": null,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-23",
+    "match_time_paris": "10:00",
+    "home_team_rb": "MAS Fes",
+    "away_team_rb": "MAT Tetouan",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Morocco: Botola Pro Morocco",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 70,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": null,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-23",
+    "match_time_paris": "10:00",
+    "home_team_rb": "Portimonense",
+    "away_team_rb": "Lusitania Lourosa",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Portugal: Liga Portugal 2",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 56,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": null,
+      "btts_yes_pct": 43
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-23",
+    "match_time_paris": "12:15",
+    "home_team_rb": "Tondela",
+    "away_team_rb": "Benfica B",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Portugal: Liga Portugal 2",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 50,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 33,
+      "btts_yes_pct": 31
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-23",
+    "match_time_paris": "11:30",
+    "home_team_rb": "Arbroath",
+    "away_team_rb": "Inverness",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Scotland: Championship Scotland",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": null,
+      "X_pct": null,
+      "W2_pct": 27,
+      "over_25_pct": 50,
+      "btts_yes_pct": 60
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-23",
+    "match_time_paris": "11:45",
+    "home_team_rb": "Ayr",
+    "away_team_rb": "Greenock Morton",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Scotland: Championship Scotland",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 43,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 40,
+      "btts_yes_pct": 47
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-23",
+    "match_time_paris": "11:45",
+    "home_team_rb": "Ross County",
+    "away_team_rb": "Montrose",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Scotland: League One Scotland",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 93,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 72,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-23",
+    "match_time_paris": "11:45",
+    "home_team_rb": "Alloa Athletic",
+    "away_team_rb": "East Fife",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Scotland: League One Scotland",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 33,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 57,
+      "btts_yes_pct": 53
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-23",
+    "match_time_paris": "11:45",
+    "home_team_rb": "Stranraer",
+    "away_team_rb": "Annan Athletic",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Scotland: League Two Scotland",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 38,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 57,
+      "btts_yes_pct": 40
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-23",
+    "match_time_paris": "11:45",
+    "home_team_rb": "Elgin",
+    "away_team_rb": "Forfar",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Scotland: League Two Scotland",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 40,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 63,
+      "btts_yes_pct": 63
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-23",
+    "match_time_paris": "08:00",
+    "home_team_rb": "Alanyaspor",
+    "away_team_rb": "1461 Trabzon FK",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Turkiye: Turkish Cup",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 83,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 59,
+      "btts_yes_pct": 63
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-23",
+    "match_time_paris": "09:30",
+    "home_team_rb": "Galatasaray",
+    "away_team_rb": "Mus Spor",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Turkiye: Turkish Cup",
+    "match_status": "AMBIGUOUS",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 67,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 93,
+      "btts_yes_pct": 73
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-23",
+    "match_time_paris": "07:35",
+    "home_team_rb": "Ajman",
+    "away_team_rb": "Al-Wasl",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "United Arab Emirates: Pro League UAE",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": null,
+      "X_pct": null,
+      "W2_pct": 73,
+      "over_25_pct": 90,
+      "btts_yes_pct": 80
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-23",
+    "match_time_paris": "16:00",
+    "home_team_rb": "Green Buffaloes",
+    "away_team_rb": "Kabwe Warriors",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Zambia: Super League Zambia",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "green-buffaloes-vs-kabwe-warriors",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 39,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": null,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-23",
+    "match_time_paris": "16:00",
+    "home_team_rb": "Mutondo Stars",
+    "away_team_rb": "Zesco United",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Zambia: Super League Zambia",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "mutondo-stars-vs-zesco-united",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": null,
+      "X_pct": null,
+      "W2_pct": 58,
+      "over_25_pct": null,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  }
+]
