@@ -1,0 +1,208 @@
+{
+  "fetched_at": "2026-12-25T17:03:39.259067+02:00",
+  "date": "2026-12-25",
+  "source_url": "https://ratingbet.com/math-predictions/2026-12-25/",
+  "match_count": 4,
+  "matches": [
+    {
+      "match_id": "",
+      "home_team": "USM Alger",
+      "away_team": "MC Alger",
+      "date": "2026-12-25",
+      "time_utc": "",
+      "time_paris": "12:00",
+      "league": "Algeria: Ligue 1 Algeria",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": 2.55,
+            "prob_pct": 17
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "under": {
+            "odd": 1.39,
+            "prob_pct": 70
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "no": {
+            "odd": 1.63,
+            "prob_pct": 57
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "Ghaz Al-Shamal SC",
+      "away_team": "Al Naft",
+      "date": "2026-12-25",
+      "time_utc": "",
+      "time_paris": "07:30",
+      "league": "Iraq: Premier League Iraq",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": 2.47,
+            "prob_pct": 36
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "under": {
+            "odd": 1.4,
+            "prob_pct": 83
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "KACM",
+      "away_team": "FUS Rabat",
+      "date": "2026-12-25",
+      "time_utc": "",
+      "time_paris": "11:00",
+      "league": "Morocco: Botola Pro Morocco",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": 2.82,
+            "prob_pct": 43
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "under": {
+            "odd": 1.54,
+            "prob_pct": 77
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": 1.91,
+            "prob_pct": 55
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "Shabab Al-Ahli Dubai FC",
+      "away_team": "Al-Wahda",
+      "date": "2026-12-25",
+      "time_utc": "",
+      "time_paris": "10:35",
+      "league": "United Arab Emirates: Pro League UAE",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": 1.84,
+            "prob_pct": 60
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": 1.55,
+            "prob_pct": 57
+          },
+          "under": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": 1.52,
+            "prob_pct": 57
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    }
+  ]
+}
