@@ -14,7 +14,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:32:43.682121+01:00",
+    "retrieved_at": "2026-12-27T21:52:26.531617+01:00",
     "player_1": "Arthur Fils",
     "player_2": "Arthur Fery"
   },
@@ -33,7 +33,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:32:46.461645+01:00",
+    "retrieved_at": "2026-12-27T21:52:29.047577+01:00",
     "player_1": "Maja Chwalinska",
     "player_2": "Belinda Bencic"
   },
@@ -52,7 +52,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:32:48.938836+01:00",
+    "retrieved_at": "2026-12-27T21:52:32.888842+01:00",
     "player_1": "Flavio Cobolli",
     "player_2": "Holger Rune"
   },
@@ -71,7 +71,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:32:52.437616+01:00",
+    "retrieved_at": "2026-12-27T21:52:35.124086+01:00",
     "player_1": "Jiri Lehecka",
     "player_2": "Stefanos Tsitsipas"
   },
@@ -90,7 +90,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:32:55.200646+01:00",
+    "retrieved_at": "2026-12-27T21:52:40.501115+01:00",
     "player_1": "Ben Shelton",
     "player_2": "Alexander Shevchenko"
   },
@@ -109,7 +109,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:32:58.885731+01:00",
+    "retrieved_at": "2026-12-27T21:52:47.719871+01:00",
     "player_1": "Hubert Hurkacz",
     "player_2": "Jérôme Kym"
   },
@@ -128,7 +128,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:33:01.757769+01:00",
+    "retrieved_at": "2026-12-27T21:52:51.353147+01:00",
     "player_1": "Diane Parry",
     "player_2": "Emma Raducanu"
   },
@@ -147,7 +147,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:33:04.604154+01:00",
+    "retrieved_at": "2026-12-27T21:52:58.195037+01:00",
     "player_1": "Coco Gauff",
     "player_2": "Yulia Putintseva"
   },
@@ -166,7 +166,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:33:07.905983+01:00",
+    "retrieved_at": "2026-12-27T21:53:00.572586+01:00",
     "player_1": "Linda Noskova",
     "player_2": "Maria Sakkari"
   },
@@ -185,7 +185,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:33:10.716757+01:00",
+    "retrieved_at": "2026-12-27T21:53:03.475923+01:00",
     "player_1": "Dino Prizmic",
     "player_2": "Alexander Shevchenko"
   },
@@ -204,7 +204,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:33:13.535469+01:00",
+    "retrieved_at": "2026-12-27T21:53:06.049581+01:00",
     "player_1": "Donna Vekic",
     "player_2": "Yulia Putintseva"
   },
@@ -223,7 +223,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:33:15.728637+01:00",
+    "retrieved_at": "2026-12-27T21:53:08.678456+01:00",
     "player_1": "Elisabetta Cocciaretto",
     "player_2": "Clara Tauson"
   },
@@ -231,7 +231,7 @@
     "sport": "tennis",
     "competition": "EXHIBITION - MASCULIN - Six Kings Slam, dur - Quarts de finale",
     "date": "2026-12-27",
-    "time_paris": "20:00",
+    "time_paris": "21:25",
     "participants": [
       "Alexander Zverev",
       "Casper Ruud"
@@ -242,7 +242,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:33:18.235493+01:00",
+    "retrieved_at": "2026-12-27T21:53:10.561461+01:00",
     "player_1": "Alexander Zverev",
     "player_2": "Casper Ruud"
   },
@@ -250,7 +250,7 @@
     "sport": "tennis",
     "competition": "EXHIBITION - MASCULIN - Six Kings Slam, dur - Quarts de finale",
     "date": "2026-12-27",
-    "time_paris": "19:01",
+    "time_paris": "19:48",
     "participants": [
       "Daniil Medvedev",
       "Lorenzo Musetti"
@@ -261,7 +261,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:33:20.850989+01:00",
+    "retrieved_at": "2026-12-27T21:53:12.782230+01:00",
     "player_1": "Daniil Medvedev",
     "player_2": "Lorenzo Musetti"
   },
@@ -280,7 +280,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:33:23.193751+01:00",
+    "retrieved_at": "2026-12-27T21:53:15.805049+01:00",
     "player_1": "Petr Nesterov",
     "player_2": "Roan Jones"
   },
@@ -299,7 +299,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:33:26.780874+01:00",
+    "retrieved_at": "2026-12-27T21:53:18.288576+01:00",
     "player_1": "Filip Cristian Jianu",
     "player_2": "Nikita Mashtakov"
   },
@@ -318,7 +318,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:33:29.007180+01:00",
+    "retrieved_at": "2026-12-27T21:53:20.392245+01:00",
     "player_1": "Andreea Prisacariu",
     "player_2": "Sara Victoria Balan"
   },
@@ -337,7 +337,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:33:32.202476+01:00",
+    "retrieved_at": "2026-12-27T21:53:22.475948+01:00",
     "player_1": "Amarni Banks",
     "player_2": "Gala Ivanovic"
   },
@@ -356,7 +356,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:37:37.759650+01:00",
+    "retrieved_at": "2026-12-27T21:57:24.558121+01:00",
     "home_team": "Espanyol",
     "away_team": "Barcelone"
   },
@@ -375,7 +375,7 @@
     "preview_full_text": "Sur la sellette, le manager d’[a href=\"/equipe/everton/KluSTr9s/\" variant=\"link\"]Everton David Moyes s’approche rapidement d’une situation où la victoire est impérative s’il veut conserver son poste. La réception de [a href=\"/equipe/manchester-city/Wtn9Stg0/\" variant=\"link\"]Manchester City, que son équipe n’a plus battu depuis une décennie, arrive donc à un moment particulièrement inopportun.Actus sur le match et forme actuelleLa pression continue de s’accentuer sur Moyes, l’entraîneur d’Everton, après la défaite 2-0 de son équipe à domicile contre Sunderland le lendemain de Noël. Les Toffees restent ainsi sur sept matchs sans victoire en Premier League (2n, 5d). Ils ont pris le deuxième plus faible total de points du championnat sur cette période. La zone de relégation semble se rapprocher inexorablement, tandis que les rêves européens du début de saison se sont désormais dissipés. Un retour à domicile pourrait toutefois les aider à redresser la barre. La défaite de samedi contre Sunderland n’était que leur deuxième revers à domicile en championnat cette saison (3v, 3n). Le fait de n’avoir perdu qu’un seul de leurs six derniers matchs de Premier League disputés un mardi (3v, 2n) offre également une raison de rester prudemment optimiste.Manchester City a évité de perdre davantage de terrain dans la course au titre de Premier League le lendemain de Noël en s’imposant 2-1 à Newcastle au terme d’un match difficile. Les hommes d’Enzo Maresca ont désormais remporté trois matchs officiels consécutifs, dont deux en championnat. Cette série s’inscrit dans une dynamique plus large de sept matchs sans défaite dans l’élite (3v, 4n). Il est toutefois impossible d’ignorer leurs difficultés à l’extérieur. Leur victoire à Newcastle est leur seul succès lors de leurs cinq derniers déplacements en championnat (2n, 2d). Le calendrier pourrait néanmoins les aider à améliorer ce bilan, car leur série récente le mardi est encore meilleure que celle d’Everton : ils n’ont perdu que deux de leurs 27 derniers matchs de Premier League disputés un mardi (19v, 6n).Historique des confrontationsEverton n’a plus battu City depuis janvier 2017 (4n, 15d) et a perdu neuf des dix dernières confrontations disputées sur son terrain (1n). Le club a toutefois remporté les deux dernières confrontations jouées un mardi, toutes deux sur le score de 1-0 à domicile ![image alt=\"Win Probability\" id=\"007f4318-566f-4388-9589-7aa69b7a1e5e\" credit-line=\"Opta by StatsPerform\" guid=\"75a19b8d-ac78-42c0-b3f1-1f50b06a5338\" original-width=\"1920\" original-height=\"1080\" /]Hot Stats et Séries en coursEverton a inscrit le plus faible total du championnat avec cinq buts en première période cette saison.Everton a encaissé exactement deux buts lors de cinq matchs de championnat consécutifs. City n’a réalisé qu’un seul clean sheet lors de ses 11 dernières apparitions en Premier League.Plus de 8,5 corners ont été tirés lors des sept derniers matchs de City dans l’élite.Joueurs clés et joueurs absentsEverton récupère [a href=\"/joueur/garner-james/zctP50uI/\" variant=\"link\"]James Garner, de retour de suspension. Un seul joueur d’Everton a commis plus de fautes que lui en Premier League cette saison, avec 18 infractions à son actif. Il a par ailleurs été averti lors de la moitié de ses six confrontations en carrière face à City. [a href=\"/joueur/ndiaye-iliman/Im0c6Oy7/\" variant=\"link\"]Iliman Ndiaye a rejoint City cet été en provenance d’Everton. Huit de ses 11 derniers buts en Premier League ont d’ailleurs été inscrits sur ce terrain !Everton devra se passer de [a href=\"/joueur/grealish-jack/QVKaRfO9/\" variant=\"link\"]Jack Grealish face à son club propriétaire, tandis que City semble proche d’aligner son équipe au complet. Consultez la fiche du match sur Flashscore pour les toutes dernières informations sur les équipes.Analyse des paris sportifsCity ne semble pas parvenir à régler ses problèmes défensifs. Parier sur [a href=\"/match/football/everton-KluSTr9s/manchester-city-Wtn9Stg0/cotes/?mid=CrmTS2cf\" variant=\"link\"]les deux équipes marquent pourrait donc être plus prudent que de choisir un vainqueur.Auteur : Chris WilsonTraduit à l'aide de l'IA",
     "betting_analysis": "City ne semble pas parvenir à régler ses problèmes défensifs. Parier sur [a href=\"/match/football/everton-KluSTr9s/manchester-city-Wtn9Stg0/cotes/?mid=CrmTS2cf\" variant=\"link\"]les deux équipes marquent pourrait donc être plus prudent que de choisir un vainqueur.Auteur : Chris WilsonTraduit à l'aide de l'IA",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:37:40.357352+01:00",
+    "retrieved_at": "2026-12-27T21:57:26.726388+01:00",
     "home_team": "Everton",
     "away_team": "Manchester City",
     "preview_first_seen_at": "2026-12-27T15:49:25.989649+01:00"
@@ -395,7 +395,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:37:42.409383+01:00",
+    "retrieved_at": "2026-12-27T21:57:28.871194+01:00",
     "home_team": "Aston Villa",
     "away_team": "Liverpool"
   },
@@ -414,7 +414,7 @@
     "preview_full_text": "Dans la position auparavant inimaginable d’être lanterne rouge à Noël, [a href=\"/equipe/manchester-utd/ppjDR086/\" variant=\"link\"]Manchester United a désespérément besoin d'un succès face à une équipe de [a href=\"/equipe/nottingham/UsushcZr/\" variant=\"link\"]Nottingham Forest qui défend son invincibilité.Actus sur le match et forme actuelleMalgré une deuxième période plus convaincante lors de la défaite 3-2 contre le leader Arsenal la semaine dernière, Manchester United reste dernier du championnat à Noël pour la première fois depuis 90 ans. La saison 1936/37 avait également été la dernière au cours de laquelle les Red Devils avaient perdu dix de leurs 17 premiers matchs de championnat. Ce scénario se reproduira pour les hommes de Mauricio Pochettino en cas de défaite ici. Alors que le club cherche à éviter la relégation, United peut seulement se raccrocher au fait de ne compter que deux points de retard sur le maintien avant cette journée. Le club n’a par ailleurs perdu qu’un seul de ses cinq derniers matchs à Old Trafford (2v, 2n), où ses quatre victoires en match officiel cette saison ont toutes été remportées.Nottingham Forest arrive à Manchester en pleine confiance. Sa victoire 2-1 contre Everton la semaine dernière a porté sa série d’invincibilité en Premier League à cinq matchs (2v, 3n). Les hommes d’Oliver Glasner comptaient six points d’avance sur la zone de relégation à Noël, mais il semble improbable que cet écart augmente à l’extérieur. Le club n’a remporté aucun de ses six derniers déplacements (3n, 3d). Les Tricky Trees ont pourtant inscrit près de deux fois plus de buts en championnat à l’extérieur (31) qu’à domicile (16) en 2026. Il ne leur en manque qu’un pour égaler leur record de buts en Premier League sur une année civile.Historique des confrontationsUnited n’a remporté qu’une seule des cinq dernières confrontations en championnat (1n, 3d). Cette victoire a toutefois été obtenue lors de la même affiche la saison dernière et constituait le septième succès en neuf matchs de Premier League contre Forest à Old Trafford (2d).[image alt=\"Win Probability\" id=\"414ccc98-5200-4cdc-8681-a0c5028ed833\" credit-line=\"Opta by StatsPerform\" guid=\"292eb94a-8c92-47aa-8eee-1cf39e102273\" original-width=\"1920\" original-height=\"1080\" /]Hot Stats et Séries en coursPlus de 7,5 corners ont été tirés lors des huit derniers matchs de championnat à domicile de United.United a touché les montants à 12 reprises cette saison, un record en championnat avant cette journée.Une seule des neuf dernières rencontres de championnat de Forest a donné lieu à une première période sans but.Forest n’a évité la défaite que lors d’un seul des sept matchs de championnat au cours desquels le club a été mené cette saison (1n).Joueurs clés et joueurs absentsAucun joueur n’a été impliqué sur davantage de buts en Premier League en 2026 que le capitaine de United, [a href=\"/joueur/fernandes-bruno/GYvAMDm2/\" variant=\"link\"]Bruno Fernandes (11b, 18pd). Il a inscrit un doublé contre Arsenal la semaine dernière et délivré une passe décisive lors des deux confrontations face à Forest la saison dernière. L’attaquant de Forest, [a href=\"/joueur/delap-liam/6cfkytBh/\" variant=\"link\"]Liam Delap, a marqué quatre buts lors de ses six dernières apparitions en Premier League, soit autant que lors de ses 49 précédentes. Il pourrait désormais trouver le chemin des filets lors de trois matchs consécutifs dans cette compétition pour la première fois.Les défenseurs de United, [a href=\"/joueur/martinez-lisandro/GIzJAqQs/\" variant=\"link\"]Lisandro Martínez et [a href=\"/joueur/de-ligt-matthijs/hhRKVBXN/\" variant=\"link\"]Matthijs de Ligt, restent incertains. Forest devrait quant à lui encore être privé de [a href=\"/joueur/mcatee-james/zwOgsDSc/\" variant=\"link\"]James McAtee et de [a href=\"/joueur/wood-chris/Cp7L7Gro/\" variant=\"link\"]Chris Wood.Consultez la fiche du match sur Flashscore pour les toutes dernières informations sur les équipes.Analyse des paris sportifsLa fragilité défensive de United, associée à une attaque toujours capable de faire preuve d’une grande efficacité, laisse envisager [a href=\"/match/football/manchester-utd-ppjDR086/nottingham-UsushcZr/cotes/?mid=hdJHLojR\" variant=\"link\"]plus de 3,5 buts dans ce match.Auteur : Ryan FisherTraduit à l'aide de l'IA",
     "betting_analysis": "La fragilité défensive de United, associée à une attaque toujours capable de faire preuve d’une grande efficacité, laisse envisager [a href=\"/match/football/manchester-utd-ppjDR086/nottingham-UsushcZr/cotes/?mid=hdJHLojR\" variant=\"link\"]plus de 3,5 buts dans ce match.Auteur : Ryan FisherTraduit à l'aide de l'IA",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:37:45.281420+01:00",
+    "retrieved_at": "2026-12-27T21:57:31.122609+01:00",
     "home_team": "Manchester Utd",
     "away_team": "Nottingham Forest",
     "preview_first_seen_at": "2026-12-27T15:49:25.989649+01:00"
@@ -434,7 +434,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:37:47.724021+01:00",
+    "retrieved_at": "2026-12-27T21:57:32.916336+01:00",
     "home_team": "Brighton",
     "away_team": "Manchester Utd"
   },
@@ -453,7 +453,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:37:49.704924+01:00",
+    "retrieved_at": "2026-12-27T21:57:34.721318+01:00",
     "home_team": "Manchester Utd",
     "away_team": "Sunderland"
   },
@@ -472,7 +472,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:37:52.360818+01:00",
+    "retrieved_at": "2026-12-27T21:57:36.792147+01:00",
     "home_team": "Stade Brestois",
     "away_team": "Olympique de Marseille"
   },
@@ -480,7 +480,7 @@
     "sport": "football",
     "competition": "Premier League - Journée 17",
     "date": "2026-12-27",
-    "time_paris": "20:00",
+    "time_paris": "21:52",
     "participants": [
       "Crystal Palace",
       "Arsenal"
@@ -491,7 +491,7 @@
     "preview_full_text": "Alors que les buts tardifs continuent de compliquer la quête de [a href=\"/equipe/crystal-palace/AovF1Mia/\" variant=\"link\"]Crystal Palace de s’éloigner de la zone de relégation, le club reçoit une équipe d’[a href=\"/equipe/arsenal/hA1Zm19f/\" variant=\"link\"]Arsenal qui affichait à Noël sa plus large avance dans l’élite depuis les années 1930.Actus sur le match et forme actuelleLes difficultés de Palace à conserver ses avances continuent de freiner sa progression sous la direction de Thomas Frank. Le club a dilapidé une avance de 2-0 à Sunderland le week-end dernier et laissé passer l’occasion de sortir du top 3. Aucune équipe n’a encaissé plus de quatre buts dans le temps additionnel de la seconde période au cours d’un même mois civil, comme les Eagles en décembre. Ces buts leur ont coûté sept points. Palace reste toutefois invaincu lors de ses trois derniers matchs de championnat (1v, 2n) et n’a plus perdu de match officiel depuis le début du mois de décembre (2v, 3n). Une victoire 2-1 contre Manchester United figure dans cette série, mais Palace avait auparavant perdu trois matchs de championnat à domicile consécutifs. Le club se méfiera donc avant d’accueillir son premier derby londonien de Premier League de la saison.Arsenal a résisté au retour de Manchester United pour s’imposer 3-2 dimanche dernier et s’assurer sa plus large avance à Noël dans l’élite depuis 1932/33. Une seule des sept précédentes équipes de Premier League qui comptaient au moins six points d’avance à Noël n’a pas remporté le titre : Newcastle en 1995/96. Cette statistique constitue un encouragement supplémentaire pour l’équipe de Mikel Arteta, qui vise un record du club de 19 victoires à l’extérieur en match officiel sur une année civile. Le court déplacement de l’autre côté de la Tamise pourrait également jouer en faveur des Gunners. Ils sont invaincus lors de leurs 16 derniers derbys londoniens de Premier League à l’extérieur (10v, 6n), à trois unités de leur propre record établi à 19.Historique des confrontationsArsenal a remporté neuf des dix dernières confrontations (1n), ainsi que cinq de ses six derniers déplacements à Selhurst Park (1d).[image alt=\"Win Probability\" id=\"efec7fb8-b330-40bc-8bf0-bb4aeaa35167\" credit-line=\"Opta by StatsPerform\" guid=\"e51ee377-512b-4bf7-8714-1033d36d2319\" original-width=\"1920\" original-height=\"1080\" /]Hot Stats et Séries en coursPalace a exactement cadré quatre tirs lors de quatre de ses cinq derniers matchs de Premier League.Palace n’a pas marqué avant la 90e minute lors de trois de ses quatre derniers matchs de championnat à domicile.Arsenal possède le meilleur bilan de seconde période du championnat cette saison (2e mi-temps : 10v, 3n, 3d).Quatre des cinq derniers matchs de championnat d’Arsenal à l’extérieur ont produit exactement un but après la 70e minute.Joueurs clés et joueurs absentsAvec cinq contributions décisives lors de ses trois premières titularisations en Premier League (2b, 3pd), le joueur de Palace [a href=\"/joueur/osorio-dario/bX9wQWSA/\" variant=\"link\"]Darío Osorio pourrait devenir le premier joueur depuis Erling Haaland en 2022 à être décisif lors de chacune de ses quatre premières titularisations dans l’élite anglaise. [a href=\"/joueur/havertz-kai/rH8BZWiI/\" variant=\"link\"]Kai Havertz a marqué lors des deux derniers matchs d’Arsenal. Cinq de ses sept buts cette saison ont été inscrits avant la 30e minute.L’attaquant de Palace [a href=\"/joueur/mateta-jean-philippe/nsFUj6GN/\" variant=\"link\"]Jean-Philippe Mateta a dû quitter le terrain contre Sunderland en raison d’un problème présumé aux ischio-jambiers. [a href=\"/joueur/saka-bukayo/08NLEo06/\" variant=\"link\"]Bukayo Saka reste le seul absent important à déplorer du côté d’Arsenal.Consultez la fiche du match sur Flashscore pour les toutes dernières informations sur les équipes.Analyse des paris sportifsTrois des cinq derniers matchs de championnat de Palace ont produit au moins trois buts après la pause, tandis qu’Arsenal affiche un superbe bilan en seconde période. On pense donc à [a href=\"/match/football/arsenal-hA1Zm19f/crystal-palace-AovF1Mia/cotes/?mid=GEQx986L\" variant=\"link\"]plus de 2,5 buts en seconde période.Auteur : John PenningtonTraduit à l'aide de l'IA",
     "betting_analysis": "Trois des cinq derniers matchs de championnat de Palace ont produit au moins trois buts après la pause, tandis qu’Arsenal affiche un superbe bilan en seconde période. On pense donc à [a href=\"/match/football/arsenal-hA1Zm19f/crystal-palace-AovF1Mia/cotes/?mid=GEQx986L\" variant=\"link\"]plus de 2,5 buts en seconde période.Auteur : John PenningtonTraduit à l'aide de l'IA",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:37:55.210557+01:00",
+    "retrieved_at": "2026-12-27T21:57:38.851127+01:00",
     "home_team": "Crystal Palace",
     "away_team": "Arsenal",
     "preview_first_seen_at": "2026-12-27T15:49:25.989649+01:00"
@@ -511,7 +511,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:37:58.258914+01:00",
+    "retrieved_at": "2026-12-27T21:57:40.924665+01:00",
     "home_team": "Fulham",
     "away_team": "Arsenal"
   },
@@ -530,7 +530,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:38:00.744248+01:00",
+    "retrieved_at": "2026-12-27T21:57:43.025055+01:00",
     "home_team": "Coventry",
     "away_team": "Chelsea"
   },
@@ -549,7 +549,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:34:47.775882+01:00",
+    "retrieved_at": "2026-12-27T21:54:31.782909+01:00",
     "home_team": "FC Lorient",
     "away_team": "AJ Auxerre"
   },
@@ -568,7 +568,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:34:50.660859+01:00",
+    "retrieved_at": "2026-12-27T21:54:34.339685+01:00",
     "home_team": "AS Monaco",
     "away_team": "OGC Nice"
   },
@@ -587,7 +587,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:34:52.750437+01:00",
+    "retrieved_at": "2026-12-27T21:54:36.912001+01:00",
     "home_team": "Toulouse",
     "away_team": "SCO Angers"
   },
@@ -606,7 +606,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:34:55.038294+01:00",
+    "retrieved_at": "2026-12-27T21:54:39.075187+01:00",
     "home_team": "ESTAC",
     "away_team": "Stade Rennais"
   },
@@ -625,7 +625,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:34:57.533358+01:00",
+    "retrieved_at": "2026-12-27T21:54:41.491180+01:00",
     "home_team": "Le Mans",
     "away_team": "Olympique Lyonnais"
   },
@@ -644,7 +644,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:34:59.930370+01:00",
+    "retrieved_at": "2026-12-27T21:54:43.805030+01:00",
     "home_team": "LOSC",
     "away_team": "Strasbourg"
   },
@@ -663,7 +663,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:35:02.251247+01:00",
+    "retrieved_at": "2026-12-27T21:54:45.825819+01:00",
     "home_team": "Paris FC",
     "away_team": "Le Havre"
   },
@@ -682,7 +682,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:35:04.173980+01:00",
+    "retrieved_at": "2026-12-27T21:54:48.048781+01:00",
     "home_team": "RC Lens",
     "away_team": "PSG"
   },
@@ -701,7 +701,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:35:24.168919+01:00",
+    "retrieved_at": "2026-12-27T21:55:14.208821+01:00",
     "home_team": "Arsenal",
     "away_team": "Ipswich"
   },
@@ -720,7 +720,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:35:26.129777+01:00",
+    "retrieved_at": "2026-12-27T21:55:16.578552+01:00",
     "home_team": "Ipswich",
     "away_team": "Chelsea"
   },
@@ -739,7 +739,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:35:28.453357+01:00",
+    "retrieved_at": "2026-12-27T21:55:19.354953+01:00",
     "home_team": "Liverpool",
     "away_team": "Coventry"
   },
@@ -758,7 +758,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:35:30.644234+01:00",
+    "retrieved_at": "2026-12-27T21:55:21.943409+01:00",
     "home_team": "Vallecano",
     "away_team": "Atl. Madrid"
   },
@@ -777,7 +777,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:35:32.434912+01:00",
+    "retrieved_at": "2026-12-27T21:55:24.255385+01:00",
     "home_team": "Al-Nassr",
     "away_team": "Al Hilal"
   },
@@ -796,7 +796,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:35:34.478706+01:00",
+    "retrieved_at": "2026-12-27T21:55:27.051675+01:00",
     "home_team": "Bournemouth",
     "away_team": "Aston Villa"
   },
@@ -815,7 +815,7 @@
     "preview_full_text": "[a href=\"/equipe/tottenham/UDg08Ohm/\" variant=\"link\"]Tottenham espère se rapprocher des places européennes en prolongeant son impressionnante série d’invincibilité à domicile lors de la réception des prétendants à la Ligue des champions, [a href=\"/equipe/brighton/2XrRecc3/\" variant=\"link\"]Brighton, qui s’affirme comme un potentiel candidat au titre.Actus sur le match et forme actuelleÀ seulement cinq points du top 5 après le Boxing Day, Tottenham a évité un mois de décembre sans victoire en Premier League en mettant fin à une série de quatre matchs sans succès grâce à une victoire 1-0 à domicile contre le club de milieu de tableau Bournemouth. Il s’agissait de la cinquième victoire consécutive en championnat des Spurs sans encaisser de but. Cela souligne le rôle majeur de leur défense dans leur regain de forme en Premier League depuis la mi-octobre (6v, 2n, 3d). Cette tendance est encore plus marquée à domicile, où ils n’ont concédé que trois buts sur une série de six matchs de Premier League sans défaite durant cette période (4v, 2n).Brighton partageait la plus longue série de victoires de la compétition au terme du Boxing Day grâce à un mois de décembre sans défaite (3v, 2n), confirmé par une impressionnante victoire 4-0 à l’extérieur contre Fulham. Les Seagulls affichent un excellent bilan en Premier League contre les équipes moins bien classées. Ils ont signé sept clean sheets en huit matchs face aux équipes de la seconde moitié du classement après le Boxing Day (6v, 2n). L’équipe de Fabian Hürzeler s’est également montrée presque infranchissable à l’extérieur. Elle n’a encaissé des buts que contre Liverpool (2-0) et Hull (2-0), deux équipes du haut de tableau, lors de ses huit derniers déplacements dans cette compétition (4v, 2n, 2d).Historique des confrontationsCes équipes ont offert des affrontements passionnants ces derniers temps. Les deux équipes ont marqué et plus de 2,5 buts ont été inscrits lors des sept dernières confrontations. Tottenham n’a remporté aucune des quatre dernières (2n, 2d), avec notamment un match nul 2-2 et une défaite 4-1 lors des deux matchs à domicile de cette série.[image alt=\"Win Probability\" id=\"9949e555-ffde-4aa0-bbd6-e803bf5fd9dd\" credit-line=\"Opta by StatsPerform\" guid=\"4f817647-06bc-4f8d-b5dd-98eda34c8b51\" original-width=\"1920\" original-height=\"1080\" /]Hot Stats et Séries en coursSeul Everton (5) a inscrit moins de buts en première période en championnat que les Spurs cette saison.Moins de 2,5 buts ont été inscrits lors de neuf des dix derniers matchs de Tottenham en Premier League.Brighton a inscrit 11 de ses 15 buts à l’extérieur en championnat cette saison en seconde période.Brighton a remporté les dix matchs de Premier League cette saison où le club a ouvert le score.Joueurs clés et joueurs absentsAprès son but contre Bournemouth, cinq des sept dernières apparitions de [a href=\"/joueur/maddison-james/YwP0q0m8/\" variant=\"link\"]James Maddison en tant que buteur, toutes compétitions confondues, se sont soldées par des victoires à domicile. Sept des huit derniers buts de [a href=\"/joueur/ayari-yasin/vTrnQI0N/\" variant=\"link\"]Yasin Ayari avec son club ou sa sélection ont été inscrits lors de victoires. Trois d’entre eux l’ont été lors de succès à l’extérieur en Premier League, dont son but à Fulham samedi.[a href=\"/joueur/savio/faynRsvT/\" variant=\"link\"]Sávio et [a href=\"/joueur/marmoush-omar/44pYRYIC/\" variant=\"link\"]Omar Marmoush sont tous deux incertains pour Tottenham, tandis que [a href=\"/joueur/tzimas-stefanos/xn1K9Ep6/\" variant=\"link\"]Stefanos Tzimas se rapproche d’un retour après avoir été éloigné des terrains pendant près d’un an.Consultez la fiche du match sur Flashscore pour les toutes dernières informations sur les équipes.Analyse des paris sportifsLes deux équipes affichant une solide organisation défensive, [a href=\"/match/football/brighton-2XrRecc3/tottenham-UDg08Ohm/cotes/?mid=GWmGwKBC\" variant=\"link\"]ce match pourrait produire moins de 2,5 buts.Auteur : Aaron MurphyTraduit à l'aide de l'IA",
     "betting_analysis": "Les deux équipes affichant une solide organisation défensive, [a href=\"/match/football/brighton-2XrRecc3/tottenham-UDg08Ohm/cotes/?mid=GWmGwKBC\" variant=\"link\"]ce match pourrait produire moins de 2,5 buts.Auteur : Aaron MurphyTraduit à l'aide de l'IA",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:35:36.921003+01:00",
+    "retrieved_at": "2026-12-27T21:55:29.435538+01:00",
     "home_team": "Tottenham",
     "away_team": "Brighton",
     "preview_first_seen_at": "2026-12-27T15:49:25.989649+01:00"
@@ -835,7 +835,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:35:39.870954+01:00",
+    "retrieved_at": "2026-12-27T21:55:31.576916+01:00",
     "home_team": "Newcastle",
     "away_team": "Nottingham Forest"
   },
@@ -854,7 +854,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:35:41.811223+01:00",
+    "retrieved_at": "2026-12-27T21:55:34.513337+01:00",
     "home_team": "Monza",
     "away_team": "AC Milan"
   },
@@ -873,7 +873,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:35:43.875645+01:00",
+    "retrieved_at": "2026-12-27T21:55:36.641863+01:00",
     "home_team": "Crystal Palace",
     "away_team": "Bournemouth"
   },
@@ -892,7 +892,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:35:46.571569+01:00",
+    "retrieved_at": "2026-12-27T21:55:38.683662+01:00",
     "home_team": "Nottingham Forest",
     "away_team": "Fulham"
   },
@@ -911,7 +911,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:35:48.759596+01:00",
+    "retrieved_at": "2026-12-27T21:55:41.068828+01:00",
     "home_team": "Leeds",
     "away_team": "Everton"
   },
@@ -930,7 +930,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:35:51.194160+01:00",
+    "retrieved_at": "2026-12-27T21:55:43.331181+01:00",
     "home_team": "Brentford",
     "away_team": "Crystal Palace"
   },
@@ -949,7 +949,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:35:53.601783+01:00",
+    "retrieved_at": "2026-12-27T21:55:45.872232+01:00",
     "home_team": "AS Rome",
     "away_team": "Frosinone"
   },
@@ -968,7 +968,7 @@
     "preview_full_text": "Une des trois seules équipes à ne pas avoir encore perdu à domicile en championnat, [a href=\"/equipe/hull-city/S66R0t75/\" variant=\"link\"]Hull espère s’immiscer pleinement dans la course à l’Europe en profitant des difficultés de [a href=\"/equipe/leeds/tUxUbLR2/\" variant=\"link\"]Leeds à l’extérieur.Actus sur le match et forme actuelleMalgré un calendrier des fêtes particulièrement corsé sur le papier, Hull a admirablement réagi après sa courte défaite 2-1 contre Manchester City. Le club a arraché un match nul 1-1 face à Liverpool le lendemain de Noël pour préserver son invincibilité à domicile en championnat (3v, 6n). Une performance impressionnante pour une équipe annoncée parmi les favorites à la relégation avant la saison, qui abordait cette journée à quelques points seulement du top 5 de Premier League. Hull n’a perdu qu’un seul de ses sept derniers matchs, quel que soit le terrain (4v, 2n, 1d), et s’impose comme une équipe difficile à manœuvrer. Le club est aussi l’une des deux seules équipes à ne pas avoir encaissé plus de deux buts lors d’un match de Premier League cette saison. Sa défense constitue donc le socle de sa réussite.Leeds a immédiatement l’occasion de se racheter après sa défaite 2-0 contre Aston Villa le lendemain de Noël. Le club effectue un court déplacement dans l’East Yorkshire, avec le top 4 toujours à sa portée. L’irrégularité pénalise ses tentatives de s’installer dans les places européennes. Leeds a obtenu un résultat différent de celui du match précédent lors de chacune des cinq dernières journées (2v, 1n, 2d). Les trois matchs sans victoire sur cette période ont tous été disputés à l’extérieur. Une attaque inoffensive pourrait être le principal point faible de Leeds. Le club n’a pas marqué lors de cinq de ses six derniers déplacements, ni lors de ses trois plus récents. Cette série comprend trois défaites 2-0.Historique des confrontationsLe jour de ce match marquera exactement 14 ans depuis la dernière victoire de Hull à domicile contre Leeds (4n, 2d). Leeds a remporté quatre des six dernières confrontations en championnat, quel que soit le terrain (2n).[image alt=\"Win Probability\" id=\"a5e43064-99fb-4329-8c09-6a1c2076c541\" credit-line=\"Opta by StatsPerform\" guid=\"da492c90-e976-4c67-8119-a393b17d89ac\" original-width=\"1920\" original-height=\"1080\" /]Hot Stats et Séries en coursHuit des dix derniers matchs de Hull à domicile ont produit moins de 2,5 buts.Les six derniers matchs de championnat de Hull ont tous compté au moins un but en première période.Leeds est la seule équipe de Premier League à ne pas avoir encaissé de but dans les 15 premières minutes cette saison.Seul Tottenham (13) a disputé davantage de matchs de championnat avec moins de 2,5 buts que Leeds (11).Joueurs clés et joueurs absentsLe défenseur expérimenté de Hull [a href=\"/joueur/egan-john/rL1xRV7U/\" variant=\"link\"]John Egan a été le héros offensif contre Liverpool le lendemain de Noël. Il risque toutefois davantage d’attirer l’attention de l’arbitre, avec quatre cartons jaunes lors de ses six derniers matchs en club ou en sélection. Il tentera de contenir le meilleur buteur de Leeds en championnat, [a href=\"/joueur/calvert-lewin-dominic/0WmBe6U2/\" variant=\"link\"]Dominic Calvert-Lewin (10b). Celui-ci a inscrit deux de ses trois derniers buts en championnat dans le temps additionnel de la seconde période. Il avait également marqué lors de sa dernière confrontation avec Hull, en mars 2017.Les deux joueurs de Hull, [a href=\"/joueur/norton-cuffy-brooke/63jp0ZJd/\" variant=\"link\"]Brooke Norton-Cuffy et [a href=\"/joueur/douath-lucas/vuK0U09c/\" variant=\"link\"]Lucas Gourna-Douath, sont suspendus. [a href=\"/joueur/mendy-nobel/by4YfNNK/\" variant=\"link\"]Nobel Mendy est sorti en boitant contre Liverpool. Leeds ne semble pas avoir de nouveau souci physique à déplorer.Consultez la fiche du match sur Flashscore pour les toutes dernières informations sur les équipes.Analyse des paris sportifsLa crise d’effectif de Hull ne doit pas être sous-estimée, mais son invincibilité à domicile, combinée aux difficultés de Leeds à l’extérieur, fait du [a href=\"/match/football/hull-S66R0t75/leeds-tUxUbLR2/cotes/?mid=hMlqPKdJ\" variant=\"link\"]match nul un pari intéressant.Auteur : Matthew BillonTraduit à l'aide de l'IA",
     "betting_analysis": "La crise d’effectif de Hull ne doit pas être sous-estimée, mais son invincibilité à domicile, combinée aux difficultés de Leeds à l’extérieur, fait du [a href=\"/match/football/hull-S66R0t75/leeds-tUxUbLR2/cotes/?mid=hMlqPKdJ\" variant=\"link\"]match nul un pari intéressant.Auteur : Matthew BillonTraduit à l'aide de l'IA",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:35:55.933018+01:00",
+    "retrieved_at": "2026-12-27T21:55:47.787816+01:00",
     "home_team": "Hull City",
     "away_team": "Leeds",
     "preview_first_seen_at": "2026-12-27T15:49:25.989649+01:00"
@@ -988,7 +988,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:35:58.238030+01:00",
+    "retrieved_at": "2026-12-27T21:55:50.561911+01:00",
     "home_team": "Sunderland",
     "away_team": "Hull City"
   },
@@ -1007,7 +1007,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:36:00.286854+01:00",
+    "retrieved_at": "2026-12-27T21:55:53.578678+01:00",
     "home_team": "Fiorentina",
     "away_team": "Lazio"
   },
@@ -1026,7 +1026,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:36:02.417445+01:00",
+    "retrieved_at": "2026-12-27T21:55:55.946190+01:00",
     "home_team": "Benfica",
     "away_team": "Sporting"
   },
@@ -1045,7 +1045,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:36:03.631319+01:00",
+    "retrieved_at": "2026-12-27T21:55:57.633962+01:00",
     "home_team": "Rouen",
     "away_team": "Gap"
   },
@@ -1064,7 +1064,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:36:05.969712+01:00",
+    "retrieved_at": "2026-12-27T21:55:59.721524+01:00",
     "home_team": "Nice",
     "away_team": "Amiens"
   },
@@ -1083,7 +1083,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:36:08.319730+01:00",
+    "retrieved_at": "2026-12-27T21:56:02.126809+01:00",
     "home_team": "Chamonix Mont-Blanc",
     "away_team": "Briancon"
   },
@@ -1102,7 +1102,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:36:10.710355+01:00",
+    "retrieved_at": "2026-12-27T21:56:04.483234+01:00",
     "home_team": "Grenoble",
     "away_team": "Cergy-Pontoise"
   },
@@ -1121,7 +1121,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:36:12.645694+01:00",
+    "retrieved_at": "2026-12-27T21:56:06.695398+01:00",
     "home_team": "Girondins de Bordeaux",
     "away_team": "Anglet"
   },
@@ -1140,7 +1140,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:36:15.039548+01:00",
+    "retrieved_at": "2026-12-27T21:56:08.865268+01:00",
     "home_team": "Angers",
     "away_team": "Olympique de Marseille"
   },
@@ -1159,7 +1159,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:36:17.540265+01:00",
+    "retrieved_at": "2026-12-27T21:56:11.083572+01:00",
     "home_team": "Gap",
     "away_team": "Grenoble"
   },
@@ -1178,7 +1178,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:36:19.831242+01:00",
+    "retrieved_at": "2026-12-27T21:56:13.631376+01:00",
     "home_team": "Briancon",
     "away_team": "Girondins de Bordeaux"
   },
@@ -1197,7 +1197,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:36:22.273348+01:00",
+    "retrieved_at": "2026-12-27T21:56:15.888006+01:00",
     "home_team": "Amiens",
     "away_team": "Chamonix Mont-Blanc"
   },
@@ -1216,7 +1216,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:36:24.718186+01:00",
+    "retrieved_at": "2026-12-27T21:56:18.240461+01:00",
     "home_team": "Olympique de Marseille",
     "away_team": "Nice"
   },
@@ -1235,7 +1235,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:36:26.900262+01:00",
+    "retrieved_at": "2026-12-27T21:56:20.566012+01:00",
     "home_team": "Anglet",
     "away_team": "Rouen"
   },
@@ -1254,7 +1254,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:36:29.479795+01:00",
+    "retrieved_at": "2026-12-27T21:56:22.717734+01:00",
     "home_team": "Cergy-Pontoise",
     "away_team": "Angers"
   },
@@ -1273,7 +1273,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:36:31.627857+01:00",
+    "retrieved_at": "2026-12-27T21:56:24.955080+01:00",
     "home_team": "Angers",
     "away_team": "Gap"
   },
@@ -1292,7 +1292,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:36:33.978722+01:00",
+    "retrieved_at": "2026-12-27T21:56:27.112465+01:00",
     "home_team": "Briancon",
     "away_team": "Anglet"
   },
@@ -1311,7 +1311,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:36:36.283046+01:00",
+    "retrieved_at": "2026-12-27T21:56:29.407447+01:00",
     "home_team": "Rouen",
     "away_team": "Grenoble"
   },
@@ -1330,7 +1330,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:36:38.936511+01:00",
+    "retrieved_at": "2026-12-27T21:56:31.559807+01:00",
     "home_team": "Nice",
     "away_team": "Cergy-Pontoise"
   },
@@ -1349,7 +1349,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:36:41.468556+01:00",
+    "retrieved_at": "2026-12-27T21:56:33.833885+01:00",
     "home_team": "Girondins de Bordeaux",
     "away_team": "Amiens"
   },
@@ -1368,7 +1368,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:36:43.978909+01:00",
+    "retrieved_at": "2026-12-27T21:56:36.109942+01:00",
     "home_team": "Chamonix Mont-Blanc",
     "away_team": "Olympique de Marseille"
   },
@@ -1387,7 +1387,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:36:46.507351+01:00",
+    "retrieved_at": "2026-12-27T21:56:38.705092+01:00",
     "home_team": "Florida Panthers",
     "away_team": "Montréal Canadiens"
   },
@@ -1406,7 +1406,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:36:48.660834+01:00",
+    "retrieved_at": "2026-12-27T21:56:40.685756+01:00",
     "home_team": "Tampa Bay Lightning",
     "away_team": "Montréal Canadiens"
   },
@@ -1425,7 +1425,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:36:50.923382+01:00",
+    "retrieved_at": "2026-12-27T21:56:42.907932+01:00",
     "home_team": "Montréal Canadiens",
     "away_team": "Columbus Blue Jackets"
   },
@@ -1444,7 +1444,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:36:52.968505+01:00",
+    "retrieved_at": "2026-12-27T21:56:45.330592+01:00",
     "home_team": "Carolina Hurricanes",
     "away_team": "Tampa Bay Lightning"
   },
@@ -1463,7 +1463,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:36:55.398591+01:00",
+    "retrieved_at": "2026-12-27T21:56:47.742960+01:00",
     "home_team": "Florida Panthers",
     "away_team": "Buffalo Sabres"
   },
@@ -1482,7 +1482,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:36:57.330147+01:00",
+    "retrieved_at": "2026-12-27T21:56:49.824500+01:00",
     "home_team": "Carolina Hurricanes",
     "away_team": "Pittsburgh Penguins"
   },
@@ -1501,7 +1501,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:36:59.566727+01:00",
+    "retrieved_at": "2026-12-27T21:56:51.942197+01:00",
     "home_team": "Detroit Red Wings",
     "away_team": "Carolina Hurricanes"
   },
@@ -1520,7 +1520,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:37:02.106933+01:00",
+    "retrieved_at": "2026-12-27T21:56:54.357222+01:00",
     "home_team": "Montréal Canadiens",
     "away_team": "Dallas Stars"
   },
@@ -1539,7 +1539,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:37:05.032109+01:00",
+    "retrieved_at": "2026-12-27T21:56:56.384377+01:00",
     "home_team": "Washington Capitals",
     "away_team": "Columbus Blue Jackets"
   },
@@ -1558,7 +1558,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:37:07.740956+01:00",
+    "retrieved_at": "2026-12-27T21:56:58.630320+01:00",
     "home_team": "New York Rangers",
     "away_team": "Detroit Red Wings"
   },
@@ -1577,7 +1577,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:37:11.047653+01:00",
+    "retrieved_at": "2026-12-27T21:57:01.113173+01:00",
     "home_team": "New Jersey Devils",
     "away_team": "Boston Bruins"
   },
@@ -1596,7 +1596,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:37:14.520738+01:00",
+    "retrieved_at": "2026-12-27T21:57:03.658345+01:00",
     "home_team": "Buffalo Sabres",
     "away_team": "Detroit Red Wings"
   },
@@ -1615,7 +1615,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:37:17.081327+01:00",
+    "retrieved_at": "2026-12-27T21:57:06.261917+01:00",
     "home_team": "Dallas Stars",
     "away_team": "New York Rangers"
   },
@@ -1634,7 +1634,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:37:19.678081+01:00",
+    "retrieved_at": "2026-12-27T21:57:08.395966+01:00",
     "home_team": "Boston Bruins",
     "away_team": "Edmonton Oilers"
   },
@@ -1653,7 +1653,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:37:22.346395+01:00",
+    "retrieved_at": "2026-12-27T21:57:10.724233+01:00",
     "home_team": "Columbus Blue Jackets",
     "away_team": "Edmonton Oilers"
   },
@@ -1672,7 +1672,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:37:24.850820+01:00",
+    "retrieved_at": "2026-12-27T21:57:13.025696+01:00",
     "home_team": "Ottawa Senators",
     "away_team": "Pittsburgh Penguins"
   },
@@ -1691,7 +1691,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:37:27.223089+01:00",
+    "retrieved_at": "2026-12-27T21:57:15.292813+01:00",
     "home_team": "Washington Capitals",
     "away_team": "Edmonton Oilers"
   },
@@ -1710,7 +1710,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:37:29.888440+01:00",
+    "retrieved_at": "2026-12-27T21:57:18.262073+01:00",
     "home_team": "Pittsburgh Penguins",
     "away_team": "Minnesota Wild"
   },
@@ -1729,7 +1729,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:37:32.649123+01:00",
+    "retrieved_at": "2026-12-27T21:57:20.457750+01:00",
     "home_team": "Detroit Red Wings",
     "away_team": "Edmonton Oilers"
   },
@@ -1748,7 +1748,7 @@
     "preview_full_text": "",
     "betting_analysis": "",
     "odds": [],
-    "retrieved_at": "2026-12-27T19:37:35.490928+01:00",
+    "retrieved_at": "2026-12-27T21:57:22.439048+01:00",
     "home_team": "St. Louis Blues",
     "away_team": "New York Rangers"
   }
