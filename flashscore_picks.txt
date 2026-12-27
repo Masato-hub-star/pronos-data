@@ -46,11 +46,11 @@ URL: https://www.flashscore.fr/match/tennis/putintseva-yulia-W2BCKjLQ/vekic-donn
 URL: https://www.flashscore.fr/match/tennis/cocciaretto-elisabetta-pA0aW3EL/tauson-clara-2PPTHPya/
 ---
 
-19:00 | TENNIS | Alexander Zverev - Casper Ruud
+19:25 | TENNIS | Alexander Zverev - Casper Ruud
 URL: https://www.flashscore.fr/match/tennis/ruud-casper-zN9UpRqp/zverev-alexander-dGbUhw9m/
 ---
 
-17:30 | TENNIS | Daniil Medvedev - Lorenzo Musetti
+17:50 | TENNIS | Daniil Medvedev - Lorenzo Musetti
 URL: https://www.flashscore.fr/match/tennis/medvedev-daniil-O8qG0Nhb/musetti-lorenzo-xtH2ODVI/
 ---
 
@@ -112,7 +112,7 @@ URL: https://www.flashscore.fr/match/football/arsenal-hA1Zm19f/crystal-palace-Ao
 URL: https://www.flashscore.fr/match/football/arsenal-hA1Zm19f/fulham-69ZiU2Om/
 ---
 
-15:46 | FOOTBALL | Coventry - Chelsea
+16:54 | FOOTBALL | Coventry - Chelsea
 URL: https://www.flashscore.fr/match/football/chelsea-4fGZN2oK/coventry-GOvB22xg/
 ---
 
