@@ -1,0 +1,158 @@
+{
+  "fetched_at": "2026-12-28T20:05:00.728549+02:00",
+  "date": "2026-12-28",
+  "source_url": "https://ratingbet.com/math-predictions/2026-12-28/",
+  "match_count": 3,
+  "matches": [
+    {
+      "match_id": "arouca-vs-gil-vicente",
+      "home_team": "Gil Vicente",
+      "away_team": "Arouca",
+      "date": "2026-12-28",
+      "time_utc": "",
+      "time_paris": "13:45",
+      "league": "Portugal: Primeira Liga Portugal",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": 2.2,
+            "prob_pct": 40
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "under": {
+            "odd": 1.7,
+            "prob_pct": 57
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": 1.89,
+            "prob_pct": 47
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "fc-porto-vs-nacional",
+      "home_team": "FC Porto",
+      "away_team": "Nacional",
+      "date": "2026-12-28",
+      "time_utc": "",
+      "time_paris": "15:45",
+      "league": "Portugal: Primeira Liga Portugal",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": 1.09,
+            "prob_pct": 93
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": 1.38,
+            "prob_pct": 47
+          },
+          "under": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "no": {
+            "odd": 1.52,
+            "prob_pct": 52
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "Arnett Gardens",
+      "away_team": "Cavalier SC",
+      "date": "2026-12-28",
+      "time_utc": "",
+      "time_paris": "20:00",
+      "league": "Jamaica: Premier League Jamaica",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": 1.82,
+            "prob_pct": 29
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": 1.68,
+            "prob_pct": 37
+          },
+          "under": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": 1.6,
+            "prob_pct": 53
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    }
+  ]
+}

@@ -1,5 +1,13 @@
+19:30 | TENNIS | Novak Djokovic - Alexander Zverev
+URL: https://www.flashscore.fr/match/tennis/djokovic-novak-AZg49Et9/zverev-alexander-dGbUhw9m/
+---
+
 02:00 | TENNIS | Arthur Fils - Arthur Fery
 URL: https://www.flashscore.fr/match/tennis/arthur-fils-IoIhUqIN/fery-arthur-SKxbA6KA/
+---
+
+11:30 | TENNIS | Felix Auger-Aliassime - Flavio Cobolli
+URL: https://www.flashscore.fr/match/tennis/auger-aliassime-felix-CzXh4LAb/cobolli-flavio-zDtaCcPe/
 ---
 
 10:00 | TENNIS | Maja Chwalinska - Belinda Bencic
@@ -18,6 +26,10 @@ URL: https://www.flashscore.fr/match/tennis/lehecka-jiri-6PlgfXKR/tsitsipas-stef
 URL: https://www.flashscore.fr/match/tennis/shelton-ben-QNuG0Gzb/shevchenko-alexander-jTIB3FIA/
 ---
 
+00:30 | TENNIS | Alexander Blockx - Tomas Martin Etcheverry
+URL: https://www.flashscore.fr/match/tennis/blockx-alexander-xll0TzGG/etcheverry-tomas-martin-AXL5qpKa/
+---
+
 11:30 | TENNIS | Hubert Hurkacz - Jérôme Kym
 URL: https://www.flashscore.fr/match/tennis/hurkacz-hubert-zuHOBnY9/kym-jer-me-0dNeJ8OB/
 ---
@@ -34,8 +46,32 @@ URL: https://www.flashscore.fr/match/tennis/gauff-coco-f5BXmEH6/putintseva-yulia
 URL: https://www.flashscore.fr/match/tennis/noskova-linda-zHMiAkw6/sakkari-maria-KjsokFUj/
 ---
 
+09:00 | TENNIS | Rinky Hijikata - Arthur Fery
+URL: https://www.flashscore.fr/match/tennis/fery-arthur-SKxbA6KA/hijikata-rinky-f9eT4NTQ/
+---
+
 03:00 | TENNIS | Dino Prizmic - Alexander Shevchenko
 URL: https://www.flashscore.fr/match/tennis/prizmic-dino-YcluY2Zi/shevchenko-alexander-jTIB3FIA/
+---
+
+10:00 | TENNIS | Victoria Mboko - Elisabetta Cocciaretto
+URL: https://www.flashscore.fr/match/tennis/cocciaretto-elisabetta-pA0aW3EL/mboko-victoria-AqVez8TJ/
+---
+
+03:00 | TENNIS | Yannick Hanfmann - Jérôme Kym
+URL: https://www.flashscore.fr/match/tennis/hanfmann-yannick-zLJYYbhm/kym-jer-me-0dNeJ8OB/
+---
+
+04:30 | TENNIS | Tamara Korpatsch - Belinda Bencic
+URL: https://www.flashscore.fr/match/tennis/bencic-belinda-ObGlDvu0/korpatsch-tamara-KhTa5tH1/
+---
+
+07:30 | TENNIS | Talia Gibson - Emma Raducanu
+URL: https://www.flashscore.fr/match/tennis/gibson-talia-8GwNXON6/raducanu-emma-YmIZde1B/
+---
+
+02:00 | TENNIS | Elise Mertens - Solana Sierra
+URL: https://www.flashscore.fr/match/tennis/mertens-elise-Y1ZrrUtl/sierra-solana-E5xrmfn5/
 ---
 
 04:30 | TENNIS | Donna Vekic - Yulia Putintseva
@@ -46,48 +82,36 @@ URL: https://www.flashscore.fr/match/tennis/putintseva-yulia-W2BCKjLQ/vekic-donn
 URL: https://www.flashscore.fr/match/tennis/cocciaretto-elisabetta-pA0aW3EL/tauson-clara-2PPTHPya/
 ---
 
-21:25 | TENNIS | Alexander Zverev - Casper Ruud
-URL: https://www.flashscore.fr/match/tennis/ruud-casper-zN9UpRqp/zverev-alexander-dGbUhw9m/
----
-
-19:48 | TENNIS | Daniil Medvedev - Lorenzo Musetti
-URL: https://www.flashscore.fr/match/tennis/medvedev-daniil-O8qG0Nhb/musetti-lorenzo-xtH2ODVI/
----
-
-10:00 | TENNIS | Petr Nesterov - Roan Jones
-URL: https://www.flashscore.fr/match/tennis/jones-roan-b5k92j1c/nesterov-petr-OvQcnjPp/
----
-
-09:00 | TENNIS | Filip Cristian Jianu - Nikita Mashtakov
-URL: https://www.flashscore.fr/match/tennis/jianu-filip-cristian-CpC7C67k/mashtakov-nikita-SC4vdKb1/
----
-
-09:00 | TENNIS | Andreea Prisacariu - Sara Victoria Balan
-URL: https://www.flashscore.fr/match/tennis/balan-sara-victoria-dbf60MlR/prisacariu-andreea-APJPAjJh/
----
-
-10:00 | TENNIS | Amarni Banks - Gala Ivanovic
-URL: https://www.flashscore.fr/match/tennis/banks-amarni-pWwx5ylk/ivanovic-gala-xAN9eFGN/
+16:15 | FOOTBALL | Real Madrid - Getafe
+URL: https://www.flashscore.fr/match/football/getafe-dboeiWOt/real-madrid-W8mj7MDD/
 ---
 
 21:00 | FOOTBALL | Espanyol - Barcelone
 URL: https://www.flashscore.fr/match/football/barcelone-SKbpVP5K/espanyol-QFfPdh1J/
 ---
 
+20:45 | FOOTBALL | RC Lens - PSG
+URL: https://www.flashscore.fr/match/football/lens-IBmris38/psg-CjhkPw0k/
+---
+
+17:30 | FOOTBALL | Manchester City - Tottenham
+URL: https://www.flashscore.fr/match/football/manchester-city-Wtn9Stg0/tottenham-UDg08Ohm/
+---
+
 21:15 | FOOTBALL | Everton - Manchester City
 Flashscore conclusion:
-City ne semble pas parvenir à régler ses problèmes défensifs. Parier sur [a href="/match/football/everton-KluSTr9s/manchester-city-Wtn9Stg0/cotes/?mid=CrmTS2cf" variant="link"]les deux équipes marquent pourrait donc être plus prudent que de choisir un vainqueur.Auteur : Chris WilsonTraduit à l'aide de l'IA
+City ne semble pas parvenir à régler ses problèmes défensifs. On voit [a href="/match/football/everton-KluSTr9s/manchester-city-Wtn9Stg0/cotes/?mid=CrmTS2cf" variant="link"]les deux équipes marquer dans cette affiche.Auteur : Chris WilsonTraduit à l'aide de l'IA
 URL: https://www.flashscore.fr/match/football/everton-KluSTr9s/manchester-city-Wtn9Stg0/
 ---
 
 21:15 | FOOTBALL | Aston Villa - Liverpool
+Flashscore conclusion:
+Les neuf dernières confrontations de Premier League à Villa Park ont produit une moyenne de 4,8 buts par match. On pense donc à [a href="/match/football/aston-villa-W00wmLO0/liverpool-lId4TMwf/cotes/?mid=2kB3CsDD" variant="link"]plus de 3,5 buts ici.Auteur : Peter StavrinouTraduit à l'aide de l'IA
 URL: https://www.flashscore.fr/match/football/aston-villa-W00wmLO0/liverpool-lId4TMwf/
 ---
 
-19:23 | FOOTBALL | Manchester Utd - Nottingham Forest
-Flashscore conclusion:
-La fragilité défensive de United, associée à une attaque toujours capable de faire preuve d’une grande efficacité, laisse envisager [a href="/match/football/manchester-utd-ppjDR086/nottingham-UsushcZr/cotes/?mid=hdJHLojR" variant="link"]plus de 3,5 buts dans ce match.Auteur : Ryan FisherTraduit à l'aide de l'IA
-URL: https://www.flashscore.fr/match/football/manchester-utd-ppjDR086/nottingham-UsushcZr/
+15:00 | FOOTBALL | Chelsea - Newcastle
+URL: https://www.flashscore.fr/match/football/chelsea-4fGZN2oK/newcastle-p6ahwuwJ/
 ---
 
 13:30 | FOOTBALL | Brighton - Manchester Utd
@@ -95,25 +119,13 @@ URL: https://www.flashscore.fr/match/football/brighton-2XrRecc3/manchester-utd-p
 ---
 
 20:30 | FOOTBALL | Manchester Utd - Sunderland
+Flashscore conclusion:
+Après une victoire qui a fait du bien au moral, [a href="/match/football/manchester-utd-ppjDR086/sunderland-WSzc94ws/cotes/?mid=zgn0s2Cm" variant="link"]United pourrait s'imposer sans encaisser de but compte tenu des absences offensives côté Sunderland.Auteur : Ryan FisherTraduit à l'aide de l'IA
 URL: https://www.flashscore.fr/match/football/manchester-utd-ppjDR086/sunderland-WSzc94ws/
 ---
 
 17:00 | FOOTBALL | Stade Brestois - Olympique de Marseille
 URL: https://www.flashscore.fr/match/football/brest-Cr4VGaUl/marseille-SblU3Hee/
----
-
-21:52 | FOOTBALL | Crystal Palace - Arsenal
-Flashscore conclusion:
-Trois des cinq derniers matchs de championnat de Palace ont produit au moins trois buts après la pause, tandis qu’Arsenal affiche un superbe bilan en seconde période. On pense donc à [a href="/match/football/arsenal-hA1Zm19f/crystal-palace-AovF1Mia/cotes/?mid=GEQx986L" variant="link"]plus de 2,5 buts en seconde période.Auteur : John PenningtonTraduit à l'aide de l'IA
-URL: https://www.flashscore.fr/match/football/arsenal-hA1Zm19f/crystal-palace-AovF1Mia/
----
-
-20:30 | FOOTBALL | Fulham - Arsenal
-URL: https://www.flashscore.fr/match/football/arsenal-hA1Zm19f/fulham-69ZiU2Om/
----
-
-16:54 | FOOTBALL | Coventry - Chelsea
-URL: https://www.flashscore.fr/match/football/chelsea-4fGZN2oK/coventry-GOvB22xg/
 ---
 
 21:00 | FOOTBALL | FC Lorient - AJ Auxerre
@@ -144,8 +156,10 @@ URL: https://www.flashscore.fr/match/football/lille-pfDZL71o/strasbourg-nP6UzIU1
 URL: https://www.flashscore.fr/match/football/le-havre-CIEe04GT/paris-fc-0OEHEprs/
 ---
 
-20:45 | FOOTBALL | RC Lens - PSG
-URL: https://www.flashscore.fr/match/football/lens-IBmris38/psg-CjhkPw0k/
+20:30 | FOOTBALL | Fulham - Arsenal
+Flashscore conclusion:
+La mauvaise passe actuelle de Fulham le rend particulièrement vulnérable. On imagine [a href="/match/football/arsenal-hA1Zm19f/fulham-69ZiU2Om/cotes/?mid=K8jyRtS6" variant="link"]une victoire d’Arsenal avec un handicap de -1. Auteur : Matthew BillonTraduit à l'aide de l'IA
+URL: https://www.flashscore.fr/match/football/arsenal-hA1Zm19f/fulham-69ZiU2Om/
 ---
 
 16:00 | FOOTBALL | Arsenal - Ipswich
@@ -153,6 +167,8 @@ URL: https://www.flashscore.fr/match/football/arsenal-hA1Zm19f/ipswich-thqhB2MB/
 ---
 
 21:15 | FOOTBALL | Ipswich - Chelsea
+Flashscore conclusion:
+La belle forme offensive de Chelsea laisse penser à une [a href="/match/football/chelsea-4fGZN2oK/ipswich-thqhB2MB/cotes/?mid=KStVnOlQ" variant="link"]victoire à l’extérieur avec plus de 2,5 buts.Auteur : John PenningtonTraduit à l'aide de l'IA
 URL: https://www.flashscore.fr/match/football/chelsea-4fGZN2oK/ipswich-thqhB2MB/
 ---
 
@@ -174,12 +190,22 @@ URL: https://www.flashscore.fr/match/football/aston-villa-W00wmLO0/bournemouth-O
 
 20:30 | FOOTBALL | Tottenham - Brighton
 Flashscore conclusion:
-Les deux équipes affichant une solide organisation défensive, [a href="/match/football/brighton-2XrRecc3/tottenham-UDg08Ohm/cotes/?mid=GWmGwKBC" variant="link"]ce match pourrait produire moins de 2,5 buts.Auteur : Aaron MurphyTraduit à l'aide de l'IA
+Les deux équipes affichent une solide organisation défensive et [a href="/match/football/brighton-2XrRecc3/tottenham-UDg08Ohm/cotes/?mid=GWmGwKBC" variant="link"]ce match pourrait produire moins de 2,5 buts.Auteur : Aaron MurphyTraduit à l'aide de l'IA
 URL: https://www.flashscore.fr/match/football/brighton-2XrRecc3/tottenham-UDg08Ohm/
 ---
 
 20:30 | FOOTBALL | Newcastle - Nottingham Forest
+Flashscore conclusion:
+Compte tenu de la forme récente de Newcastle et de son avantage à domicile pendant cette période chargée des fêtes, [a href="/match/football/newcastle-p6ahwuwJ/nottingham-UsushcZr/cotes/?mid=86p8uts0" variant="link"]une victoire des locaux avec les deux équipes qui marquent est envisageable.Auteur : Ben OlawumiTraduit à l'aide de l'IA
 URL: https://www.flashscore.fr/match/football/newcastle-p6ahwuwJ/nottingham-UsushcZr/
+---
+
+20:45 | FOOTBALL | Bologne - Juventus
+URL: https://www.flashscore.fr/match/football/bologna-0M9xNN8N/juventus-C06aJvIB/
+---
+
+12:30 | FOOTBALL | Inter - Sassuolo
+URL: https://www.flashscore.fr/match/football/inter-Iw7eKK25/sassuolo-QDdvI0zl/
 ---
 
 20:45 | FOOTBALL | Monza - AC Milan
@@ -187,7 +213,13 @@ URL: https://www.flashscore.fr/match/football/ac-milan-8Sa8HInO/monza-4YSMlwj7/
 ---
 
 20:30 | FOOTBALL | Crystal Palace - Bournemouth
+Flashscore conclusion:
+Il est difficile d’imaginer l’une ou l’autre de ces équipes réaliser un clean sheet. On pense donc que [a href="/match/football/bournemouth-OtpNdwrc/crystal-palace-AovF1Mia/cotes/?mid=QRlLUOSs" variant="link"]les deux équipes pourraient marquer ici.Auteur : Matt JonesTraduit à l'aide de l'IA
 URL: https://www.flashscore.fr/match/football/bournemouth-OtpNdwrc/crystal-palace-AovF1Mia/
+---
+
+14:00 | FOOTBALL | Villarreal - FC Séville
+URL: https://www.flashscore.fr/match/football/sevilla-h8oAv4Ts/villarreal-lUatW5jE/
 ---
 
 16:00 | FOOTBALL | Nottingham Forest - Fulham
@@ -196,32 +228,6 @@ URL: https://www.flashscore.fr/match/football/fulham-69ZiU2Om/nottingham-UsushcZ
 
 21:00 | FOOTBALL | Leeds - Everton
 URL: https://www.flashscore.fr/match/football/everton-KluSTr9s/leeds-tUxUbLR2/
----
-
-16:00 | FOOTBALL | Brentford - Crystal Palace
-URL: https://www.flashscore.fr/match/football/brentford-xYe7DwID/crystal-palace-AovF1Mia/
----
-
-18:00 | FOOTBALL | AS Rome - Frosinone
-URL: https://www.flashscore.fr/match/football/as-roma-zVqqL0ma/frosinone-pfo9H1Wp/
----
-
-20:30 | FOOTBALL | Hull City - Leeds
-Flashscore conclusion:
-La crise d’effectif de Hull ne doit pas être sous-estimée, mais son invincibilité à domicile, combinée aux difficultés de Leeds à l’extérieur, fait du [a href="/match/football/hull-S66R0t75/leeds-tUxUbLR2/cotes/?mid=hMlqPKdJ" variant="link"]match nul un pari intéressant.Auteur : Matthew BillonTraduit à l'aide de l'IA
-URL: https://www.flashscore.fr/match/football/hull-city-S66R0t75/leeds-tUxUbLR2/
----
-
-16:00 | FOOTBALL | Sunderland - Hull City
-URL: https://www.flashscore.fr/match/football/hull-city-S66R0t75/sunderland-WSzc94ws/
----
-
-15:00 | FOOTBALL | Fiorentina - Lazio
-URL: https://www.flashscore.fr/match/football/fiorentina-Q3A3IbXH/lazio-URcSl02h/
----
-
-21:45 | FOOTBALL | Benfica - Sporting
-URL: https://www.flashscore.fr/match/football/benfica-zBkyuyRI/sporting-tljXuHBC/
 ---
 
 20:00 | HOCKEY | Rouen - Gap
@@ -312,32 +318,32 @@ URL: https://www.flashscore.fr/match/hockey/columbus-blue-jackets-0vCzmbQ5/montr
 URL: https://www.flashscore.fr/match/hockey/carolina-hurricanes-Sx0gl0tm/tampa-bay-lightning-YVE3zk1c/
 ---
 
+01:00 | HOCKEY | Pittsburgh Penguins - Carolina Hurricanes
+URL: https://www.flashscore.fr/match/hockey/carolina-hurricanes-Sx0gl0tm/pittsburgh-penguins-AkN0nWU6/
+---
+
 01:00 | HOCKEY | Florida Panthers - Buffalo Sabres
 URL: https://www.flashscore.fr/match/hockey/buffalo-sabres-UobjtMIP/florida-panthers-fc1eq8Pp/
 ---
 
-03:35 | HOCKEY | Carolina Hurricanes - Pittsburgh Penguins
-URL: https://www.flashscore.fr/match/hockey/carolina-hurricanes-Sx0gl0tm/pittsburgh-penguins-AkN0nWU6/
+01:00 | HOCKEY | Tampa Bay Lightning - Buffalo Sabres
+URL: https://www.flashscore.fr/match/hockey/buffalo-sabres-UobjtMIP/tampa-bay-lightning-YVE3zk1c/
 ---
 
 20:00 | HOCKEY | Detroit Red Wings - Carolina Hurricanes
 URL: https://www.flashscore.fr/match/hockey/carolina-hurricanes-Sx0gl0tm/detroit-red-wings-dnJdmCF0/
 ---
 
-01:00 | HOCKEY | Montréal Canadiens - Dallas Stars
-URL: https://www.flashscore.fr/match/hockey/dallas-stars-vVAvnIuC/montreal-canadiens-nu2G7VWc/
+01:00 | HOCKEY | Columbus Blue Jackets - Boston Bruins
+URL: https://www.flashscore.fr/match/hockey/boston-bruins-jeans23J/columbus-blue-jackets-0vCzmbQ5/
 ---
 
-04:39 | HOCKEY | Washington Capitals - Columbus Blue Jackets
+20:00 | HOCKEY | Columbus Blue Jackets - Washington Capitals
 URL: https://www.flashscore.fr/match/hockey/columbus-blue-jackets-0vCzmbQ5/washington-capitals-UND9nmoG/
 ---
 
 01:00 | HOCKEY | New York Rangers - Detroit Red Wings
 URL: https://www.flashscore.fr/match/hockey/detroit-red-wings-dnJdmCF0/new-york-rangers-O4zxeyWN/
----
-
-01:00 | HOCKEY | New Jersey Devils - Boston Bruins
-URL: https://www.flashscore.fr/match/hockey/boston-bruins-jeans23J/new-jersey-devils-Kh0O591A/
 ---
 
 01:00 | HOCKEY | Buffalo Sabres - Detroit Red Wings
@@ -352,27 +358,27 @@ URL: https://www.flashscore.fr/match/hockey/dallas-stars-vVAvnIuC/new-york-range
 URL: https://www.flashscore.fr/match/hockey/boston-bruins-jeans23J/edmonton-oilers-Mg0qoxeI/
 ---
 
-00:00 | HOCKEY | Columbus Blue Jackets - Edmonton Oilers
-URL: https://www.flashscore.fr/match/hockey/columbus-blue-jackets-0vCzmbQ5/edmonton-oilers-Mg0qoxeI/
----
-
 20:00 | HOCKEY | Ottawa Senators - Pittsburgh Penguins
 URL: https://www.flashscore.fr/match/hockey/ottawa-senators-noTCHmWM/pittsburgh-penguins-AkN0nWU6/
+---
+
+01:00 | HOCKEY | Washington Capitals - Ottawa Senators
+URL: https://www.flashscore.fr/match/hockey/ottawa-senators-noTCHmWM/washington-capitals-UND9nmoG/
+---
+
+21:00 | HOCKEY | Pittsburgh Penguins - Edmonton Oilers
+URL: https://www.flashscore.fr/match/hockey/edmonton-oilers-Mg0qoxeI/pittsburgh-penguins-AkN0nWU6/
 ---
 
 01:00 | HOCKEY | Washington Capitals - Edmonton Oilers
 URL: https://www.flashscore.fr/match/hockey/edmonton-oilers-Mg0qoxeI/washington-capitals-UND9nmoG/
 ---
 
+01:00 | HOCKEY | Carolina Hurricanes - Nashville Predators
+URL: https://www.flashscore.fr/match/hockey/carolina-hurricanes-Sx0gl0tm/nashville-predators-QV0K6kn4/
+---
+
 00:00 | HOCKEY | Pittsburgh Penguins - Minnesota Wild
 URL: https://www.flashscore.fr/match/hockey/minnesota-wild-j9Ck7BHi/pittsburgh-penguins-AkN0nWU6/
----
-
-21:30 | HOCKEY | Detroit Red Wings - Edmonton Oilers
-URL: https://www.flashscore.fr/match/hockey/detroit-red-wings-dnJdmCF0/edmonton-oilers-Mg0qoxeI/
----
-
-23:00 | HOCKEY | St. Louis Blues - New York Rangers
-URL: https://www.flashscore.fr/match/hockey/new-york-rangers-O4zxeyWN/st-louis-blues-KSAayVoi/
 ---
 
