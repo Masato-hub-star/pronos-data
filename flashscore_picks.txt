@@ -382,3 +382,27 @@ URL: https://www.flashscore.fr/match/hockey/carolina-hurricanes-Sx0gl0tm/nashvil
 URL: https://www.flashscore.fr/match/hockey/minnesota-wild-j9Ck7BHi/pittsburgh-penguins-AkN0nWU6/
 ---
 
+20:00 | HOCKEY | Rouen - Briancon
+URL: https://www.flashscore.fr/match/hockey/briancon-p4oJOtWk/rouen-xYpMeMxS/
+---
+
+20:00 | HOCKEY | Gap - Nice
+URL: https://www.flashscore.fr/match/hockey/gap-2TtYxh3I/nice-AkAAP4QB/
+---
+
+20:15 | HOCKEY | Amiens - Anglet
+URL: https://www.flashscore.fr/match/hockey/amiens-QJ4nU28S/anglet-t4PXVott/
+---
+
+20:15 | HOCKEY | Grenoble - Angers
+URL: https://www.flashscore.fr/match/hockey/angers-2udEPMGq/grenoble-fas8xYmC/
+---
+
+20:30 | HOCKEY | Olympique de Marseille - Girondins de Bordeaux
+URL: https://www.flashscore.fr/match/hockey/bordeaux-n9V6xiyI/marseille-nkohUngl/
+---
+
+20:30 | HOCKEY | Cergy-Pontoise - Chamonix Mont-Blanc
+URL: https://www.flashscore.fr/match/hockey/cergy-pontoise-CK87QfVF/chamonix-mont-blanc-byLLnpOd/
+---
+
