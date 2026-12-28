@@ -1,0 +1,1352 @@
+[
+  {
+    "match_date": "2026-12-29",
+    "match_time_paris": "13:30",
+    "home_team_rb": "Tottenham",
+    "away_team_rb": "Brighton",
+    "home_team_fs": "Tottenham",
+    "away_team_fs": "Brighton",
+    "competition_fs": "Premier League - Journée 18",
+    "league_rb": "England: English Premier League",
+    "match_status": "MATCHED",
+    "flashscore_mid": "GWmGwKBC",
+    "ratingbet_slug": "brighton-vs-tottenham",
+    "flashscore_preview_available": true,
+    "ratingbet_probs": {
+      "W1_pct": 36,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 37,
+      "btts_yes_pct": 37
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": "[a href=\"/equipe/tottenham/UDg08Ohm/\" variant=\"link\"]Tottenham espère se rapprocher des places européennes en prolongeant son impressionnante série d’invincibilité à domicile lors de la réception d'un"
+  },
+  {
+    "match_date": "2026-12-29",
+    "match_time_paris": "13:30",
+    "home_team_rb": "Hull",
+    "away_team_rb": "Leeds",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "England: English Premier League",
+    "match_status": "AMBIGUOUS",
+    "flashscore_mid": null,
+    "ratingbet_slug": "hull-vs-leeds",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": null,
+      "X_pct": null,
+      "W2_pct": 60,
+      "over_25_pct": null,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-29",
+    "match_time_paris": "14:15",
+    "home_team_rb": "Everton",
+    "away_team_rb": "Manchester City",
+    "home_team_fs": "Everton",
+    "away_team_fs": "Manchester City",
+    "competition_fs": "Premier League - Journée 18",
+    "league_rb": "England: English Premier League",
+    "match_status": "MATCHED",
+    "flashscore_mid": "CrmTS2cf",
+    "ratingbet_slug": "everton-vs-manchester-city",
+    "flashscore_preview_available": true,
+    "ratingbet_probs": {
+      "W1_pct": null,
+      "X_pct": null,
+      "W2_pct": 47,
+      "over_25_pct": 53,
+      "btts_yes_pct": 67
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": "Sur la sellette, le manager d’[a href=\"/equipe/everton/KluSTr9s/\" variant=\"link\"]Everton David Moyes s’approche rapidement d’une situation où la victoire est impérative s’il veut conserver son poste. "
+  },
+  {
+    "match_date": "2026-12-29",
+    "match_time_paris": "12:45",
+    "home_team_rb": "Casa Pia AC",
+    "away_team_rb": "Famalicao",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Portugal: Primeira Liga Portugal",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "casa-pia-ac-vs-famalicao",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": null,
+      "X_pct": null,
+      "W2_pct": 50,
+      "over_25_pct": null,
+      "btts_yes_pct": 43
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-29",
+    "match_time_paris": "14:45",
+    "home_team_rb": "Benfica",
+    "away_team_rb": "Sporting CP",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Portugal: Primeira Liga Portugal",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "benfica-vs-sporting-cp",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 63,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 73,
+      "btts_yes_pct": 67
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-29",
+    "match_time_paris": "13:00",
+    "home_team_rb": "MC Alger",
+    "away_team_rb": "JS Saoura",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Algeria: Ligue 1 Algeria",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 80,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": null,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-29",
+    "match_time_paris": "12:00",
+    "home_team_rb": "Wrexham",
+    "away_team_rb": "Blackburn",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "England: EFL Championship",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 67,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": null,
+      "btts_yes_pct": 53
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-29",
+    "match_time_paris": "13:45",
+    "home_team_rb": "West Bromwich",
+    "away_team_rb": "Preston",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "England: EFL Championship",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 38,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 43,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-29",
+    "match_time_paris": "13:45",
+    "home_team_rb": "Watford",
+    "away_team_rb": "Wolverhampton",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "England: EFL Championship",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": null,
+      "X_pct": null,
+      "W2_pct": 54,
+      "over_25_pct": 53,
+      "btts_yes_pct": 53
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-29",
+    "match_time_paris": "13:45",
+    "home_team_rb": "Swansea",
+    "away_team_rb": "Queens Park Rangers",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "England: EFL Championship",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 67,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 53,
+      "btts_yes_pct": 70
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-29",
+    "match_time_paris": "13:45",
+    "home_team_rb": "Norwich",
+    "away_team_rb": "Charlton",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "England: EFL Championship",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 83,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 70,
+      "btts_yes_pct": 63
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-29",
+    "match_time_paris": "13:45",
+    "home_team_rb": "Millwall",
+    "away_team_rb": "Portsmouth",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "England: EFL Championship",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 40,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": null,
+      "btts_yes_pct": 57
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-29",
+    "match_time_paris": "13:45",
+    "home_team_rb": "Middlesbrough",
+    "away_team_rb": "Bolton",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "England: EFL Championship",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 67,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 57,
+      "btts_yes_pct": 70
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-29",
+    "match_time_paris": "13:45",
+    "home_team_rb": "Derby",
+    "away_team_rb": "Sheffield United",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "England: EFL Championship",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": null,
+      "X_pct": null,
+      "W2_pct": 47,
+      "over_25_pct": null,
+      "btts_yes_pct": 53
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-29",
+    "match_time_paris": "13:45",
+    "home_team_rb": "Burnley",
+    "away_team_rb": "Lincoln City",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "England: EFL Championship",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 14,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 57,
+      "btts_yes_pct": 60
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-29",
+    "match_time_paris": "13:45",
+    "home_team_rb": "Bristol City",
+    "away_team_rb": "Stoke",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "England: EFL Championship",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": null,
+      "X_pct": null,
+      "W2_pct": 33,
+      "over_25_pct": null,
+      "btts_yes_pct": 40
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-29",
+    "match_time_paris": "14:00",
+    "home_team_rb": "Birmingham",
+    "away_team_rb": "Cardiff",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "England: EFL Championship",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 53,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 80,
+      "btts_yes_pct": 70
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-29",
+    "match_time_paris": "14:15",
+    "home_team_rb": "Southampton",
+    "away_team_rb": "West Ham",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "England: EFL Championship",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": null,
+      "X_pct": null,
+      "W2_pct": 33,
+      "over_25_pct": 57,
+      "btts_yes_pct": 83
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-29",
+    "match_time_paris": "13:45",
+    "home_team_rb": "Wycombe",
+    "away_team_rb": "Stevenage",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "England: League One England",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 53,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": null,
+      "btts_yes_pct": 43
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-29",
+    "match_time_paris": "13:45",
+    "home_team_rb": "Wigan",
+    "away_team_rb": "Notts Co.",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "England: League One England",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": null,
+      "X_pct": null,
+      "W2_pct": 60,
+      "over_25_pct": null,
+      "btts_yes_pct": 50
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-29",
+    "match_time_paris": "13:45",
+    "home_team_rb": "Stockport County",
+    "away_team_rb": "Huddersfield",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "England: League One England",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 73,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 47,
+      "btts_yes_pct": 50
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-29",
+    "match_time_paris": "13:45",
+    "home_team_rb": "Sheffield Wednesday",
+    "away_team_rb": "Mansfield",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "England: League One England",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 50,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 43,
+      "btts_yes_pct": 50
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-29",
+    "match_time_paris": "13:45",
+    "home_team_rb": "Plymouth",
+    "away_team_rb": "Milton Keynes Dons",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "England: League One England",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 47,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 57,
+      "btts_yes_pct": 63
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-29",
+    "match_time_paris": "13:45",
+    "home_team_rb": "Leyton Orient",
+    "away_team_rb": "Leicester",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "England: League One England",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": null,
+      "X_pct": null,
+      "W2_pct": 40,
+      "over_25_pct": 63,
+      "btts_yes_pct": 50
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-29",
+    "match_time_paris": "13:45",
+    "home_team_rb": "Cambridge U",
+    "away_team_rb": "Doncaster",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "England: League One England",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 60,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": null,
+      "btts_yes_pct": 43
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-29",
+    "match_time_paris": "13:45",
+    "home_team_rb": "Blackpool",
+    "away_team_rb": "Bradford",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "England: League One England",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": null,
+      "X_pct": null,
+      "W2_pct": 40,
+      "over_25_pct": null,
+      "btts_yes_pct": 43
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-29",
+    "match_time_paris": "13:45",
+    "home_team_rb": "Bromley",
+    "away_team_rb": "Oxford",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "England: League One England",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": null,
+      "X_pct": null,
+      "W2_pct": 75,
+      "over_25_pct": 50,
+      "btts_yes_pct": 47
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-29",
+    "match_time_paris": "13:45",
+    "home_team_rb": "Barnsley",
+    "away_team_rb": "Burton",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "England: League One England",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 60,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 60,
+      "btts_yes_pct": 67
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-29",
+    "match_time_paris": "13:45",
+    "home_team_rb": "AFC Wimbledon",
+    "away_team_rb": "Luton",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "England: League One England",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": null,
+      "X_pct": null,
+      "W2_pct": 67,
+      "over_25_pct": 53,
+      "btts_yes_pct": 67
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-29",
+    "match_time_paris": "14:00",
+    "home_team_rb": "Reading",
+    "away_team_rb": "Peterborough",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "England: League One England",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 60,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 60,
+      "btts_yes_pct": 57
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-29",
+    "match_time_paris": "13:45",
+    "home_team_rb": "York",
+    "away_team_rb": "Fleetwood",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "England: League Two England",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 67,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 43,
+      "btts_yes_pct": 67
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-29",
+    "match_time_paris": "13:45",
+    "home_team_rb": "Swindon",
+    "away_team_rb": "Exeter",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "England: League Two England",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 46,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": null,
+      "btts_yes_pct": 47
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-29",
+    "match_time_paris": "13:45",
+    "home_team_rb": "Walsall",
+    "away_team_rb": "Chesterfield",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "England: League Two England",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": null,
+      "X_pct": null,
+      "W2_pct": 40,
+      "over_25_pct": 60,
+      "btts_yes_pct": 67
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-29",
+    "match_time_paris": "13:45",
+    "home_team_rb": "Rochdale",
+    "away_team_rb": "Salford City",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "England: League Two England",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": null,
+      "X_pct": null,
+      "W2_pct": 40,
+      "over_25_pct": 60,
+      "btts_yes_pct": 70
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-29",
+    "match_time_paris": "13:45",
+    "home_team_rb": "Port Vale",
+    "away_team_rb": "Bristol Rovers",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "England: League Two England",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 69,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": null,
+      "btts_yes_pct": 53
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-29",
+    "match_time_paris": "13:45",
+    "home_team_rb": "Northampton",
+    "away_team_rb": "Cheltenham",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "England: League Two England",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 71,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 50,
+      "btts_yes_pct": 47
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-29",
+    "match_time_paris": "13:45",
+    "home_team_rb": "Newport",
+    "away_team_rb": "Shrewsbury",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "England: League Two England",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 20,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": null,
+      "btts_yes_pct": 67
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-29",
+    "match_time_paris": "13:45",
+    "home_team_rb": "Grimsby",
+    "away_team_rb": "Oldham",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "England: League Two England",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 53,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 50,
+      "btts_yes_pct": 60
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-29",
+    "match_time_paris": "13:45",
+    "home_team_rb": "Gillingham",
+    "away_team_rb": "Barnet",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "England: League Two England",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": null,
+      "X_pct": null,
+      "W2_pct": 53,
+      "over_25_pct": 60,
+      "btts_yes_pct": 63
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-29",
+    "match_time_paris": "13:45",
+    "home_team_rb": "Crewe",
+    "away_team_rb": "Tranmere",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "England: League Two England",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 53,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 67,
+      "btts_yes_pct": 70
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-29",
+    "match_time_paris": "13:45",
+    "home_team_rb": "Colchester",
+    "away_team_rb": "Crawley",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "England: League Two England",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 55,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 43,
+      "btts_yes_pct": 47
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-29",
+    "match_time_paris": "13:45",
+    "home_team_rb": "Accrington",
+    "away_team_rb": "Rotherham",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "England: League Two England",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 56,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": null,
+      "btts_yes_pct": 47
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-29",
+    "match_time_paris": "02:45",
+    "home_team_rb": "Melbourne Victory",
+    "away_team_rb": "Wellington Phoenix",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Australia: A-League Men Australia",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 44,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 53,
+      "btts_yes_pct": 60
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-29",
+    "match_time_paris": "23:50",
+    "home_team_rb": "Brisbane Roar FC",
+    "away_team_rb": "Perth Glory",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Australia: A-League Women Australia",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": null,
+      "X_pct": null,
+      "W2_pct": 49,
+      "over_25_pct": null,
+      "btts_yes_pct": 43
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-29",
+    "match_time_paris": "09:00",
+    "home_team_rb": "Tala'ea El Gaish",
+    "away_team_rb": "Ceramica Cleopatra",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Egypt: Premier League Egypt",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "ceramica-cleopatra-vs-tala-ea-el-gaish",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": null,
+      "X_pct": null,
+      "W2_pct": 54,
+      "over_25_pct": null,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-29",
+    "match_time_paris": "09:00",
+    "home_team_rb": "Wadi Degla FC",
+    "away_team_rb": "Asyut Petroleum",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Egypt: Premier League Egypt",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "asyut-petroleum-vs-wadi-degla-fc",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 40,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": null,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-29",
+    "match_time_paris": "12:00",
+    "home_team_rb": "ZED FC",
+    "away_team_rb": "Smouha SC",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Egypt: Premier League Egypt",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "smouha-sc-vs-zed-fc",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 45,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": null,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-29",
+    "match_time_paris": "12:00",
+    "home_team_rb": "Modern Sport FC",
+    "away_team_rb": "Al Masry SC",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "Egypt: Premier League Egypt",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "al-masry-sc-vs-future-fc",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": null,
+      "X_pct": null,
+      "W2_pct": 36,
+      "over_25_pct": null,
+      "btts_yes_pct": null
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-29",
+    "match_time_paris": "13:00",
+    "home_team_rb": "Forest Green",
+    "away_team_rb": "Solihull Moors",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "England: National League England",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 53,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 67,
+      "btts_yes_pct": 60
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  },
+  {
+    "match_date": "2026-12-29",
+    "match_time_paris": "13:45",
+    "home_team_rb": "Wealdstone",
+    "away_team_rb": "Eastleigh",
+    "home_team_fs": null,
+    "away_team_fs": null,
+    "competition_fs": null,
+    "league_rb": "England: National League England",
+    "match_status": "UNMATCHED",
+    "flashscore_mid": null,
+    "ratingbet_slug": "",
+    "flashscore_preview_available": false,
+    "ratingbet_probs": {
+      "W1_pct": 50,
+      "X_pct": null,
+      "W2_pct": null,
+      "over_25_pct": 67,
+      "btts_yes_pct": 63
+    },
+    "ratingbet_best_tip": {
+      "market": null,
+      "outcome": null,
+      "odd": null
+    },
+    "flashscore_preview_snippet": null
+  }
+]
