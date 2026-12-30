@@ -102,7 +102,7 @@ URL: https://www.flashscore.fr/match/football/lens-IBmris38/psg-CjhkPw0k/
 URL: https://www.flashscore.fr/match/football/manchester-city-Wtn9Stg0/tottenham-UDg08Ohm/
 ---
 
-21:15 | FOOTBALL | Aston Villa - Liverpool
+21:16 | FOOTBALL | Aston Villa - Liverpool
 Flashscore conclusion:
 Les neuf dernières confrontations de Premier League à Villa Park ont produit une moyenne de 4,8 buts par match. On pense donc à [a href="/match/football/aston-villa-W00wmLO0/liverpool-lId4TMwf/cotes/?mid=2kB3CsDD" variant="link"]plus de 3,5 buts ici.Auteur : Peter StavrinouTraduit à l'aide de l'IA
 URL: https://www.flashscore.fr/match/football/aston-villa-W00wmLO0/liverpool-lId4TMwf/
@@ -112,7 +112,7 @@ URL: https://www.flashscore.fr/match/football/aston-villa-W00wmLO0/liverpool-lId
 URL: https://www.flashscore.fr/match/football/chelsea-4fGZN2oK/newcastle-p6ahwuwJ/
 ---
 
-20:30 | FOOTBALL | Manchester Utd - Sunderland
+21:18 | FOOTBALL | Manchester Utd - Sunderland
 Flashscore conclusion:
 Après une victoire qui a fait du bien au moral, [a href="/match/football/manchester-utd-ppjDR086/sunderland-WSzc94ws/cotes/?mid=zgn0s2Cm" variant="link"]United pourrait s'imposer sans encaisser de but compte tenu des absences offensives côté Sunderland.Auteur : Ryan FisherTraduit à l'aide de l'IA
 URL: https://www.flashscore.fr/match/football/manchester-utd-ppjDR086/sunderland-WSzc94ws/
@@ -164,7 +164,7 @@ URL: https://www.flashscore.fr/match/football/lille-pfDZL71o/strasbourg-nP6UzIU1
 URL: https://www.flashscore.fr/match/football/le-havre-CIEe04GT/paris-fc-0OEHEprs/
 ---
 
-20:30 | FOOTBALL | Fulham - Arsenal
+21:17 | FOOTBALL | Fulham - Arsenal
 Flashscore conclusion:
 La mauvaise passe actuelle de Fulham le rend particulièrement vulnérable. On imagine [a href="/match/football/arsenal-hA1Zm19f/fulham-69ZiU2Om/cotes/?mid=K8jyRtS6" variant="link"]une victoire d’Arsenal avec un handicap de -1. Auteur : Matthew BillonTraduit à l'aide de l'IA
 URL: https://www.flashscore.fr/match/football/arsenal-hA1Zm19f/fulham-69ZiU2Om/
@@ -210,7 +210,7 @@ URL: https://www.flashscore.fr/match/football/ac-milan-8Sa8HInO/fiorentina-Q3A3I
 URL: https://www.flashscore.fr/match/football/aston-villa-W00wmLO0/everton-KluSTr9s/
 ---
 
-20:30 | FOOTBALL | Newcastle - Nottingham Forest
+21:18 | FOOTBALL | Newcastle - Nottingham Forest
 Flashscore conclusion:
 Compte tenu de la forme récente de Newcastle et de son avantage à domicile pendant cette période chargée des fêtes, [a href="/match/football/newcastle-p6ahwuwJ/nottingham-UsushcZr/cotes/?mid=86p8uts0" variant="link"]une victoire des locaux avec les deux équipes qui marquent est envisageable.Auteur : Ben OlawumiTraduit à l'aide de l'IA
 URL: https://www.flashscore.fr/match/football/newcastle-p6ahwuwJ/nottingham-UsushcZr/
@@ -234,7 +234,7 @@ Les progrès rapides des locaux laissent envisager la [a href="/match/football/a
 URL: https://www.flashscore.fr/match/football/ac-milan-8Sa8HInO/monza-4YSMlwj7/
 ---
 
-20:30 | FOOTBALL | Crystal Palace - Bournemouth
+21:22 | FOOTBALL | Crystal Palace - Bournemouth
 Flashscore conclusion:
 Il est difficile d’imaginer l’une ou l’autre de ces équipes réaliser un clean sheet. On pense donc que [a href="/match/football/bournemouth-OtpNdwrc/crystal-palace-AovF1Mia/cotes/?mid=QRlLUOSs" variant="link"]les deux équipes pourraient marquer ici.Auteur : Matt JonesTraduit à l'aide de l'IA
 URL: https://www.flashscore.fr/match/football/bournemouth-OtpNdwrc/crystal-palace-AovF1Mia/
@@ -394,5 +394,25 @@ URL: https://www.flashscore.fr/match/hockey/detroit-red-wings-dnJdmCF0/edmonton-
 
 20:00 | HOCKEY | Nashville Predators - Florida Panthers
 URL: https://www.flashscore.fr/match/hockey/florida-panthers-fc1eq8Pp/nashville-predators-QV0K6kn4/
+---
+
+17:30 | HOCKEY | Briancon - Amiens
+URL: https://www.flashscore.fr/match/hockey/amiens-QJ4nU28S/briancon-p4oJOtWk/
+---
+
+18:00 | HOCKEY | Nice - Grenoble
+URL: https://www.flashscore.fr/match/hockey/grenoble-fas8xYmC/nice-AkAAP4QB/
+---
+
+18:30 | HOCKEY | Girondins de Bordeaux - Cergy-Pontoise
+URL: https://www.flashscore.fr/match/hockey/bordeaux-n9V6xiyI/cergy-pontoise-CK87QfVF/
+---
+
+18:35 | HOCKEY | Chamonix Mont-Blanc - Gap
+URL: https://www.flashscore.fr/match/hockey/chamonix-mont-blanc-byLLnpOd/gap-2TtYxh3I/
+---
+
+19:00 | HOCKEY | Anglet - Olympique de Marseille
+URL: https://www.flashscore.fr/match/hockey/anglet-t4PXVott/marseille-nkohUngl/
 ---
 
