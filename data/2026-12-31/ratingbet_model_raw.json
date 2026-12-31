@@ -1,0 +1,458 @@
+{
+  "fetched_at": "2026-12-31T17:39:36.501183+02:00",
+  "date": "2026-12-31",
+  "source_url": "https://ratingbet.com/math-predictions/2026-12-31/",
+  "match_count": 9,
+  "matches": [
+    {
+      "match_id": "al-ittihad-2-vs-al-taawoun",
+      "home_team": "Al Ittihad",
+      "away_team": "Al-Taawoun",
+      "date": "2026-12-31",
+      "time_utc": "",
+      "time_paris": "09:00",
+      "league": "Saudi Arabia: Pro League Saudi Arabia",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": 1.48,
+            "prob_pct": 60
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": 1.54,
+            "prob_pct": 57
+          },
+          "under": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": 1.64,
+            "prob_pct": 63
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "Auckland FC",
+      "away_team": "Adelaide United",
+      "date": "2026-12-31",
+      "time_utc": "",
+      "time_paris": "20:00",
+      "league": "Australia: A-League Men Australia",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": 2.21,
+            "prob_pct": 36
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": 1.52,
+            "prob_pct": 67
+          },
+          "under": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": 1.43,
+            "prob_pct": 57
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "Newcastle Jets",
+      "away_team": "Wellington Phoenix",
+      "date": "2026-12-31",
+      "time_utc": "",
+      "time_paris": "22:00",
+      "league": "Australia: A-League Women Australia",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": 1.43,
+            "prob_pct": 70
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": 1.53,
+            "prob_pct": 62
+          },
+          "under": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": 1.72,
+            "prob_pct": 63
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "North District",
+      "away_team": "Eastern Sports Club",
+      "date": "2026-12-31",
+      "time_utc": "",
+      "time_paris": "23:00",
+      "league": "Hong Kong: Premier League Hong Kong",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": 1.64,
+            "prob_pct": 60
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": 1.33,
+            "prob_pct": 80
+          },
+          "under": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": 1.38,
+            "prob_pct": 77
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "Naft Maysan",
+      "away_team": "Karbalaa",
+      "date": "2026-12-31",
+      "time_utc": "",
+      "time_paris": "08:00",
+      "league": "Iraq: Premier League Iraq",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": 1.8,
+            "prob_pct": 20
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "under": {
+            "odd": 1.7,
+            "prob_pct": 57
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": 1.84,
+            "prob_pct": 54
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "Racing United",
+      "away_team": "Molynes United",
+      "date": "2026-12-31",
+      "time_utc": "",
+      "time_paris": "12:00",
+      "league": "Jamaica: Premier League Jamaica",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": 1.69,
+            "prob_pct": 42
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": 1.45,
+            "prob_pct": 73
+          },
+          "under": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": 1.47,
+            "prob_pct": 35
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "Portmore United",
+      "away_team": "Arnett Gardens",
+      "date": "2026-12-31",
+      "time_utc": "",
+      "time_paris": "12:00",
+      "league": "Jamaica: Premier League Jamaica",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": 1.77,
+            "prob_pct": 47
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": 1.73,
+            "prob_pct": 39
+          },
+          "under": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": 1.65,
+            "prob_pct": 63
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "Cavalier SC",
+      "away_team": "Mount Pleasant",
+      "date": "2026-12-31",
+      "time_utc": "",
+      "time_paris": "12:00",
+      "league": "Jamaica: Premier League Jamaica",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": 1.5,
+            "prob_pct": 60
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": 1.65,
+            "prob_pct": 47
+          },
+          "under": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": 1.71,
+            "prob_pct": 63
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "Kashima Antlers",
+      "away_team": "Gamba Osaka",
+      "date": "2026-12-31",
+      "time_utc": "",
+      "time_paris": "20:45",
+      "league": "Japan: Emperors Cup Japan",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": 2.12,
+            "prob_pct": 47
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "under": {
+            "odd": 1.8,
+            "prob_pct": 50
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": 1.74,
+            "prob_pct": 47
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    }
+  ]
+}
