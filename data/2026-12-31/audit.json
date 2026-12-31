@@ -2,14 +2,15 @@
   "scan_times": [
     "2026-12-31T16:39:35.587066+01:00",
     "2026-12-31T19:04:26.504647+01:00",
-    "2026-12-31T21:44:21.892434+01:00"
+    "2026-12-31T21:44:21.892434+01:00",
+    "2026-12-31T23:07:59.590808+01:00"
   ],
-  "last_scan": "2026-12-31T21:44:21.892434+01:00",
-  "events_seen": 355,
-  "previews_found": 75,
+  "last_scan": "2026-12-31T23:07:59.590808+01:00",
+  "events_seen": 474,
+  "previews_found": 101,
   "new_previews_added": 18,
-  "duplicates_merged": 242,
-  "invalid_mid_excluded": 21,
+  "duplicates_merged": 354,
+  "invalid_mid_excluded": 28,
   "post_start_previews_rejected": 0,
   "total_entries": 92
 }

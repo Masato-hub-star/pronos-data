@@ -322,7 +322,7 @@ URL: https://www.flashscore.fr/match/hockey/anglet-t4PXVott/marseille-nkohUngl/
 URL: https://www.flashscore.fr/match/hockey/florida-panthers-fc1eq8Pp/montreal-canadiens-nu2G7VWc/
 ---
 
-21:05 | HOCKEY | Tampa Bay Lightning - Montréal Canadiens
+22:41 | HOCKEY | Tampa Bay Lightning - Montréal Canadiens
 URL: https://www.flashscore.fr/match/hockey/montreal-canadiens-nu2G7VWc/tampa-bay-lightning-YVE3zk1c/
 ---
 
@@ -342,11 +342,11 @@ URL: https://www.flashscore.fr/match/hockey/boston-bruins-jeans23J/buffalo-sabre
 URL: https://www.flashscore.fr/match/hockey/boston-bruins-jeans23J/columbus-blue-jackets-0vCzmbQ5/
 ---
 
-21:09 | HOCKEY | Detroit Red Wings - Carolina Hurricanes
+22:43 | HOCKEY | Detroit Red Wings - Carolina Hurricanes
 URL: https://www.flashscore.fr/match/hockey/carolina-hurricanes-Sx0gl0tm/detroit-red-wings-dnJdmCF0/
 ---
 
-21:05 | HOCKEY | Columbus Blue Jackets - Washington Capitals
+22:36 | HOCKEY | Columbus Blue Jackets - Washington Capitals
 URL: https://www.flashscore.fr/match/hockey/columbus-blue-jackets-0vCzmbQ5/washington-capitals-UND9nmoG/
 ---
 
@@ -366,7 +366,7 @@ URL: https://www.flashscore.fr/match/hockey/dallas-stars-vVAvnIuC/new-york-range
 URL: https://www.flashscore.fr/match/hockey/edmonton-oilers-Mg0qoxeI/pittsburgh-penguins-AkN0nWU6/
 ---
 
-21:40 | HOCKEY | Ottawa Senators - Pittsburgh Penguins
+22:35 | HOCKEY | Ottawa Senators - Pittsburgh Penguins
 URL: https://www.flashscore.fr/match/hockey/ottawa-senators-noTCHmWM/pittsburgh-penguins-AkN0nWU6/
 ---
 
