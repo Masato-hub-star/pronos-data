@@ -73,6 +73,8 @@ URL: https://www.flashscore.fr/match/tennis/parry-diane-hQQLzcNT/raducanu-emma-Y
 ---
 
 10:00 | TENNIS | Coco Gauff - Yulia Putintseva
+Flashscore conclusion:
+Il va sans dire que Coco Gauff devrait démarrer la United Cup sur les chapeaux de roue, elle qui a connu beaucoup de succès lors des deux dernières éditions. Yulia Putintseva a peu de chances de lui prendre ne serait-ce qu’un set.Traduit à l'aide de l'IA
 URL: https://www.flashscore.fr/match/tennis/gauff-coco-f5BXmEH6/putintseva-yulia-W2BCKjLQ/
 ---
 
@@ -222,7 +224,7 @@ Le Rayo a perdu six de ses sept matchs de championnat contre des équipes du top
 URL: https://www.flashscore.fr/match/football/atl-madrid-jaarqpLQ/vallecano-8bcjFy6O/
 ---
 
-18:34 | FOOTBALL | Al-Nassr - Al Hilal
+19:26 | FOOTBALL | Al-Nassr - Al Hilal
 Flashscore conclusion:
 La probabilité que le match dépasse 2,5 buts est de 64 %, tandis que celle de voir les deux équipes marquer atteint 65 %.Buts implicites selon les cotes : 3,3Ces chiffres proviennent des cotes proposées par les bookmakers pour ce match, la veille du coup d’envoi.Ce contenu a été généré à l'aide de l'IA.
 URL: https://www.flashscore.fr/match/football/al-hilal-hxxcePl9/al-nassr-h4I89ZuE/
@@ -402,11 +404,11 @@ URL: https://www.flashscore.fr/match/hockey/minnesota-wild-j9Ck7BHi/pittsburgh-p
 URL: https://www.flashscore.fr/match/hockey/colorado-avalanche-hACAnvBa/ottawa-senators-noTCHmWM/
 ---
 
-20:00 | HOCKEY | Nashville Predators - Florida Panthers
+21:49 | HOCKEY | Nashville Predators - Florida Panthers
 URL: https://www.flashscore.fr/match/hockey/florida-panthers-fc1eq8Pp/nashville-predators-QV0K6kn4/
 ---
 
-21:00 | HOCKEY | Chicago Blackhawks - Boston Bruins
+21:49 | HOCKEY | Chicago Blackhawks - Boston Bruins
 URL: https://www.flashscore.fr/match/hockey/boston-bruins-jeans23J/chicago-blackhawks-A1kbmKeg/
 ---
 
@@ -420,5 +422,21 @@ URL: https://www.flashscore.fr/match/hockey/new-jersey-devils-Kh0O591A/san-jose-
 
 17:15 | FOOTBALL | SCO Angers - PSG
 URL: https://www.flashscore.fr/match/football/angers-SAlF91iL/psg-CjhkPw0k/
+---
+
+20:45 | FOOTBALL | AJ Auxerre - ESTAC
+URL: https://www.flashscore.fr/match/football/auxerre-MTLr36WA/troyes-fsfAHubD/
+---
+
+20:45 | FOOTBALL | OGC Nice - Le Havre
+URL: https://www.flashscore.fr/match/football/le-havre-CIEe04GT/nice-YagoQJpq/
+---
+
+20:45 | FOOTBALL | Stade Rennais - RC Lens
+URL: https://www.flashscore.fr/match/football/lens-IBmris38/rennes-d2nnj1IE/
+---
+
+20:45 | FOOTBALL | Strasbourg - Le Mans
+URL: https://www.flashscore.fr/match/football/le-mans-ER0NeOOp/strasbourg-nP6UzIU1/
 ---
 
