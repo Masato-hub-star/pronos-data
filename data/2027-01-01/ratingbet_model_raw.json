@@ -1,0 +1,508 @@
+{
+  "fetched_at": "2027-01-01T18:02:49.891365+02:00",
+  "date": "2027-01-01",
+  "source_url": "https://ratingbet.com/math-predictions/2027-01-01/",
+  "match_count": 10,
+  "matches": [
+    {
+      "match_id": "everton-vs-leeds",
+      "home_team": "Leeds",
+      "away_team": "Everton",
+      "date": "2027-01-01",
+      "time_utc": "",
+      "time_paris": "12:00",
+      "league": "England: English Premier League",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": 1.9,
+            "prob_pct": 64
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "under": {
+            "odd": 1.76,
+            "prob_pct": 47
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "no": {
+            "odd": 1.78,
+            "prob_pct": 60
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "al-hilal-vs-al-nassr-fc",
+      "home_team": "Al Nassr FC",
+      "away_team": "Al Hilal",
+      "date": "2027-01-01",
+      "time_utc": "",
+      "time_paris": "08:30",
+      "league": "Saudi Arabia: Pro League Saudi Arabia",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": 1.73,
+            "prob_pct": 60
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": 1.4,
+            "prob_pct": 63
+          },
+          "under": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": 1.46,
+            "prob_pct": 60
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "Burnley",
+      "away_team": "Sheffield United",
+      "date": "2027-01-01",
+      "time_utc": "",
+      "time_paris": "09:30",
+      "league": "England: EFL Championship",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": 2.3,
+            "prob_pct": 47
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": 1.82,
+            "prob_pct": 50
+          },
+          "under": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": 1.64,
+            "prob_pct": 63
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "Wellington Phoenix",
+      "away_team": "Newcastle Jets",
+      "date": "2027-01-01",
+      "time_utc": "",
+      "time_paris": "20:00",
+      "league": "Australia: A-League Men Australia",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": 1.99,
+            "prob_pct": 60
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": 1.4,
+            "prob_pct": 70
+          },
+          "under": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": 1.37,
+            "prob_pct": 67
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "Sydney FC",
+      "away_team": "Brisbane Roar FC",
+      "date": "2027-01-01",
+      "time_utc": "",
+      "time_paris": "21:50",
+      "league": "Australia: A-League Women Australia",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": 2.01,
+            "prob_pct": 50
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": 1.58,
+            "prob_pct": 70
+          },
+          "under": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": 1.57,
+            "prob_pct": 50
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "Canberra United FC",
+      "away_team": "Melbourne Victory",
+      "date": "2027-01-01",
+      "time_utc": "",
+      "time_paris": "22:00",
+      "league": "Australia: A-League Women Australia",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": 2.44,
+            "prob_pct": 60
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "under": {
+            "odd": 1.72,
+            "prob_pct": 80
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": 1.8,
+            "prob_pct": 43
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "Western Sydney Wanderers FC",
+      "away_team": "Adelaide United",
+      "date": "2027-01-01",
+      "time_utc": "",
+      "time_paris": "23:00",
+      "league": "Australia: A-League Women Australia",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": 2.21,
+            "prob_pct": 50
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": 1.82,
+            "prob_pct": 47
+          },
+          "under": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": 1.7,
+            "prob_pct": 47
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "Eastern District",
+      "away_team": "Lee Man FC",
+      "date": "2027-01-01",
+      "time_utc": "",
+      "time_paris": "23:00",
+      "league": "Hong Kong: Premier League Hong Kong",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": 1.62,
+            "prob_pct": 45
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": 1.48,
+            "prob_pct": 70
+          },
+          "under": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": 1.51,
+            "prob_pct": 60
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "Loughgall",
+      "away_team": "Queen's University",
+      "date": "2027-01-01",
+      "time_utc": "",
+      "time_paris": "11:45",
+      "league": "Northern Ireland: Championship Northern Ireland",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": 1.83,
+            "prob_pct": 38
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": 1.52,
+            "prob_pct": 67
+          },
+          "under": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": 1.48,
+            "prob_pct": 63
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    },
+    {
+      "match_id": "",
+      "home_team": "Colwyn Bay",
+      "away_team": "Caernarfon",
+      "date": "2027-01-01",
+      "time_utc": "",
+      "time_paris": "09:15",
+      "league": "Wales: Premier League Wales",
+      "markets": {
+        "result": {
+          "W1": {
+            "odd": 2.41,
+            "prob_pct": 50
+          },
+          "X": {
+            "odd": null,
+            "prob_pct": null
+          },
+          "W2": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "total_25": {
+          "over": {
+            "odd": 1.82,
+            "prob_pct": 47
+          },
+          "under": {
+            "odd": null,
+            "prob_pct": null
+          }
+        },
+        "btts": {
+          "yes": {
+            "odd": 1.65,
+            "prob_pct": 50
+          },
+          "no": {
+            "odd": null,
+            "prob_pct": null
+          }
+        }
+      },
+      "best_tip": {
+        "market": null,
+        "outcome": null,
+        "odd": null
+      }
+    }
+  ]
+}
